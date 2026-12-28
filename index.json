@@ -1,0 +1,1587 @@
+{
+ "version": 1,
+ "time": "2026-12-28T04:12:02.481Z",
+ "stories": [
+  {
+   "source": 7,
+   "title": "Search API 支持图片搜索",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.358",
+   "time": "2026-12-24T03:55:01.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.357",
+   "time": "2026-12-23T03:05:04.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+  },
+  {
+   "source": 5,
+   "title": "Codex 更新 · rust-v0.180.0",
+   "time": "2026-12-23T01:47:07.000Z",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+  },
+  {
+   "source": 5,
+   "title": "Add sound to your projects in ChatGPT and Codex",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 8,
+   "title": "How we got Gemini back to the frontier",
+   "time": "2026-12-22T19:20:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+  },
+  {
+   "source": 5,
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "time": "2026-12-22T19:00:00.000Z",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.356",
+   "time": "2026-12-22T18:45:18.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+  },
+  {
+   "source": 5,
+   "title": "An update on OpenAI’s approach to safety cases",
+   "time": "2026-12-22T12:00:00.000Z",
+   "url": "https://openai.com/index/openai-safety-cases-update"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.355",
+   "time": "2026-12-22T05:55:45.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
+  },
+  {
+   "source": 5,
+   "title": "Opening an OpenAI Office in Canada",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+  },
+  {
+   "source": 5,
+   "title": "Your dot can follow along in meetings",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Your%20dot%20can%20follow%20along%20in%20meetings"
+  },
+  {
+   "source": 6,
+   "title": "Projects can now message each other",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://claude.com/changelog/projects-can-message-each-other"
+  },
+  {
+   "source": 12,
+   "title": "Kimi K3.2 Flash",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  {
+   "source": 8,
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "time": "2026-12-21T16:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+  },
+  {
+   "source": 5,
+   "title": "Introducing OpenAI Voyager",
+   "time": "2026-12-21T14:00:00.000Z",
+   "url": "https://openai.com/index/voyager"
+  },
+  {
+   "source": 5,
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "time": "2026-12-21T06:00:00.000Z",
+   "url": "https://openai.com/index/gpt-ada-physics"
+  },
+  {
+   "source": 5,
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+  },
+  {
+   "source": 5,
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
+   "source": 6,
+   "title": "You can now choose a model and effort level in Claude Duet",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+  },
+  {
+   "source": 6,
+   "title": "Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/better-time-estimates"
+  },
+  {
+   "source": 6,
+   "title": "Claude Opus 5.6 and data retention",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+  },
+  {
+   "source": 6,
+   "title": "Thinking is always on in Claude Sonnet 5.6",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on"
+  },
+  {
+   "source": 6,
+   "title": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/structured-outputs-v2"
+  },
+  {
+   "source": 6,
+   "title": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/thinking-summaries-no-longer-stream"
+  },
+  {
+   "source": 6,
+   "title": "Introducing Claude 3D Builds, now in beta",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+  },
+  {
+   "source": 6,
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "source": 6,
+   "title": "Admin API now returns Claude Academy enrollments",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
+  },
+  {
+   "source": 8,
+   "title": "Introducing Gemini Helium",
+   "time": "2026-12-18T16:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+   "source": 5,
+   "title": "How we built Intelligent UI in ChatGPT",
+   "time": "2026-12-18T08:00:00.000Z",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
+  {
+   "source": 5,
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "time": "2026-12-18T08:00:00.000Z",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  {
+   "source": 5,
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "time": "2026-12-18T00:00:00.000Z",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+  },
+  {
+   "source": 5,
+   "title": "Live 1.2, video, and screen sharing in ChatGPT Voice",
+   "time": "2026-12-18T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Live%201.2%2C%20video%2C%20and%20screen%20sharing%20in%20ChatGPT%20Voice"
+  },
+  {
+   "source": 5,
+   "title": "Support for Intel-based Macs ends January 15, 2027",
+   "time": "2026-12-18T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Support%20for%20Intel%2Dbased%20Macs%20ends%20January%2015%2C%202027"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.1",
+   "time": "2026-12-17T20:49:21.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
+  },
+  {
+   "source": 8,
+   "title": "A new fund to help scientists validate AI-generated ideas",
+   "time": "2026-12-17T17:00:00.000Z",
+   "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+  },
+  {
+   "source": 8,
+   "title": "What artists taught us about creative tools in 2026",
+   "time": "2026-12-17T14:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+  },
+  {
+   "source": 5,
+   "title": "Your dot on Apple Watch",
+   "time": "2026-12-17T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Your%20dot%20on%20Apple%20Watch"
+  },
+  {
+   "source": 5,
+   "title": "Use Reminders, Contacts, Home and Alarms on iPhone",
+   "time": "2026-12-17T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Use%20Reminders%2C%20Contacts%2C%20Home%20and%20Alarms%20on%20iPhone"
+  },
+  {
+   "source": 8,
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "time": "2026-12-16T20:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
+   "source": 8,
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "time": "2026-12-16T16:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.0",
+   "time": "2026-12-15T21:16:30.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
+  },
+  {
+   "source": 8,
+   "title": "Gemini Decision 2: A frontier decision model",
+   "time": "2026-12-15T21:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  },
+  {
+   "source": 8,
+   "title": "A more helpful creative agent in Google Flow",
+   "time": "2026-12-15T18:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
+  {
+   "source": 8,
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "time": "2026-12-15T17:30:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+  },
+  {
+   "source": 5,
+   "title": "Email your dot on ChatGPT Plus",
+   "time": "2026-12-15T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Email%20your%20dot%20on%20ChatGPT%20Plus"
+  },
+  {
+   "source": 5,
+   "title": "Updated voices in Read Aloud",
+   "time": "2026-12-15T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Updated%20voices%20in%20Read%20Aloud"
+  },
+  {
+   "source": 5,
+   "title": "Chat and Work are now in one place",
+   "time": "2026-12-14T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Chat%20and%20Work%20are%20now%20in%20one%20place"
+  },
+  {
+   "source": 5,
+   "title": "Skydive in ChatGPT for Mac",
+   "time": "2026-12-14T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Skydive%20in%20ChatGPT%20for%20Mac"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4.1-Flash-1214 更新",
+   "time": "2026-12-14T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-3.1-tts-flash",
+   "time": "2026-12-09T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#tts-flash-germany-cn-2026-12-09"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-3.1-understanding",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#understanding-cn-beijing-2026-12-08"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-3.1-understanding",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#understanding-ap-southeast-1-2026-12-08"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-text-embedding",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-08-sg-global"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-plus、qwen3.8-flash、qwen-image-3.0-pro",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-08-qwen-global"
+  },
+  {
+   "source": 7,
+   "title": "发布全家桶应用 API",
+   "time": "2026-11-13T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E5%8F%91%E5%B8%83%E5%85%A8%E5%AE%B6%E6%A1%B6%E5%BA%94%E7%94%A8-api"
+  },
+  {
+   "source": 12,
+   "title": "Kimi K3.1 Pro",
+   "time": "2026-10-24T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro"
+  },
+  {
+   "source": 7,
+   "title": "开放自研搜索 API",
+   "time": "2026-10-17T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E5%BC%80%E6%94%BE%E8%87%AA%E7%A0%94%E6%90%9C%E7%B4%A2-api"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4.1-Flash-1017 更新",
+   "time": "2026-10-17T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1017-%E6%9B%B4%E6%96%B0"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4.1-Flash 发布",
+   "time": "2026-09-10T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-%E5%8F%91%E5%B8%83"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4-Flash-Vision-Exp 发布",
+   "time": "2026-08-21T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v4-flash-vision-exp-%E5%8F%91%E5%B8%83"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4-Pro 更新",
+   "time": "2026-08-13T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v4-pro-%E6%9B%B4%E6%96%B0"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4-Flash 更新",
+   "time": "2026-07-31T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v4-flash-%E6%9B%B4%E6%96%B0"
+  },
+  {
+   "source": 12,
+   "title": "PerceptionBench",
+   "time": "2026-07-16T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/perception-bench"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4",
+   "time": "2026-04-24T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v4"
+  },
+  {
+   "source": 12,
+   "title": "Agent Swarm",
+   "time": "2026-02-09T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/agent-swarm"
+  },
+  {
+   "source": 12,
+   "title": "Kimi K2.5",
+   "time": "2026-01-27T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-k2-5"
+  },
+  {
+   "source": 12,
+   "title": "Kimi K2 Thinking",
+   "time": "2025-11-06T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-k2-thinking"
+  },
+  {
+   "source": 12,
+   "title": "Kimi K2",
+   "time": "2025-07-11T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-k2"
+  }
+ ],
+ "models": [
+  {
+   "id": "openai/gpt-6.2-cyber",
+   "context": 1050000,
+   "input": 40,
+   "output": 200,
+   "created": 1797888342,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "openai/gpt-6.3-astra",
+   "context": 1050000,
+   "input": 8,
+   "output": 40,
+   "created": 1796996550,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "openai/gpt-6.2-astra-pro",
+   "context": 1050000,
+   "input": 8,
+   "output": 40,
+   "created": 1794938432,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "openai/gpt-6.2-astra",
+   "context": 1050000,
+   "input": 8,
+   "output": 40,
+   "created": 1794938423,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "openai/gpt-6.2-sol-pro",
+   "context": 1050000,
+   "input": 2,
+   "output": 10,
+   "created": 1794938409,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "openai/gpt-6.2-sol",
+   "context": 1050000,
+   "input": 2,
+   "output": 10,
+   "created": 1794938371,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "openai/gpt-5.6-cyber",
+   "context": 400000,
+   "input": 12.5,
+   "output": 75,
+   "created": 1793287256,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "openai/gpt-6.1-terra-pro",
+   "context": 1050000,
+   "input": 1,
+   "output": 5,
+   "created": 1793038556,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "anthropic/claude-opus-5.6",
+   "context": 1000000,
+   "input": 4,
+   "output": 20,
+   "created": 1797877359,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.6",
+   "context": 1000000,
+   "input": 2,
+   "output": 10,
+   "created": 1797877358,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "anthropic/claude-fable-5.2",
+   "context": 1000000,
+   "input": 8,
+   "output": 40,
+   "created": 1794253781,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "anthropic/claude-mythos-5.2",
+   "context": 1000000,
+   "input": 8,
+   "output": 40,
+   "created": 1794189415,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "anthropic/claude-mythos-5",
+   "context": 1000000,
+   "input": 10,
+   "output": 50,
+   "created": 1793287254,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "anthropic/claude-mythos-5.1",
+   "context": 1000000,
+   "input": 10,
+   "output": 50,
+   "created": 1793287252,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "anthropic/claude-haiku-5.5",
+   "context": 1000000,
+   "input": 0.1,
+   "output": 0.5,
+   "created": 1791397883,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "anthropic/claude-sonnet-5.5",
+   "context": 1000000,
+   "input": 2,
+   "output": 10,
+   "created": 1790618686,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "context": 1048576,
+   "input": 0.02,
+   "output": 0.1,
+   "created": 1797250980,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "context": 1048576,
+   "input": 0.098,
+   "output": 0.294,
+   "created": 1792225624,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "context": 1048576,
+   "input": 0.05,
+   "output": 0.24,
+   "created": 1789021285,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-vision-exp",
+   "context": 1048576,
+   "input": 0.2156,
+   "output": 0.6468,
+   "created": 1787311563,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro-0813",
+   "context": 1048576,
+   "input": 1.32,
+   "output": 3.96,
+   "created": 1786549364,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash-0731",
+   "context": 1048576,
+   "input": 0.06,
+   "output": 0.18,
+   "created": 1785478908,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "context": 1048576,
+   "input": 0.89,
+   "output": 1.5069,
+   "created": 1777000679,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "deepseek/deepseek-v4-flash",
+   "context": 1048576,
+   "input": 0.09,
+   "output": 0.18,
+   "created": 1777000666,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "google/gemini-helium",
+   "context": 1048576,
+   "input": 1.5,
+   "output": 7.5,
+   "created": 1797612338,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "google/lyria-4",
+   "context": 1048576,
+   "input": 0,
+   "output": 0,
+   "created": 1797376078,
+   "reasoning": false,
+   "vision": false
+  },
+  {
+   "id": "google/gemini-nano-banana-3",
+   "context": 131072,
+   "input": 1.5,
+   "output": 7.5,
+   "created": 1796749366,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "google/gemini-4-neon",
+   "context": 1048576,
+   "input": 3,
+   "output": 15,
+   "created": 1795006977,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "google/gemini-4-hydrogen",
+   "context": 1048576,
+   "input": 1.5,
+   "output": 7.5,
+   "created": 1794506460,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "google/gemini-4-carbon",
+   "context": 1048576,
+   "input": 4,
+   "output": 20,
+   "created": 1794326871,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "google/gemini-omni-1.2-flash",
+   "context": 131072,
+   "input": 1.5,
+   "output": 9,
+   "created": 1793898961,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "google/gemini-omni-1.1-flash",
+   "context": 131072,
+   "input": 1.5,
+   "output": 9,
+   "created": 1793825668,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "context": 1048576,
+   "input": 0.06,
+   "output": 0.36,
+   "created": 1796350868,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "qwen/qwen4-max",
+   "context": 1000000,
+   "input": 1.425,
+   "output": 4.275,
+   "created": 1794795526,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "qwen/qwen3.8-max-prime",
+   "context": 1000000,
+   "input": 4,
+   "output": 12,
+   "created": 1790191228,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "qwen/qwen3.8-omni-flash",
+   "context": 1000000,
+   "input": 0.15,
+   "output": 0.47,
+   "created": 1789959954,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "qwen/qwen3.8-max-0902",
+   "context": 1000000,
+   "input": 2,
+   "output": 6,
+   "created": 1788469704,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "qwen/qwen3.8-flash",
+   "context": 1000000,
+   "input": 0.15,
+   "output": 0.47,
+   "created": 1787773060,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "qwen/qwen3.8-27b",
+   "context": 1024000,
+   "input": 0.06,
+   "output": 1.96,
+   "created": 1786722910,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "qwen/qwen3.8-2.4t-a95b",
+   "context": 1000000,
+   "input": 2,
+   "output": 6,
+   "created": 1786551702,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "moonshotai/kimi-k3.2-flash",
+   "context": 1048576,
+   "input": 0.3,
+   "output": 1.2,
+   "created": 1798207066,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "moonshotai/kimi-k3.1-pro",
+   "context": 1048576,
+   "input": 0.3,
+   "output": 8,
+   "created": 1792778188,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "moonshotai/kimi-k3",
+   "context": 1048576,
+   "input": 0.192,
+   "output": 15.9,
+   "created": 1784215858,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "moonshotai/kimi-k2.7-code",
+   "context": 262144,
+   "input": 0.63,
+   "output": 3.5,
+   "created": 1781266361,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "moonshotai/kimi-k2.6",
+   "context": 262144,
+   "input": 0.65,
+   "output": 3.41,
+   "created": 1776699402,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "moonshotai/kimi-k2.5",
+   "context": 262144,
+   "input": 0.6,
+   "output": 3,
+   "created": 1769487076,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "x-ai/grok-4.7",
+   "context": 500000,
+   "input": 2,
+   "output": 6,
+   "created": 1790007541,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "x-ai/grok-4.6",
+   "context": 500000,
+   "input": 2,
+   "output": 6,
+   "created": 1786548957,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "x-ai/grok-4.5",
+   "context": 500000,
+   "input": 2,
+   "output": 6,
+   "created": 1783523154,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "x-ai/grok-4.3",
+   "context": 1000000,
+   "input": 1.25,
+   "output": 2.5,
+   "created": 1777591821,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "x-ai/grok-4.20-multi-agent",
+   "context": 2000000,
+   "input": 1.25,
+   "output": 2.5,
+   "created": 1774979158,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "x-ai/grok-4.20",
+   "context": 2000000,
+   "input": 1.25,
+   "output": 2.5,
+   "created": 1774979019,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "meta-llama/llama-guard-4-12b",
+   "context": 163840,
+   "input": 0.18,
+   "output": 0.18,
+   "created": 1745975193,
+   "reasoning": false,
+   "vision": true
+  },
+  {
+   "id": "meta-llama/llama-4-maverick",
+   "context": 524288,
+   "input": 0.35,
+   "output": 1,
+   "created": 1743881822,
+   "reasoning": false,
+   "vision": true
+  },
+  {
+   "id": "meta-llama/llama-4-scout",
+   "context": 1310720,
+   "input": 0.1,
+   "output": 0.3,
+   "created": 1743881519,
+   "reasoning": false,
+   "vision": true
+  },
+  {
+   "id": "meta-llama/llama-3.3-70b-instruct",
+   "context": 131072,
+   "input": 0.59,
+   "output": 0.79,
+   "created": 1733506137,
+   "reasoning": false,
+   "vision": false
+  },
+  {
+   "id": "meta-llama/llama-3.2-3b-instruct",
+   "context": 131072,
+   "input": 0.05,
+   "output": 0.33,
+   "created": 1727222400,
+   "reasoning": false,
+   "vision": false
+  },
+  {
+   "id": "meta-llama/llama-3.1-70b-instruct",
+   "context": 131072,
+   "input": 0.72,
+   "output": 0.72,
+   "created": 1721692800,
+   "reasoning": false,
+   "vision": false
+  },
+  {
+   "id": "meta-llama/llama-3.1-8b-instruct",
+   "context": 131072,
+   "input": 0.02,
+   "output": 0.04,
+   "created": 1721692800,
+   "reasoning": false,
+   "vision": false
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "context": 1048576,
+   "input": 0.084,
+   "output": 0.24,
+   "created": 1797522689,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "context": 1048576,
+   "input": 0.042,
+   "output": 0.12,
+   "created": 1797522689,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "mistralai/pixtral-large-2502",
+   "context": 128000,
+   "input": 2,
+   "output": 6,
+   "created": 1795135865,
+   "reasoning": false,
+   "vision": true
+  },
+  {
+   "id": "mistralai/mistral-large-4-0",
+   "context": 1048576,
+   "input": 0.7,
+   "output": 2.1,
+   "created": 1791294122,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "mistralai/mistral-medium-3-5",
+   "context": 262144,
+   "input": 1.5,
+   "output": 7.5,
+   "created": 1777570439,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "mistralai/mistral-small-2603",
+   "context": 262144,
+   "input": 0.15,
+   "output": 0.6,
+   "created": 1773695685,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "mistralai/ministral-14b-2512",
+   "context": 262144,
+   "input": 0.2,
+   "output": 0.2,
+   "created": 1764681735,
+   "reasoning": false,
+   "vision": true
+  },
+  {
+   "id": "mistralai/ministral-8b-2512",
+   "context": 262144,
+   "input": 0.15,
+   "output": 0.15,
+   "created": 1764681654,
+   "reasoning": false,
+   "vision": true
+  },
+  {
+   "id": "z-ai/glm-5.4",
+   "context": 1048576,
+   "input": 1.4,
+   "output": 4.4,
+   "created": 1796186836,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "z-ai/glm-5.3-flashx-legal",
+   "context": 1048576,
+   "input": 0.37,
+   "output": 1.25,
+   "created": 1793626154,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "z-ai/glm-5.3-prime",
+   "context": 1000000,
+   "input": 1.68,
+   "output": 5.28,
+   "created": 1790199651,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "z-ai/glm-5.3-flashx",
+   "context": 1048576,
+   "input": 0.37,
+   "output": 1.25,
+   "created": 1789744020,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "z-ai/glm-5.3-flash",
+   "context": 1048576,
+   "input": 0.075,
+   "output": 0.25,
+   "created": 1787752741,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "z-ai/glm-5.3",
+   "context": 1048576,
+   "input": 0.45,
+   "output": 2,
+   "created": 1787086655,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "z-ai/glm-5.2",
+   "context": 1048576,
+   "input": 0.62,
+   "output": 2.42,
+   "created": 1781631930,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "context": 204800,
+   "input": 1.95,
+   "output": 6.2,
+   "created": 1775578025,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "minimax/minimax-m4",
+   "context": 1048576,
+   "input": 0.8,
+   "output": 3.1,
+   "created": 1796311489,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "context": 1048576,
+   "input": 0.15,
+   "output": 0.6,
+   "created": 1792379569,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "minimax/minimax-m3",
+   "context": 1048576,
+   "input": 0.3,
+   "output": 1.2,
+   "created": 1780245374,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "minimax/minimax-m2.7",
+   "context": 196608,
+   "input": 0.6,
+   "output": 1.8,
+   "created": 1773836697,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "minimax/minimax-m2.5",
+   "context": 65536,
+   "input": 0.3,
+   "output": 1.2,
+   "created": 1770908502,
+   "reasoning": true,
+   "vision": false
+  },
+  {
+   "id": "bytedance-seed/seed-2-1-turbo",
+   "context": 262144,
+   "input": 0.5,
+   "output": 2.5,
+   "created": 1786552176,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "bytedance-seed/seed-2.0-lite",
+   "context": 262144,
+   "input": 0.25,
+   "output": 2,
+   "created": 1773157231,
+   "reasoning": true,
+   "vision": true
+  },
+  {
+   "id": "bytedance-seed/seed-2.0-mini",
+   "context": 262144,
+   "input": 0.1,
+   "output": 0.4,
+   "created": 1772131107,
+   "reasoning": true,
+   "vision": true
+  }
+ ],
+ "modelTime": "2026-12-28T04:12:02.481Z",
+ "changes": [],
+ "history": [
+  {
+   "source": 7,
+   "title": "Search API 支持图片搜索",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.358",
+   "time": "2026-12-24T03:55:01.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.357",
+   "time": "2026-12-23T03:05:04.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+  },
+  {
+   "source": 5,
+   "title": "Codex 更新 · rust-v0.180.0",
+   "time": "2026-12-23T01:47:07.000Z",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+  },
+  {
+   "source": 5,
+   "title": "Add sound to your projects in ChatGPT and Codex",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 8,
+   "title": "How we got Gemini back to the frontier",
+   "time": "2026-12-22T19:20:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
+  },
+  {
+   "source": 5,
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "time": "2026-12-22T19:00:00.000Z",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.356",
+   "time": "2026-12-22T18:45:18.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+  },
+  {
+   "source": 5,
+   "title": "An update on OpenAI’s approach to safety cases",
+   "time": "2026-12-22T12:00:00.000Z",
+   "url": "https://openai.com/index/openai-safety-cases-update"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.355",
+   "time": "2026-12-22T05:55:45.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
+  },
+  {
+   "source": 5,
+   "title": "Opening an OpenAI Office in Canada",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada"
+  },
+  {
+   "source": 5,
+   "title": "Your dot can follow along in meetings",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Your%20dot%20can%20follow%20along%20in%20meetings"
+  },
+  {
+   "source": 6,
+   "title": "Projects can now message each other",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://claude.com/changelog/projects-can-message-each-other"
+  },
+  {
+   "source": 12,
+   "title": "Kimi K3.2 Flash",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  {
+   "source": 8,
+   "title": "70 of our most helpful tips and prompts of 2026",
+   "time": "2026-12-21T16:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+  },
+  {
+   "source": 5,
+   "title": "Introducing OpenAI Voyager",
+   "time": "2026-12-21T14:00:00.000Z",
+   "url": "https://openai.com/index/voyager"
+  },
+  {
+   "source": 5,
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "time": "2026-12-21T06:00:00.000Z",
+   "url": "https://openai.com/index/gpt-ada-physics"
+  },
+  {
+   "source": 5,
+   "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+  },
+  {
+   "source": 5,
+   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+  },
+  {
+   "source": 6,
+   "title": "You can now choose a model and effort level in Claude Duet",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"
+  },
+  {
+   "source": 6,
+   "title": "Better time estimates in Claude Opus 5.6 and Claude Sonnet 5.6",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/better-time-estimates"
+  },
+  {
+   "source": 6,
+   "title": "Claude Opus 5.6 and data retention",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+  },
+  {
+   "source": 6,
+   "title": "Thinking is always on in Claude Sonnet 5.6",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on"
+  },
+  {
+   "source": 6,
+   "title": "Structured outputs change on Claude Opus 5.6 and Claude Sonnet 5.6",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/structured-outputs-v2"
+  },
+  {
+   "source": 6,
+   "title": "Thinking summaries no longer stream on Claude Opus 5.6 and Claude Sonnet 5.6",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/thinking-summaries-no-longer-stream"
+  },
+  {
+   "source": 6,
+   "title": "Introducing Claude 3D Builds, now in beta",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+  },
+  {
+   "source": 6,
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "source": 6,
+   "title": "Admin API now returns Claude Academy enrollments",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
+  },
+  {
+   "source": 8,
+   "title": "Introducing Gemini Helium",
+   "time": "2026-12-18T16:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  {
+   "source": 5,
+   "title": "How we built Intelligent UI in ChatGPT",
+   "time": "2026-12-18T08:00:00.000Z",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui"
+  },
+  {
+   "source": 5,
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "time": "2026-12-18T08:00:00.000Z",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2"
+  },
+  {
+   "source": 5,
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "time": "2026-12-18T00:00:00.000Z",
+   "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+  },
+  {
+   "source": 5,
+   "title": "Live 1.2, video, and screen sharing in ChatGPT Voice",
+   "time": "2026-12-18T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Live%201.2%2C%20video%2C%20and%20screen%20sharing%20in%20ChatGPT%20Voice"
+  },
+  {
+   "source": 5,
+   "title": "Support for Intel-based Macs ends January 15, 2027",
+   "time": "2026-12-18T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Support%20for%20Intel%2Dbased%20Macs%20ends%20January%2015%2C%202027"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.1",
+   "time": "2026-12-17T20:49:21.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
+  },
+  {
+   "source": 8,
+   "title": "A new fund to help scientists validate AI-generated ideas",
+   "time": "2026-12-17T17:00:00.000Z",
+   "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
+  },
+  {
+   "source": 8,
+   "title": "What artists taught us about creative tools in 2026",
+   "time": "2026-12-17T14:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
+  },
+  {
+   "source": 5,
+   "title": "Your dot on Apple Watch",
+   "time": "2026-12-17T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Your%20dot%20on%20Apple%20Watch"
+  },
+  {
+   "source": 5,
+   "title": "Use Reminders, Contacts, Home and Alarms on iPhone",
+   "time": "2026-12-17T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Use%20Reminders%2C%20Contacts%2C%20Home%20and%20Alarms%20on%20iPhone"
+  },
+  {
+   "source": 8,
+   "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "time": "2026-12-16T20:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
+   "source": 8,
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "time": "2026-12-16T16:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.0",
+   "time": "2026-12-15T21:16:30.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
+  },
+  {
+   "source": 8,
+   "title": "Gemini Decision 2: A frontier decision model",
+   "time": "2026-12-15T21:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+  },
+  {
+   "source": 8,
+   "title": "A more helpful creative agent in Google Flow",
+   "time": "2026-12-15T18:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
+  {
+   "source": 8,
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "time": "2026-12-15T17:30:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+  },
+  {
+   "source": 5,
+   "title": "Email your dot on ChatGPT Plus",
+   "time": "2026-12-15T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Email%20your%20dot%20on%20ChatGPT%20Plus"
+  },
+  {
+   "source": 5,
+   "title": "Updated voices in Read Aloud",
+   "time": "2026-12-15T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Updated%20voices%20in%20Read%20Aloud"
+  },
+  {
+   "source": 5,
+   "title": "Chat and Work are now in one place",
+   "time": "2026-12-14T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Chat%20and%20Work%20are%20now%20in%20one%20place"
+  },
+  {
+   "source": 5,
+   "title": "Skydive in ChatGPT for Mac",
+   "time": "2026-12-14T00:00:00.000Z",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Skydive%20in%20ChatGPT%20for%20Mac"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4.1-Flash-1214 更新",
+   "time": "2026-12-14T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-3.1-tts-flash",
+   "time": "2026-12-09T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#tts-flash-germany-cn-2026-12-09"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-3.1-understanding",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#understanding-cn-beijing-2026-12-08"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-3.1-understanding",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#understanding-ap-southeast-1-2026-12-08"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-text-embedding",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-08-sg-global"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-plus、qwen3.8-flash、qwen-image-3.0-pro",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-08-qwen-global"
+  },
+  {
+   "source": 7,
+   "title": "发布全家桶应用 API",
+   "time": "2026-11-13T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E5%8F%91%E5%B8%83%E5%85%A8%E5%AE%B6%E6%A1%B6%E5%BA%94%E7%94%A8-api"
+  },
+  {
+   "source": 12,
+   "title": "Kimi K3.1 Pro",
+   "time": "2026-10-24T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro"
+  },
+  {
+   "source": 7,
+   "title": "开放自研搜索 API",
+   "time": "2026-10-17T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#%E5%BC%80%E6%94%BE%E8%87%AA%E7%A0%94%E6%90%9C%E7%B4%A2-api"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4.1-Flash-1017 更新",
+   "time": "2026-10-17T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1017-%E6%9B%B4%E6%96%B0"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4.1-Flash 发布",
+   "time": "2026-09-10T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-%E5%8F%91%E5%B8%83"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4-Flash-Vision-Exp 发布",
+   "time": "2026-08-21T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v4-flash-vision-exp-%E5%8F%91%E5%B8%83"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4-Pro 更新",
+   "time": "2026-08-13T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v4-pro-%E6%9B%B4%E6%96%B0"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4-Flash 更新",
+   "time": "2026-07-31T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v4-flash-%E6%9B%B4%E6%96%B0"
+  },
+  {
+   "source": 12,
+   "title": "PerceptionBench",
+   "time": "2026-07-16T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/perception-bench"
+  },
+  {
+   "source": 7,
+   "title": "DeepSeek-V4",
+   "time": "2026-04-24T00:00:00.000Z",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v4"
+  },
+  {
+   "source": 12,
+   "title": "Agent Swarm",
+   "time": "2026-02-09T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/agent-swarm"
+  },
+  {
+   "source": 12,
+   "title": "Kimi K2.5",
+   "time": "2026-01-27T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-k2-5"
+  },
+  {
+   "source": 12,
+   "title": "Kimi K2 Thinking",
+   "time": "2025-11-06T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-k2-thinking"
+  },
+  {
+   "source": 12,
+   "title": "Kimi K2",
+   "time": "2025-07-11T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-k2"
+  }
+ ]
+}
