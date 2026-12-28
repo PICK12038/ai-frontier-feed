@@ -1,6 +1,6 @@
 {
  "version": 1,
- "time": "2026-12-28T04:16:03.091Z",
+ "time": "2026-12-28T13:14:34.797Z",
  "stories": [
   {
    "source": 7,
@@ -16,27 +16,39 @@
   },
   {
    "source": 16,
-   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41456"
+   "url": "https://arxiv.org/abs/2612.40707"
   },
   {
    "source": 16,
-   "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "title": "Motion World Models for Robot Control",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40783"
+   "url": "https://arxiv.org/abs/2612.41448"
   },
   {
    "source": 16,
-   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41052"
+   "url": "https://arxiv.org/abs/2612.40750"
   },
   {
    "source": 16,
-   "title": "Knowledge Distillation as Conditional Generation",
+   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2507.14503"
+   "url": "https://arxiv.org/abs/2612.41334"
+  },
+  {
+   "source": 16,
+   "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40423"
+  },
+  {
+   "source": 16,
+   "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40471"
   },
   {
    "source": 6,
@@ -55,30 +67,6 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
-  },
-  {
-   "source": 16,
-   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.37610"
-  },
-  {
-   "source": 16,
-   "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.39241"
-  },
-  {
-   "source": 16,
-   "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40074"
-  },
-  {
-   "source": 16,
-   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.38130"
   },
   {
    "source": 8,
@@ -133,6 +121,18 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  {
+   "source": 16,
+   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37545"
+  },
+  {
+   "source": 16,
+   "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37753"
   },
   {
    "source": 8,
@@ -220,15 +220,15 @@
   },
   {
    "source": 16,
-   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
    "time": "2026-12-21T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.34357"
+   "url": "https://arxiv.org/abs/2612.27098"
   },
   {
    "source": 16,
-   "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
-   "time": "2026-12-21T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.35525"
+   "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+   "time": "2026-12-19T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.32646"
   },
   {
    "source": 8,
@@ -634,8 +634,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash-1017",
    "context": 1048576,
-   "input": 0.098,
-   "output": 0.294,
+   "input": 0.04,
+   "output": 0.3,
    "created": 1792225624,
    "reasoning": true,
    "vision": true
@@ -769,8 +769,8 @@
   {
    "id": "qwen/qwen4-35b-a3b",
    "context": 1048576,
-   "input": 0.06,
-   "output": 0.36,
+   "input": 0.02,
+   "output": 0.15,
    "created": 1796350868,
    "reasoning": true,
    "vision": true
@@ -1226,8 +1226,33 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-28T04:16:03.091Z",
- "changes": [],
+ "modelTime": "2026-12-28T13:14:34.797Z",
+ "changes": [
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "time": "2026-12-28T13:14:34.797Z",
+   "from": [
+    0.06,
+    0.36
+   ],
+   "to": [
+    0.02,
+    0.15
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1017",
+   "time": "2026-12-28T13:14:34.797Z",
+   "from": [
+    0.098,
+    0.294
+   ],
+   "to": [
+    0.04,
+    0.3
+   ]
+  }
+ ],
  "history": [
   {
    "source": 7,
@@ -1243,27 +1268,39 @@
   },
   {
    "source": 16,
-   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41456"
+   "url": "https://arxiv.org/abs/2612.40707"
   },
   {
    "source": 16,
-   "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "title": "Motion World Models for Robot Control",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40783"
+   "url": "https://arxiv.org/abs/2612.41448"
   },
   {
    "source": 16,
-   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41052"
+   "url": "https://arxiv.org/abs/2612.40750"
   },
   {
    "source": 16,
-   "title": "Knowledge Distillation as Conditional Generation",
+   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2507.14503"
+   "url": "https://arxiv.org/abs/2612.41334"
+  },
+  {
+   "source": 16,
+   "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40423"
+  },
+  {
+   "source": 16,
+   "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40471"
   },
   {
    "source": 6,
@@ -1282,30 +1319,6 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
-  },
-  {
-   "source": 16,
-   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.37610"
-  },
-  {
-   "source": 16,
-   "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.39241"
-  },
-  {
-   "source": 16,
-   "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40074"
-  },
-  {
-   "source": 16,
-   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.38130"
   },
   {
    "source": 8,
@@ -1360,6 +1373,18 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  {
+   "source": 16,
+   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37545"
+  },
+  {
+   "source": 16,
+   "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37753"
   },
   {
    "source": 8,
@@ -1447,15 +1472,15 @@
   },
   {
    "source": 16,
-   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
    "time": "2026-12-21T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.34357"
+   "url": "https://arxiv.org/abs/2612.27098"
   },
   {
    "source": 16,
-   "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
-   "time": "2026-12-21T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.35525"
+   "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+   "time": "2026-12-19T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.32646"
   },
   {
    "source": 8,
@@ -1702,6 +1727,66 @@
    "title": "Kimi K2",
    "time": "2025-07-11T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k2"
+  },
+  {
+   "source": 16,
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41456"
+  },
+  {
+   "source": 16,
+   "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40783"
+  },
+  {
+   "source": 16,
+   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41052"
+  },
+  {
+   "source": 16,
+   "title": "Knowledge Distillation as Conditional Generation",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2507.14503"
+  },
+  {
+   "source": 16,
+   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37610"
+  },
+  {
+   "source": 16,
+   "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39241"
+  },
+  {
+   "source": 16,
+   "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40074"
+  },
+  {
+   "source": 16,
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.38130"
+  },
+  {
+   "source": 16,
+   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.34357"
+  },
+  {
+   "source": 16,
+   "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35525"
   }
  ]
 }
