@@ -1,6 +1,6 @@
 {
  "version": 1,
- "time": "2026-12-28T04:12:02.481Z",
+ "time": "2026-12-28T04:16:03.091Z",
  "stories": [
   {
    "source": 7,
@@ -13,6 +13,30 @@
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 16,
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41456"
+  },
+  {
+   "source": 16,
+   "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40783"
+  },
+  {
+   "source": 16,
+   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41052"
+  },
+  {
+   "source": 16,
+   "title": "Knowledge Distillation as Conditional Generation",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2507.14503"
   },
   {
    "source": 6,
@@ -31,6 +55,30 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 16,
+   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37610"
+  },
+  {
+   "source": 16,
+   "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39241"
+  },
+  {
+   "source": 16,
+   "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40074"
+  },
+  {
+   "source": 16,
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.38130"
   },
   {
    "source": 8,
@@ -169,6 +217,18 @@
    "title": "Admin API now returns Claude Academy enrollments",
    "time": "2026-12-21T00:00:00.000Z",
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
+  },
+  {
+   "source": 16,
+   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.34357"
+  },
+  {
+   "source": 16,
+   "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35525"
   },
   {
    "source": 8,
@@ -1166,7 +1226,7 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-28T04:12:02.481Z",
+ "modelTime": "2026-12-28T04:16:03.091Z",
  "changes": [],
  "history": [
   {
@@ -1180,6 +1240,30 @@
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 16,
+   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41456"
+  },
+  {
+   "source": 16,
+   "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40783"
+  },
+  {
+   "source": 16,
+   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41052"
+  },
+  {
+   "source": 16,
+   "title": "Knowledge Distillation as Conditional Generation",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2507.14503"
   },
   {
    "source": 6,
@@ -1198,6 +1282,30 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 16,
+   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37610"
+  },
+  {
+   "source": 16,
+   "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39241"
+  },
+  {
+   "source": 16,
+   "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40074"
+  },
+  {
+   "source": 16,
+   "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.38130"
   },
   {
    "source": 8,
@@ -1336,6 +1444,18 @@
    "title": "Admin API now returns Claude Academy enrollments",
    "time": "2026-12-21T00:00:00.000Z",
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
+  },
+  {
+   "source": 16,
+   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.34357"
+  },
+  {
+   "source": 16,
+   "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35525"
   },
   {
    "source": 8,
