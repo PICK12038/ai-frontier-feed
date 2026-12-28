@@ -1,0 +1,24 @@
+name: Update public AI index
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  push:
+    paths: ['collect.mjs', '.github/workflows/index.yml']
+permissions:
+  contents: write
+concurrency: frontier-index
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: node collect.mjs
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- index.json
+          git diff --quiet --cached || git commit -m "Refresh public AI metadata"
+          git push origin HEAD:main
