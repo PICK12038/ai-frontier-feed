@@ -1,6 +1,6 @@
 {
  "version": 1,
- "time": "2026-12-28T13:14:34.797Z",
+ "time": "2026-12-28T23:24:26.718Z",
  "stories": [
   {
    "source": 7,
@@ -13,6 +13,18 @@
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 16,
+   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40160"
+  },
+  {
+   "source": 16,
+   "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40950"
   },
   {
    "source": 16,
@@ -33,24 +45,6 @@
    "url": "https://arxiv.org/abs/2612.40750"
   },
   {
-   "source": 16,
-   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41334"
-  },
-  {
-   "source": 16,
-   "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40423"
-  },
-  {
-   "source": 16,
-   "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40471"
-  },
-  {
    "source": 6,
    "title": "Claude Code 更新 · v2.1.357",
    "time": "2026-12-23T03:05:04.000Z",
@@ -67,6 +61,12 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 16,
+   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.38166"
   },
   {
    "source": 8,
@@ -127,12 +127,6 @@
    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.37545"
-  },
-  {
-   "source": 16,
-   "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-   "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.37753"
   },
   {
    "source": 8,
@@ -301,6 +295,12 @@
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "time": "2026-12-16T20:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
+   "source": 16,
+   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+   "time": "2026-12-16T16:47:52.000Z",
+   "url": "https://arxiv.org/abs/2612.27322"
   },
   {
    "source": 8,
@@ -679,8 +679,8 @@
   {
    "id": "deepseek/deepseek-v4-pro",
    "context": 1048576,
-   "input": 0.89,
-   "output": 1.5069,
+   "input": 0.85866,
+   "output": 1.5217,
    "created": 1777000679,
    "reasoning": true,
    "vision": false
@@ -1165,8 +1165,8 @@
   {
    "id": "minimax/minimax-m3.1-flash",
    "context": 1048576,
-   "input": 0.15,
-   "output": 0.6,
+   "input": 0.075,
+   "output": 0.3,
    "created": 1792379569,
    "reasoning": true,
    "vision": true
@@ -1226,8 +1226,32 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-28T13:14:34.797Z",
+ "modelTime": "2026-12-28T23:24:26.718Z",
  "changes": [
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "time": "2026-12-28T23:24:26.718Z",
+   "from": [
+    0.15,
+    0.6
+   ],
+   "to": [
+    0.075,
+    0.3
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "time": "2026-12-28T23:24:26.718Z",
+   "from": [
+    0.89,
+    1.5069
+   ],
+   "to": [
+    0.85866,
+    1.5217
+   ]
+  },
   {
    "id": "qwen/qwen4-35b-a3b",
    "time": "2026-12-28T13:14:34.797Z",
@@ -1268,6 +1292,18 @@
   },
   {
    "source": 16,
+   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40160"
+  },
+  {
+   "source": 16,
+   "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40950"
+  },
+  {
+   "source": 16,
    "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
    "time": "2026-12-24T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.40707"
@@ -1283,24 +1319,6 @@
    "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
    "time": "2026-12-24T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.40750"
-  },
-  {
-   "source": 16,
-   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41334"
-  },
-  {
-   "source": 16,
-   "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40423"
-  },
-  {
-   "source": 16,
-   "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40471"
   },
   {
    "source": 6,
@@ -1319,6 +1337,12 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 16,
+   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.38166"
   },
   {
    "source": 8,
@@ -1379,12 +1403,6 @@
    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.37545"
-  },
-  {
-   "source": 16,
-   "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
-   "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.37753"
   },
   {
    "source": 8,
@@ -1553,6 +1571,12 @@
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "time": "2026-12-16T20:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
+   "source": 16,
+   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+   "time": "2026-12-16T16:47:52.000Z",
+   "url": "https://arxiv.org/abs/2612.27322"
   },
   {
    "source": 8,
@@ -1727,6 +1751,30 @@
    "title": "Kimi K2",
    "time": "2025-07-11T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k2"
+  },
+  {
+   "source": 16,
+   "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41334"
+  },
+  {
+   "source": 16,
+   "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40423"
+  },
+  {
+   "source": 16,
+   "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40471"
+  },
+  {
+   "source": 16,
+   "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37753"
   },
   {
    "source": 16,
