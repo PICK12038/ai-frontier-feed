@@ -1,12 +1,12 @@
 {
  "version": 1,
- "time": "2026-12-29T12:41:19.862Z",
+ "time": "2026-12-29T13:09:31.587Z",
  "signals": [
   {
    "user": "icedritual",
    "mark": "",
    "checked": 1798548079862,
-   "at": 1798548079862,
+   "at": 1798549771587,
    "rows": [
     {
      "user": "icedritual",
@@ -20,7 +20,7 @@
    "user": "testingcatalog",
    "mark": "business",
    "checked": 1798548079862,
-   "at": 1798548079862,
+   "at": 1798549771587,
    "rows": [
     {
      "user": "testingcatalog",
@@ -100,14 +100,14 @@
    "user": "btibor91",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798548079862,
+   "at": 1798549771587,
    "rows": []
   },
   {
    "user": "ArtificialAnlys",
    "mark": "business",
    "checked": 1798548079862,
-   "at": 1798548079862,
+   "at": 1798549771587,
    "rows": [
     {
      "user": "ArtificialAnlys",
@@ -187,8 +187,14 @@
    "user": "kimmonismus",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798548079862,
+   "at": 1798549771587,
    "rows": [
+    {
+     "user": "kimmonismus",
+     "id": "2137897674531565900",
+     "time": "2026-12-29T13:05:00.000Z",
+     "title": "Is AI a bubble? You could have been absolutely right about the internet changing the world and still lost everything investing in the wrong…"
+    },
     {
      "user": "kimmonismus",
      "id": "2137888874214871425",
@@ -254,12 +260,6 @@
      "id": "2137501980746502285",
      "time": "2026-12-28T10:52:39.000Z",
      "title": "Our best leaker has spoken: grok model will perform at the level of Gemini 4 neon, just short of 6.3 astra. I guess Google is going to rus…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137496280930926939",
-     "time": "2026-12-28T10:30:00.000Z",
-     "title": "Looks like one of the first Grok models is about the be released. Vague hinting, but when it even comes from Elon id say its pretty save to …"
     }
    ]
   },
@@ -267,7 +267,7 @@
    "user": "sama",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798548079862,
+   "at": 1798549771587,
    "rows": [
     {
      "user": "sama",
@@ -1521,7 +1521,7 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-29T12:41:19.862Z",
+ "modelTime": "2026-12-29T13:09:31.587Z",
  "changes": [
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
