@@ -1,12 +1,12 @@
 {
  "version": 1,
- "time": "2026-12-29T13:09:31.587Z",
+ "time": "2026-12-29T20:48:44.810Z",
  "signals": [
   {
    "user": "icedritual",
    "mark": "",
    "checked": 1798548079862,
-   "at": 1798549771587,
+   "at": 1798577324810,
    "rows": [
     {
      "user": "icedritual",
@@ -20,8 +20,14 @@
    "user": "testingcatalog",
    "mark": "business",
    "checked": 1798548079862,
-   "at": 1798549771587,
+   "at": 1798577324810,
    "rows": [
+    {
+     "user": "testingcatalog",
+     "id": "2138000431728955424",
+     "time": "2026-12-29T19:53:19.000Z",
+     "title": "TELEGRAM 🔥: TinyASR is now the top trending model on Hugging Face. It transcribes speech offline in 75 languages, and each language pack i…"
+    },
     {
      "user": "testingcatalog",
      "id": "2137819739028419047",
@@ -87,12 +93,6 @@
      "id": "2137206228300300321",
      "time": "2026-12-27T15:17:26.000Z",
      "title": "GOOGLE 🔥: DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption. Th…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137199863490085353",
-     "time": "2026-12-27T14:52:09.000Z",
-     "title": "In case you missed it, Mistral Vibe on desktop already has an effort selector. Finally had a chance to test loads of new products more deep…"
     }
    ]
   },
@@ -100,14 +100,14 @@
    "user": "btibor91",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798549771587,
+   "at": 1798577324810,
    "rows": []
   },
   {
    "user": "ArtificialAnlys",
    "mark": "business",
    "checked": 1798548079862,
-   "at": 1798549771587,
+   "at": 1798577324810,
    "rows": [
     {
      "user": "ArtificialAnlys",
@@ -187,8 +187,44 @@
    "user": "kimmonismus",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798549771587,
+   "at": 1798577324810,
    "rows": [
+    {
+     "user": "kimmonismus",
+     "id": "2137987474219790634",
+     "time": "2026-12-29T19:01:50.000Z",
+     "title": "Another day in the singularity. Just today: - Google Geminis Hydrogen and Carbon Code / weights were stolen - someone just casually uploade…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137955806700097677",
+     "time": "2026-12-29T16:56:00.000Z",
+     "title": "The parallels between AI 2027 and what just happened at Google are quite remarkable. In their February 2027 scenario (we are again ahead of…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137955326963933664",
+     "time": "2026-12-29T16:54:05.000Z",
+     "title": "Google confirmed that an attacker stole code from Gemini 4 Carbon and Hydrogen, but notably, it did NOT explicitly rule out the theft of mod…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137939642603180334",
+     "time": "2026-12-29T15:51:46.000Z",
+     "title": "Reading Google's statement, it sounds to me like the model weights of Gemini 4 Hydrogen and Carbon may have been stolen as well. Interestin…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137935337619902566",
+     "time": "2026-12-29T15:34:40.000Z",
+     "title": "Omg. it happend. Google confirms a hacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon over Christmas. On December 24 and 25, the …"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137926626700620147",
+     "time": "2026-12-29T15:00:03.000Z",
+     "title": "Here are my AI predictions for 2027. - AI will see broad adoption in the workplace in 2027. 2026 was mostly a year of trying things out and…"
+    },
     {
      "user": "kimmonismus",
      "id": "2137897674531565900",
@@ -224,42 +260,6 @@
      "id": "2137684703721246740",
      "time": "2026-12-28T22:58:44.000Z",
      "title": "In Germany it’s almost midnight. Going to sleep now. Will probably miss Grok 4.8 release. Hopefully @thsottiaux gifts us another reset, burn…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137648487063781751",
-     "time": "2026-12-28T20:34:49.000Z",
-     "title": "That's some next level excitement for Grok 4.8. SpaceXSI staffs seems very confident about that release. As I already wrote today, leaks pos…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137628633158287519",
-     "time": "2026-12-28T19:15:56.000Z",
-     "title": "support your local AI. Thanks for fighting the good fight @NousResearch"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137596186907529567",
-     "time": "2026-12-28T17:07:00.000Z",
-     "title": ".@OpenAI could do the biggest PR stunt by releasing GPT-oss-2 and show that they are with the people and do they name justice."
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137577607881179470",
-     "time": "2026-12-28T15:53:10.000Z",
-     "title": "Some researchers are already switching from Anthropic to competing AI providers, including some of its strongest potential allies on AI safe…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137558874270146911",
-     "time": "2026-12-28T14:38:44.000Z",
-     "title": "This is what my Reddit feed looks like today after @AnthropicAI’s spyware incident. This might be their PR Armageddon. I’ve never seen back…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137501980746502285",
-     "time": "2026-12-28T10:52:39.000Z",
-     "title": "Our best leaker has spoken: grok model will perform at the level of Gemini 4 neon, just short of 6.3 astra. I guess Google is going to rus…"
     }
    ]
   },
@@ -267,7 +267,7 @@
    "user": "sama",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798549771587,
+   "at": 1798577324810,
    "rows": [
     {
      "user": "sama",
@@ -298,52 +298,46 @@
  ],
  "stories": [
   {
-   "source": 16,
-   "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45090"
+   "source": 8,
+   "title": "60 of our biggest announcements in 2026",
+   "time": "2026-12-29T15:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+  },
+  {
+   "source": 8,
+   "title": "The latest AI news we announced in December 2026",
+   "time": "2026-12-29T15:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
   },
   {
    "source": 16,
-   "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+   "title": "Contextual Person Search with Extended Identity",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44332"
+   "url": "https://arxiv.org/abs/2612.44197"
   },
   {
    "source": 16,
-   "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+   "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45079"
+   "url": "https://arxiv.org/abs/2612.44518"
   },
   {
    "source": 16,
-   "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+   "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44391"
+   "url": "https://arxiv.org/abs/2612.44265"
   },
   {
    "source": 16,
-   "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44940"
+   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42892"
   },
   {
    "source": 16,
-   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45387"
-  },
-  {
-   "source": 16,
-   "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44439"
-  },
-  {
-   "source": 16,
-   "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
-   "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44020"
+   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42984"
   },
   {
    "source": 7,
@@ -352,22 +346,10 @@
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
   },
   {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.358",
-   "time": "2026-12-24T03:55:01.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.357",
-   "time": "2026-12-23T03:05:04.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
-  },
-  {
-   "source": 5,
-   "title": "Codex 更新 · rust-v0.180.0",
-   "time": "2026-12-23T01:47:07.000Z",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+   "source": 16,
+   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41896"
   },
   {
    "source": 5,
@@ -388,22 +370,10 @@
    "url": "https://openai.com/index/chatgpt-financial-services-updates"
   },
   {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.356",
-   "time": "2026-12-22T18:45:18.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
-  },
-  {
    "source": 5,
    "title": "An update on OpenAI’s approach to safety cases",
    "time": "2026-12-22T12:00:00.000Z",
    "url": "https://openai.com/index/openai-safety-cases-update"
-  },
-  {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.355",
-   "time": "2026-12-22T05:55:45.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
   },
   {
    "source": 5,
@@ -431,9 +401,9 @@
   },
   {
    "source": 16,
-   "title": "Decision Assistants",
+   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
    "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.37771"
+   "url": "https://arxiv.org/abs/2612.37636"
   },
   {
    "source": 8,
@@ -521,9 +491,9 @@
   },
   {
    "source": 16,
-   "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+   "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
    "time": "2026-12-19T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.32309"
+   "url": "https://arxiv.org/abs/2612.31986"
   },
   {
    "source": 8,
@@ -563,12 +533,6 @@
   },
   {
    "source": 8,
-   "title": "Gemini CLI 更新 · v0.74.1",
-   "time": "2026-12-17T20:49:21.000Z",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
-  },
-  {
-   "source": 8,
    "title": "A new fund to help scientists validate AI-generated ideas",
    "time": "2026-12-17T17:00:00.000Z",
    "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
@@ -592,6 +556,12 @@
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Use%20Reminders%2C%20Contacts%2C%20Home%20and%20Alarms%20on%20iPhone"
   },
   {
+   "source": 16,
+   "title": "Social Robots and Loneliness: A Meta-Analysis",
+   "time": "2026-12-17T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.31372"
+  },
+  {
    "source": 8,
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "time": "2026-12-16T20:00:00.000Z",
@@ -605,27 +575,9 @@
   },
   {
    "source": 8,
-   "title": "Gemini CLI 更新 · v0.74.0",
-   "time": "2026-12-15T21:16:30.000Z",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
-  },
-  {
-   "source": 8,
    "title": "Gemini Decision 2: A frontier decision model",
    "time": "2026-12-15T21:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-  },
-  {
-   "source": 8,
-   "title": "A more helpful creative agent in Google Flow",
-   "time": "2026-12-15T18:00:00.000Z",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-  },
-  {
-   "source": 8,
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "time": "2026-12-15T17:30:00.000Z",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
   },
   {
    "source": 5,
@@ -656,6 +608,12 @@
    "title": "DeepSeek-V4.1-Flash-1214 更新",
    "time": "2026-12-14T00:00:00.000Z",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0"
+  },
+  {
+   "source": 16,
+   "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+   "time": "2026-12-13T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.21216"
   },
   {
    "source": 9,
@@ -974,7 +932,7 @@
   {
    "id": "deepseek/deepseek-v4-pro",
    "context": 1048576,
-   "input": 0.89,
+   "input": 0.87894,
    "output": 1.5069,
    "created": 1777000679,
    "reasoning": true,
@@ -1064,8 +1022,8 @@
   {
    "id": "qwen/qwen4-35b-a3b",
    "context": 1048576,
-   "input": 0.02,
-   "output": 0.15,
+   "input": 0.06,
+   "output": 0.36,
    "created": 1796350868,
    "reasoning": true,
    "vision": true
@@ -1460,8 +1418,8 @@
   {
    "id": "minimax/minimax-m3.1-flash",
    "context": 1048576,
-   "input": 0.15,
-   "output": 0.6,
+   "input": 0.075,
+   "output": 0.3,
    "created": 1792379569,
    "reasoning": true,
    "vision": true
@@ -1521,8 +1479,44 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-29T13:09:31.587Z",
+ "modelTime": "2026-12-29T20:48:44.810Z",
  "changes": [
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "time": "2026-12-29T20:48:44.810Z",
+   "from": [
+    0.15,
+    0.6
+   ],
+   "to": [
+    0.075,
+    0.3
+   ]
+  },
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "time": "2026-12-29T20:48:44.810Z",
+   "from": [
+    0.02,
+    0.15
+   ],
+   "to": [
+    0.06,
+    0.36
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "time": "2026-12-29T20:48:44.810Z",
+   "from": [
+    0.89,
+    1.5069
+   ],
+   "to": [
+    0.87894,
+    1.5069
+   ]
+  },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "time": "2026-12-29T12:41:19.862Z",
@@ -1610,52 +1604,46 @@
  ],
  "history": [
   {
-   "source": 16,
-   "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45090"
+   "source": 8,
+   "title": "60 of our biggest announcements in 2026",
+   "time": "2026-12-29T15:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+  },
+  {
+   "source": 8,
+   "title": "The latest AI news we announced in December 2026",
+   "time": "2026-12-29T15:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
   },
   {
    "source": 16,
-   "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+   "title": "Contextual Person Search with Extended Identity",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44332"
+   "url": "https://arxiv.org/abs/2612.44197"
   },
   {
    "source": 16,
-   "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+   "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45079"
+   "url": "https://arxiv.org/abs/2612.44518"
   },
   {
    "source": 16,
-   "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+   "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44391"
+   "url": "https://arxiv.org/abs/2612.44265"
   },
   {
    "source": 16,
-   "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44940"
+   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42892"
   },
   {
    "source": 16,
-   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45387"
-  },
-  {
-   "source": 16,
-   "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44439"
-  },
-  {
-   "source": 16,
-   "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
-   "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44020"
+   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42984"
   },
   {
    "source": 7,
@@ -1664,22 +1652,10 @@
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
   },
   {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.358",
-   "time": "2026-12-24T03:55:01.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.357",
-   "time": "2026-12-23T03:05:04.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
-  },
-  {
-   "source": 5,
-   "title": "Codex 更新 · rust-v0.180.0",
-   "time": "2026-12-23T01:47:07.000Z",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+   "source": 16,
+   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41896"
   },
   {
    "source": 5,
@@ -1700,22 +1676,10 @@
    "url": "https://openai.com/index/chatgpt-financial-services-updates"
   },
   {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.356",
-   "time": "2026-12-22T18:45:18.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
-  },
-  {
    "source": 5,
    "title": "An update on OpenAI’s approach to safety cases",
    "time": "2026-12-22T12:00:00.000Z",
    "url": "https://openai.com/index/openai-safety-cases-update"
-  },
-  {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.355",
-   "time": "2026-12-22T05:55:45.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
   },
   {
    "source": 5,
@@ -1743,9 +1707,9 @@
   },
   {
    "source": 16,
-   "title": "Decision Assistants",
+   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
    "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.37771"
+   "url": "https://arxiv.org/abs/2612.37636"
   },
   {
    "source": 8,
@@ -1833,9 +1797,9 @@
   },
   {
    "source": 16,
-   "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+   "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
    "time": "2026-12-19T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.32309"
+   "url": "https://arxiv.org/abs/2612.31986"
   },
   {
    "source": 8,
@@ -1875,12 +1839,6 @@
   },
   {
    "source": 8,
-   "title": "Gemini CLI 更新 · v0.74.1",
-   "time": "2026-12-17T20:49:21.000Z",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
-  },
-  {
-   "source": 8,
    "title": "A new fund to help scientists validate AI-generated ideas",
    "time": "2026-12-17T17:00:00.000Z",
    "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
@@ -1904,6 +1862,12 @@
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Use%20Reminders%2C%20Contacts%2C%20Home%20and%20Alarms%20on%20iPhone"
   },
   {
+   "source": 16,
+   "title": "Social Robots and Loneliness: A Meta-Analysis",
+   "time": "2026-12-17T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.31372"
+  },
+  {
    "source": 8,
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "time": "2026-12-16T20:00:00.000Z",
@@ -1917,27 +1881,9 @@
   },
   {
    "source": 8,
-   "title": "Gemini CLI 更新 · v0.74.0",
-   "time": "2026-12-15T21:16:30.000Z",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
-  },
-  {
-   "source": 8,
    "title": "Gemini Decision 2: A frontier decision model",
    "time": "2026-12-15T21:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
-  },
-  {
-   "source": 8,
-   "title": "A more helpful creative agent in Google Flow",
-   "time": "2026-12-15T18:00:00.000Z",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
-  },
-  {
-   "source": 8,
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "time": "2026-12-15T17:30:00.000Z",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
   },
   {
    "source": 5,
@@ -1968,6 +1914,12 @@
    "title": "DeepSeek-V4.1-Flash-1214 更新",
    "time": "2026-12-14T00:00:00.000Z",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0"
+  },
+  {
+   "source": 16,
+   "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+   "time": "2026-12-13T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.21216"
   },
   {
    "source": 9,
@@ -2082,6 +2034,120 @@
    "title": "Kimi K2",
    "time": "2025-07-11T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k2"
+  },
+  {
+   "source": 16,
+   "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45090"
+  },
+  {
+   "source": 16,
+   "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44332"
+  },
+  {
+   "source": 16,
+   "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45079"
+  },
+  {
+   "source": 16,
+   "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44391"
+  },
+  {
+   "source": 16,
+   "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44940"
+  },
+  {
+   "source": 16,
+   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45387"
+  },
+  {
+   "source": 16,
+   "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44439"
+  },
+  {
+   "source": 16,
+   "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44020"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.358",
+   "time": "2026-12-24T03:55:01.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.357",
+   "time": "2026-12-23T03:05:04.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+  },
+  {
+   "source": 5,
+   "title": "Codex 更新 · rust-v0.180.0",
+   "time": "2026-12-23T01:47:07.000Z",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.356",
+   "time": "2026-12-22T18:45:18.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.355",
+   "time": "2026-12-22T05:55:45.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
+  },
+  {
+   "source": 16,
+   "title": "Decision Assistants",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37771"
+  },
+  {
+   "source": 16,
+   "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+   "time": "2026-12-19T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.32309"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.1",
+   "time": "2026-12-17T20:49:21.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.0",
+   "time": "2026-12-15T21:16:30.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
+  },
+  {
+   "source": 8,
+   "title": "A more helpful creative agent in Google Flow",
+   "time": "2026-12-15T18:00:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+  },
+  {
+   "source": 8,
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "time": "2026-12-15T17:30:00.000Z",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
   },
   {
    "source": 16,
