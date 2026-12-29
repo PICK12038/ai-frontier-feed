@@ -16,7 +16,7 @@ const urls={
   16:'https://huggingface.co/api/daily_papers?limit=10'
 }
 async function read(url){
- const res=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(24000),headers:{'user-agent':'AI-Frontier-Public-Index/1.0'}})
+ const res=await fetch(url,{redirect:'error',signal:AbortSignal.timeout(/nitter\.gq|teapawt\.org/.test(url)?11500:24000),headers:{'user-agent':'AI-Frontier-Public-Index/1.0'}})
  if(!res.ok)throw Error('HTTP '+res.status)
  const chunks=[]
  let n=0
@@ -73,6 +73,7 @@ function parse(id,s){
 }
 function load(file){try{return JSON.parse(readFileSync(file))}catch{return {}}}
 const old=load('index.json')
+const signalsPromise=import('./signals.mjs').then(m=>m.collectSignals(read,old.signals||[],now)).catch(()=>old.signals||[])
 const entries=await Promise.all(Object.entries(urls).map(async ([id,url])=>{
  try{const a=parse(+id,await read(url)); console.log(id,a.length);return a}
  catch(e){console.log(id,e.message);return []}
@@ -96,6 +97,10 @@ try{
  }
 }catch(e){console.log('catalog',e.message)}
 const history=[...stories,...(old.history||[])].filter((j,i,a)=>a.findIndex(r=>r.url===j.url)===i).slice(0,500)
-writeFileSync('index.json',JSON.stringify({version:1,time:stamp,stories,models,modelTime,changes:changes.slice(0,80),history},null,1)+'\n')
+const signals=await signalsPromise
+console.log('Public RSS',signals.map(x=>x.user+' '+(x.at===now?'live':'offline')+' '+x.rows.length).join(', '))
+writeFileSync('index.json',JSON.stringify({version:1,time:stamp,signals,stories,models,modelTime,changes:changes.slice(0,80),history},null,1)+'\n')
 console.log('headlines',stories.length,'catalog',models.length,'vendors',new Set(models.map(v=>v.id.split('/')[0])).size)
+
+
 
