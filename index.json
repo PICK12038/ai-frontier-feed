@@ -1,12 +1,30 @@
 {
  "version": 1,
- "time": "2026-12-28T23:24:26.718Z",
+ "time": "2026-12-29T04:50:23.482Z",
  "stories": [
   {
    "source": 7,
    "title": "Search API 支持图片搜索",
    "time": "2026-12-25T00:00:00.000Z",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
+  },
+  {
+   "source": 16,
+   "title": "Code2World2Action: Code-Guided World Action Models",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42338"
+  },
+  {
+   "source": 16,
+   "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41890"
+  },
+  {
+   "source": 16,
+   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42213"
   },
   {
    "source": 6,
@@ -27,24 +45,6 @@
    "url": "https://arxiv.org/abs/2612.40950"
   },
   {
-   "source": 16,
-   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40707"
-  },
-  {
-   "source": 16,
-   "title": "Motion World Models for Robot Control",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41448"
-  },
-  {
-   "source": 16,
-   "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40750"
-  },
-  {
    "source": 6,
    "title": "Claude Code 更新 · v2.1.357",
    "time": "2026-12-23T03:05:04.000Z",
@@ -61,6 +61,12 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 16,
+   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.38874"
   },
   {
    "source": 16,
@@ -124,9 +130,9 @@
   },
   {
    "source": 16,
-   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
    "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.37545"
+   "url": "https://arxiv.org/abs/2612.27445"
   },
   {
    "source": 8,
@@ -211,12 +217,6 @@
    "title": "Admin API now returns Claude Academy enrollments",
    "time": "2026-12-21T00:00:00.000Z",
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
-  },
-  {
-   "source": 16,
-   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-   "time": "2026-12-21T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.27098"
   },
   {
    "source": 16,
@@ -679,8 +679,8 @@
   {
    "id": "deepseek/deepseek-v4-pro",
    "context": 1048576,
-   "input": 0.85866,
-   "output": 1.5217,
+   "input": 0.89,
+   "output": 1.5069,
    "created": 1777000679,
    "reasoning": true,
    "vision": false
@@ -1165,8 +1165,8 @@
   {
    "id": "minimax/minimax-m3.1-flash",
    "context": 1048576,
-   "input": 0.075,
-   "output": 0.3,
+   "input": 0.15,
+   "output": 0.6,
    "created": 1792379569,
    "reasoning": true,
    "vision": true
@@ -1226,8 +1226,32 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-28T23:24:26.718Z",
+ "modelTime": "2026-12-29T04:50:23.482Z",
  "changes": [
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "time": "2026-12-29T04:50:23.482Z",
+   "from": [
+    0.075,
+    0.3
+   ],
+   "to": [
+    0.15,
+    0.6
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "time": "2026-12-29T04:50:23.482Z",
+   "from": [
+    0.85866,
+    1.5217
+   ],
+   "to": [
+    0.89,
+    1.5069
+   ]
+  },
   {
    "id": "minimax/minimax-m3.1-flash",
    "time": "2026-12-28T23:24:26.718Z",
@@ -1285,6 +1309,24 @@
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
   },
   {
+   "source": 16,
+   "title": "Code2World2Action: Code-Guided World Action Models",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42338"
+  },
+  {
+   "source": 16,
+   "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41890"
+  },
+  {
+   "source": 16,
+   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42213"
+  },
+  {
    "source": 6,
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
@@ -1303,24 +1345,6 @@
    "url": "https://arxiv.org/abs/2612.40950"
   },
   {
-   "source": 16,
-   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40707"
-  },
-  {
-   "source": 16,
-   "title": "Motion World Models for Robot Control",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41448"
-  },
-  {
-   "source": 16,
-   "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40750"
-  },
-  {
    "source": 6,
    "title": "Claude Code 更新 · v2.1.357",
    "time": "2026-12-23T03:05:04.000Z",
@@ -1337,6 +1361,12 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 16,
+   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.38874"
   },
   {
    "source": 16,
@@ -1400,9 +1430,9 @@
   },
   {
    "source": 16,
-   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
    "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.37545"
+   "url": "https://arxiv.org/abs/2612.27445"
   },
   {
    "source": 8,
@@ -1487,12 +1517,6 @@
    "title": "Admin API now returns Claude Academy enrollments",
    "time": "2026-12-21T00:00:00.000Z",
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
-  },
-  {
-   "source": 16,
-   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
-   "time": "2026-12-21T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.27098"
   },
   {
    "source": 16,
@@ -1751,6 +1775,36 @@
    "title": "Kimi K2",
    "time": "2025-07-11T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k2"
+  },
+  {
+   "source": 16,
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40707"
+  },
+  {
+   "source": 16,
+   "title": "Motion World Models for Robot Control",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41448"
+  },
+  {
+   "source": 16,
+   "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40750"
+  },
+  {
+   "source": 16,
+   "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37545"
+  },
+  {
+   "source": 16,
+   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.27098"
   },
   {
    "source": 16,
