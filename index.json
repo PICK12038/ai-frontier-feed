@@ -1,12 +1,349 @@
 {
  "version": 1,
- "time": "2026-12-29T06:12:44.367Z",
+ "time": "2026-12-29T12:41:19.862Z",
+ "signals": [
+  {
+   "user": "icedritual",
+   "mark": "",
+   "checked": 1798548079862,
+   "at": 1798548079862,
+   "rows": [
+    {
+     "user": "icedritual",
+     "id": "2137498132665491769",
+     "time": "2026-12-28T10:37:22.000Z",
+     "title": "the new grok model releasing tomorrow is going to be a pleasant year end surprise. AA score 60 :)"
+    }
+   ]
+  },
+  {
+   "user": "testingcatalog",
+   "mark": "business",
+   "checked": 1798548079862,
+   "at": 1798548079862,
+   "rows": [
+    {
+     "user": "testingcatalog",
+     "id": "2137819739028419047",
+     "time": "2026-12-29T07:55:19.000Z",
+     "title": "Imagine if it’s already 2027 and you still don’t have Grok 4.8. I feel like I should have better wishes but my Grok Bot assistant disagree…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137664440602608034",
+     "time": "2026-12-28T21:38:13.000Z",
+     "title": "GOOGLE 🔥: Gemini quota on Antigravity has been reset for all users once again! Testing time! 👀"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137656344710631616",
+     "time": "2026-12-28T21:06:02.000Z",
+     "title": "OPENAI 🥊 APPLE A federal judge ordered OpenAI to hand over documents in their trade-secret lawsuit. OpenAI, io Products, and hardware lea…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137626853649105145",
+     "time": "2026-12-28T19:08:51.000Z",
+     "title": "OPENAI 🔥: Codex Cloud now lets users create and test live iPhone and iPad apps! It works from an iPhone or computer with no Xcode needed. …"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137599319574216724",
+     "time": "2026-12-28T17:19:27.000Z",
+     "title": "MOONSHOT 🔥: Kimi K3.2 Flash is now live on the Kimi API with a 1M-token context window and native image and video input. API pricing is se…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137547265153569203",
+     "time": "2026-12-28T13:52:36.000Z",
+     "title": "OPENAI 🔥: Advertising revenue is expected to cover the full cost of serving all free ChatGPT users in 2027, per Financial Times. ChatGPT a…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137469971995230265",
+     "time": "2026-12-28T08:45:28.000Z",
+     "title": "🗞 DAILY AI BRIEF — Dec 28 🟢 GOOGLE $293 (+1.21%): - Antigravity now lets all users deploy apps directly from remote agents hosted on Google…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137323797128569327",
+     "time": "2026-12-27T23:04:37.000Z",
+     "title": "OPENAI 🔥: ChatGPT is working on a hidden built-in Spotify music player inside chats. Users will be able to connect Spotify to stream full …"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137318526696460621",
+     "time": "2026-12-27T22:43:40.000Z",
+     "title": "SPACEXSI 🔥: Are we getting a hint that Grok 4.8 is about to be finally released tomorrow? At this point, I will take any upgrade to the Gr…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137240276922155176",
+     "time": "2026-12-27T17:32:44.000Z",
+     "title": "GOOGLE 🔥: AI Studio is about to start getting deployments directly from external coding agents. &gt; The new workflow will let users deploy…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137206228300300321",
+     "time": "2026-12-27T15:17:26.000Z",
+     "title": "GOOGLE 🔥: DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption. Th…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137199863490085353",
+     "time": "2026-12-27T14:52:09.000Z",
+     "title": "In case you missed it, Mistral Vibe on desktop already has an effort selector. Finally had a chance to test loads of new products more deep…"
+    }
+   ]
+  },
+  {
+   "user": "btibor91",
+   "mark": "blue",
+   "checked": 1798548079862,
+   "at": 1798548079862,
+   "rows": []
+  },
+  {
+   "user": "ArtificialAnlys",
+   "mark": "business",
+   "checked": 1798548079862,
+   "at": 1798548079862,
+   "rows": [
+    {
+     "user": "ArtificialAnlys",
+     "id": "2137710810671755584",
+     "time": "2026-12-29T00:42:28.000Z",
+     "title": "MOSS AI's MOSS-TTS-2.0-Pro-Preview ranks #1 in Mandarin among models with a public API in the US on the Artificial Analysis Controlled Voice…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2137444847242117145",
+     "time": "2026-12-28T07:05:38.000Z",
+     "title": "What an agent costs depends on more than the model's token pricing. Tokedex measures what drives that cost for your workloads, so you can ma…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2137424155503218836",
+     "time": "2026-12-28T05:43:24.000Z",
+     "title": "Cohere Transcribe 2 ranks #2 among open weights Speech to Text models, and is on the open weights Pareto frontier of accuracy vs. model size…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2136265640675881372",
+     "time": "2026-12-25T00:59:53.000Z",
+     "title": "Alibaba's Qwen Audio 3.1 Realtime Flash scores 84.7 on the Artificial Analysis Speech to Speech Index, at less than half the cost of any hig…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2136162065693966674",
+     "time": "2026-12-24T18:08:19.000Z",
+     "title": "Announcing DeepRSI v1.1 on Artificial Analysis: Hillclimb’s leading private benchmark for evaluating agents on active, real-world ML researc…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2136134871932137658",
+     "time": "2026-12-24T16:20:15.000Z",
+     "title": "Claude Sonnet 5.6 and Claude Opus 5.6 rank #3 and #4 on AA-3D v2, our benchmark of models building interactive 3D scenes Claude Sonnet 5.6 …"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2135980859253825731",
+     "time": "2026-12-24T06:08:16.000Z",
+     "title": "Google's new Gemini Helium scores 50 on the Artificial Analysis Coding Agent Index, 2 points below Gemini 4 Hydrogen while reducing Cost and…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2135832027022971388",
+     "time": "2026-12-23T20:16:51.000Z",
+     "title": "Claude Opus 5.6 gains 14 points over Opus 5.5 to take #1 on the Artificial Analysis Healthcare & Medical Index at 70, with its hallucination…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2135801064142385334",
+     "time": "2026-12-23T18:13:49.000Z",
+     "title": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video Its lead is clearest in Image to Video…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2135548220906598708",
+     "time": "2026-12-23T01:29:07.000Z",
+     "title": "US open weights models have halved their gap to the frontier since May, from more than a year behind to ~6 months, but the best open weights…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2135525886468501630",
+     "time": "2026-12-23T00:00:22.000Z",
+     "title": "Between early October and early December, AMD MI355X’s throughput per MW on DeepSeek V4.1 Flash rose ~2.6x at 100 tokens/s per agent MI355…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2135507990325174478",
+     "time": "2026-12-22T22:49:15.000Z",
+     "title": "In collaboration with Handshake AI, we’re launching VIALS-AA v2, adding 50 private tasks for a 211-task life sciences evaluation @joinHands…"
+    }
+   ]
+  },
+  {
+   "user": "kimmonismus",
+   "mark": "blue",
+   "checked": 1798548079862,
+   "at": 1798548079862,
+   "rows": [
+    {
+     "user": "kimmonismus",
+     "id": "2137888874214871425",
+     "time": "2026-12-29T12:30:02.000Z",
+     "title": "Quick reminder for ChatGPT Pro users: The 62,500 free credits ($2,500) OpenAI gave us back in September are set to expire on December 31 as …"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137824871401099309",
+     "time": "2026-12-29T08:15:42.000Z",
+     "title": "The legend has spoken, *another* Codex reset is incoming. So I think my assumption is correct that we get resets until end of year. 6.3 Ast…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137820556330209368",
+     "time": "2026-12-29T07:58:34.000Z",
+     "title": "Anthropic also put their spyware on iOS and Android devices. Cant make this up. Anthropic also now admits the code could have accessed more…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137691312455643334",
+     "time": "2026-12-28T23:24:59.000Z",
+     "title": "Let’s goo!! Another codex reset incoming. And oh boy do I love the middlefinger to Anthropic. Thanks @thsottiaux and good night (this time …"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137684703721246740",
+     "time": "2026-12-28T22:58:44.000Z",
+     "title": "In Germany it’s almost midnight. Going to sleep now. Will probably miss Grok 4.8 release. Hopefully @thsottiaux gifts us another reset, burn…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137648487063781751",
+     "time": "2026-12-28T20:34:49.000Z",
+     "title": "That's some next level excitement for Grok 4.8. SpaceXSI staffs seems very confident about that release. As I already wrote today, leaks pos…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137628633158287519",
+     "time": "2026-12-28T19:15:56.000Z",
+     "title": "support your local AI. Thanks for fighting the good fight @NousResearch"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137596186907529567",
+     "time": "2026-12-28T17:07:00.000Z",
+     "title": ".@OpenAI could do the biggest PR stunt by releasing GPT-oss-2 and show that they are with the people and do they name justice."
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137577607881179470",
+     "time": "2026-12-28T15:53:10.000Z",
+     "title": "Some researchers are already switching from Anthropic to competing AI providers, including some of its strongest potential allies on AI safe…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137558874270146911",
+     "time": "2026-12-28T14:38:44.000Z",
+     "title": "This is what my Reddit feed looks like today after @AnthropicAI’s spyware incident. This might be their PR Armageddon. I’ve never seen back…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137501980746502285",
+     "time": "2026-12-28T10:52:39.000Z",
+     "title": "Our best leaker has spoken: grok model will perform at the level of Gemini 4 neon, just short of 6.3 astra. I guess Google is going to rus…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2137496280930926939",
+     "time": "2026-12-28T10:30:00.000Z",
+     "title": "Looks like one of the first Grok models is about the be released. Vague hinting, but when it even comes from Elon id say its pretty save to …"
+    }
+   ]
+  },
+  {
+   "user": "sama",
+   "mark": "blue",
+   "checked": 1798548079862,
+   "at": 1798548079862,
+   "rows": [
+    {
+     "user": "sama",
+     "id": "2135841878721589325",
+     "time": "2026-12-23T20:56:00.000Z",
+     "title": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires th…"
+    },
+    {
+     "user": "sama",
+     "id": "2135179055028662577",
+     "time": "2026-12-22T01:02:11.000Z",
+     "title": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:"
+    },
+    {
+     "user": "sama",
+     "id": "2135018874408239401",
+     "time": "2026-12-21T14:25:41.000Z",
+     "title": "A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific disc…"
+    },
+    {
+     "user": "sama",
+     "id": "2133338112294302061",
+     "time": "2026-12-16T23:06:56.000Z",
+     "title": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt."
+    }
+   ]
+  }
+ ],
  "stories": [
   {
    "source": 16,
-   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
-   "time": "2026-12-26T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42483"
+   "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45090"
+  },
+  {
+   "source": 16,
+   "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44332"
+  },
+  {
+   "source": 16,
+   "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45079"
+  },
+  {
+   "source": 16,
+   "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44391"
+  },
+  {
+   "source": 16,
+   "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44940"
+  },
+  {
+   "source": 16,
+   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45387"
+  },
+  {
+   "source": 16,
+   "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44439"
+  },
+  {
+   "source": 16,
+   "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44020"
   },
   {
    "source": 7,
@@ -15,40 +352,10 @@
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
   },
   {
-   "source": 16,
-   "title": "Code2World2Action: Code-Guided World Action Models",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42338"
-  },
-  {
-   "source": 16,
-   "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41890"
-  },
-  {
-   "source": 16,
-   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42213"
-  },
-  {
    "source": 6,
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
-   "source": 16,
-   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40160"
-  },
-  {
-   "source": 16,
-   "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40950"
   },
   {
    "source": 6,
@@ -67,18 +374,6 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
-  },
-  {
-   "source": 16,
-   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.38874"
-  },
-  {
-   "source": 16,
-   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.38166"
   },
   {
    "source": 8,
@@ -136,9 +431,9 @@
   },
   {
    "source": 16,
-   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+   "title": "Decision Assistants",
    "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.27445"
+   "url": "https://arxiv.org/abs/2612.37771"
   },
   {
    "source": 8,
@@ -225,6 +520,12 @@
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
   },
   {
+   "source": 16,
+   "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+   "time": "2026-12-19T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.32309"
+  },
+  {
    "source": 8,
    "title": "Introducing Gemini Helium",
    "time": "2026-12-18T16:00:00.000Z",
@@ -295,12 +596,6 @@
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "time": "2026-12-16T20:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-  },
-  {
-   "source": 16,
-   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-   "time": "2026-12-16T16:47:52.000Z",
-   "url": "https://arxiv.org/abs/2612.27322"
   },
   {
    "source": 8,
@@ -625,8 +920,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "context": 1048576,
-   "input": 0.02,
-   "output": 0.1,
+   "input": 0.015,
+   "output": 0.06,
    "created": 1797250980,
    "reasoning": true,
    "vision": true
@@ -1226,8 +1521,20 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-29T06:12:44.367Z",
+ "modelTime": "2026-12-29T12:41:19.862Z",
  "changes": [
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "time": "2026-12-29T12:41:19.862Z",
+   "from": [
+    0.02,
+    0.1
+   ],
+   "to": [
+    0.015,
+    0.06
+   ]
+  },
   {
    "id": "minimax/minimax-m3.1-flash",
    "time": "2026-12-29T04:50:23.482Z",
@@ -1304,9 +1611,51 @@
  "history": [
   {
    "source": 16,
-   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
-   "time": "2026-12-26T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42483"
+   "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45090"
+  },
+  {
+   "source": 16,
+   "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44332"
+  },
+  {
+   "source": 16,
+   "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45079"
+  },
+  {
+   "source": 16,
+   "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44391"
+  },
+  {
+   "source": 16,
+   "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44940"
+  },
+  {
+   "source": 16,
+   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45387"
+  },
+  {
+   "source": 16,
+   "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44439"
+  },
+  {
+   "source": 16,
+   "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44020"
   },
   {
    "source": 7,
@@ -1315,40 +1664,10 @@
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
   },
   {
-   "source": 16,
-   "title": "Code2World2Action: Code-Guided World Action Models",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42338"
-  },
-  {
-   "source": 16,
-   "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41890"
-  },
-  {
-   "source": 16,
-   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42213"
-  },
-  {
    "source": 6,
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
-   "source": 16,
-   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40160"
-  },
-  {
-   "source": 16,
-   "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.40950"
   },
   {
    "source": 6,
@@ -1367,18 +1686,6 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
-  },
-  {
-   "source": 16,
-   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.38874"
-  },
-  {
-   "source": 16,
-   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.38166"
   },
   {
    "source": 8,
@@ -1436,9 +1743,9 @@
   },
   {
    "source": 16,
-   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+   "title": "Decision Assistants",
    "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.27445"
+   "url": "https://arxiv.org/abs/2612.37771"
   },
   {
    "source": 8,
@@ -1525,6 +1832,12 @@
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
   },
   {
+   "source": 16,
+   "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
+   "time": "2026-12-19T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.32309"
+  },
+  {
    "source": 8,
    "title": "Introducing Gemini Helium",
    "time": "2026-12-18T16:00:00.000Z",
@@ -1595,12 +1908,6 @@
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "time": "2026-12-16T20:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
-  },
-  {
-   "source": 16,
-   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-   "time": "2026-12-16T16:47:52.000Z",
-   "url": "https://arxiv.org/abs/2612.27322"
   },
   {
    "source": 8,
@@ -1775,6 +2082,66 @@
    "title": "Kimi K2",
    "time": "2025-07-11T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k2"
+  },
+  {
+   "source": 16,
+   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42483"
+  },
+  {
+   "source": 16,
+   "title": "Code2World2Action: Code-Guided World Action Models",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42338"
+  },
+  {
+   "source": 16,
+   "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41890"
+  },
+  {
+   "source": 16,
+   "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42213"
+  },
+  {
+   "source": 16,
+   "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40160"
+  },
+  {
+   "source": 16,
+   "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.40950"
+  },
+  {
+   "source": 16,
+   "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.38874"
+  },
+  {
+   "source": 16,
+   "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.38166"
+  },
+  {
+   "source": 16,
+   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.27445"
+  },
+  {
+   "source": 16,
+   "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+   "time": "2026-12-16T16:47:52.000Z",
+   "url": "https://arxiv.org/abs/2612.27322"
   },
   {
    "source": 16,
