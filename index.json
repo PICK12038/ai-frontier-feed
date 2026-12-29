@@ -1,7 +1,13 @@
 {
  "version": 1,
- "time": "2026-12-29T04:50:23.482Z",
+ "time": "2026-12-29T06:12:44.367Z",
  "stories": [
+  {
+   "source": 16,
+   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42483"
+  },
   {
    "source": 7,
    "title": "Search API 支持图片搜索",
@@ -217,12 +223,6 @@
    "title": "Admin API now returns Claude Academy enrollments",
    "time": "2026-12-21T00:00:00.000Z",
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
-  },
-  {
-   "source": 16,
-   "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
-   "time": "2026-12-19T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.32646"
   },
   {
    "source": 8,
@@ -1226,7 +1226,7 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-29T04:50:23.482Z",
+ "modelTime": "2026-12-29T06:12:44.367Z",
  "changes": [
   {
    "id": "minimax/minimax-m3.1-flash",
@@ -1302,6 +1302,12 @@
   }
  ],
  "history": [
+  {
+   "source": 16,
+   "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42483"
+  },
   {
    "source": 7,
    "title": "Search API 支持图片搜索",
@@ -1517,12 +1523,6 @@
    "title": "Admin API now returns Claude Academy enrollments",
    "time": "2026-12-21T00:00:00.000Z",
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
-  },
-  {
-   "source": 16,
-   "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
-   "time": "2026-12-19T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.32646"
   },
   {
    "source": 8,
@@ -1775,6 +1775,12 @@
    "title": "Kimi K2",
    "time": "2025-07-11T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k2"
+  },
+  {
+   "source": 16,
+   "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+   "time": "2026-12-19T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.32646"
   },
   {
    "source": 16,
