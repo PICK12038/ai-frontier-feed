@@ -1,12 +1,12 @@
 {
  "version": 1,
- "time": "2026-12-30T08:42:08.032Z",
+ "time": "2026-12-30T17:58:10.367Z",
  "signals": [
   {
    "user": "icedritual",
    "mark": "",
-   "checked": 1798548079862,
-   "at": 1798620128032,
+   "checked": 1798653490367,
+   "at": 1798653490367,
    "rows": [
     {
      "user": "icedritual",
@@ -19,9 +19,21 @@
   {
    "user": "testingcatalog",
    "mark": "business",
-   "checked": 1798548079862,
-   "at": 1798620128032,
+   "checked": 1798653490367,
+   "at": 1798653490367,
    "rows": [
+    {
+     "user": "testingcatalog",
+     "id": "2138221612109324676",
+     "time": "2026-12-30T10:32:13.000Z",
+     "title": "SPACEXSI 🔥: Grok 4.8 has appeared in Grok Bot's code. The Grok Bot model list now includes Grok 4.8, sitting above Grok 4.7 and older vers…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2138205318295240729",
+     "time": "2026-12-30T09:27:28.000Z",
+     "title": "ALIBABA 🔥: Qwen-Image-3.5 is out for image generation and editing. It scores 1,481 on Arena's single-image editing board, above Nano Banan…"
+    },
     {
      "user": "testingcatalog",
      "id": "2138021938383770050",
@@ -33,6 +45,12 @@
      "id": "2138000431728955424",
      "time": "2026-12-29T19:53:19.000Z",
      "title": "TELEGRAM 🔥: TinyASR is now the top trending model on Hugging Face. It transcribes speech offline in 75 languages, and each language pack i…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2137829921372176516",
+     "time": "2026-12-29T08:35:46.000Z",
+     "title": "🗞 DAILY AI BRIEF — Dec 29 ⚫ OPENAI: - Codex Cloud now lets users build and preview iPhone and iPad apps without setting up Xcode. - OpenAI …"
     },
     {
      "user": "testingcatalog",
@@ -75,40 +93,28 @@
      "id": "2137469971995230265",
      "time": "2026-12-28T08:45:28.000Z",
      "title": "🗞 DAILY AI BRIEF — Dec 28 🟢 GOOGLE $293 (+1.21%): - Antigravity now lets all users deploy apps directly from remote agents hosted on Google…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137323797128569327",
-     "time": "2026-12-27T23:04:37.000Z",
-     "title": "OPENAI 🔥: ChatGPT is working on a hidden built-in Spotify music player inside chats. Users will be able to connect Spotify to stream full …"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137318526696460621",
-     "time": "2026-12-27T22:43:40.000Z",
-     "title": "SPACEXSI 🔥: Are we getting a hint that Grok 4.8 is about to be finally released tomorrow? At this point, I will take any upgrade to the Gr…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137240276922155176",
-     "time": "2026-12-27T17:32:44.000Z",
-     "title": "GOOGLE 🔥: AI Studio is about to start getting deployments directly from external coding agents. &gt; The new workflow will let users deploy…"
     }
    ]
   },
   {
    "user": "btibor91",
    "mark": "blue",
-   "checked": 1798548079862,
-   "at": 1798620128032,
+   "checked": 1798653490367,
+   "at": 1798653490367,
    "rows": []
   },
   {
    "user": "ArtificialAnlys",
    "mark": "business",
-   "checked": 1798548079862,
-   "at": 1798620128032,
+   "checked": 1798653490367,
+   "at": 1798653490367,
    "rows": [
+    {
+     "user": "ArtificialAnlys",
+     "id": "2138200904146788804",
+     "time": "2026-12-30T09:09:56.000Z",
+     "title": "Alibaba’s Qwen-Image-3.5 launches at #5 in Image Editing on the Artificial Analysis leaderboards, behind only models from Microsoft AI and O…"
+    },
     {
      "user": "ArtificialAnlys",
      "id": "2138152552936124831",
@@ -174,21 +180,45 @@
      "id": "2135548220906598708",
      "time": "2026-12-23T01:29:07.000Z",
      "title": "US open weights models have halved their gap to the frontier since May, from more than a year behind to ~6 months, but the best open weights…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2135525886468501630",
-     "time": "2026-12-23T00:00:22.000Z",
-     "title": "Between early October and early December, AMD MI355X’s throughput per MW on DeepSeek V4.1 Flash rose ~2.6x at 100 tokens/s per agent MI355…"
     }
    ]
   },
   {
    "user": "kimmonismus",
    "mark": "blue",
-   "checked": 1798548079862,
-   "at": 1798620128032,
+   "checked": 1798653490367,
+   "at": 1798653490367,
    "rows": [
+    {
+     "user": "kimmonismus",
+     "id": "2138331532326814144",
+     "time": "2026-12-30T17:49:00.000Z",
+     "title": "I asked Opus 5.6 to imagine what the world might look in 2027 if the predictions from people at the frontier AI labs are taken seriously. T…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2138305950477881835",
+     "time": "2026-12-30T16:07:21.000Z",
+     "title": "Holy sh*t Anthropic reportedly cut off SpaceX and Tesla from accessing its AI models last month. According to the NYT, SpaceX secretly used…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2138295050572317104",
+     "time": "2026-12-30T15:24:02.000Z",
+     "title": "I asked 6.3 Astra to imagine what the world might look like in 2027 if we take both the optimistic predictions from people at the frontier A…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2138241867539988566",
+     "time": "2026-12-30T11:52:42.000Z",
+     "title": "Microsoft AI CEO Mustafa Suleyman believes AI is on track to be far smarter and more capable than any human by the end of 2027. He just pub…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2138194087274512754",
+     "time": "2026-12-30T08:42:50.000Z",
+     "title": "I am out of words. What the frick is going on at @AnthropicAI ?! @VictorTaelin paid $100k to use claude for AI research and *after* that A…"
+    },
     {
      "user": "kimmonismus",
      "id": "2138187152961703945",
@@ -230,44 +260,14 @@
      "id": "2137939642603180334",
      "time": "2026-12-29T15:51:46.000Z",
      "title": "Reading Google's statement, it sounds to me like the model weights of Gemini 4 Hydrogen and Carbon may have been stolen as well. Interestin…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137935337619902566",
-     "time": "2026-12-29T15:34:40.000Z",
-     "title": "Omg. it happend. Google confirms a hacker stole code from Gemini 4 Hydrogen and Gemini 4 Carbon over Christmas. On December 24 and 25, the …"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137926626700620147",
-     "time": "2026-12-29T15:00:03.000Z",
-     "title": "Here are my AI predictions for 2027. - AI will see broad adoption in the workplace in 2027. 2026 was mostly a year of trying things out and…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137897674531565900",
-     "time": "2026-12-29T13:05:00.000Z",
-     "title": "Is AI a bubble? You could have been absolutely right about the internet changing the world and still lost everything investing in the wrong…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137888874214871425",
-     "time": "2026-12-29T12:30:02.000Z",
-     "title": "Quick reminder for ChatGPT Pro users: The 62,500 free credits ($2,500) OpenAI gave us back in September are set to expire on December 31 as …"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137824871401099309",
-     "time": "2026-12-29T08:15:42.000Z",
-     "title": "The legend has spoken, *another* Codex reset is incoming. So I think my assumption is correct that we get resets until end of year. 6.3 Ast…"
     }
    ]
   },
   {
    "user": "sama",
    "mark": "blue",
-   "checked": 1798548079862,
-   "at": 1798620128032,
+   "checked": 1798653490367,
+   "at": 1798653490367,
    "rows": [
     {
      "user": "sama",
@@ -299,39 +299,63 @@
  "stories": [
   {
    "source": 9,
+   "title": "千问更新 · qwen-audio-4-asr-streaming",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-streaming-bj-2026-12-30"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-asr",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-bj-2026-12-30"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-tts",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-audio-4-tts"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-live",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-audio-4-live"
+  },
+  {
+   "source": 9,
    "title": "千问更新 · qwen-image-3.5",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-image-3-5"
   },
   {
    "source": 9,
+   "title": "千问更新 · qwen-audio-4-asr-streaming",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-streaming-sg-2026-12-30"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-asr",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-sg-2026-12-30"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-tts",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-audio-4-tts"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-live",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-audio-4-live"
+  },
+  {
+   "source": 9,
    "title": "千问更新 · qwen-image-3.5",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-image-3-5"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-2-2026-12-30-qwen-image-3-5"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-3-2026-12-30-qwen-image-3-5"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-4-2026-12-30-qwen-image-3-5"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-5-2026-12-30-qwen-image-3-5"
   },
   {
    "source": 8,
@@ -347,63 +371,45 @@
   },
   {
    "source": 16,
-   "title": "Discovering Efficient Formulas from Code World Models",
+   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47064"
+   "url": "https://arxiv.org/abs/2612.46239"
   },
   {
    "source": 16,
-   "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47029"
+   "url": "https://arxiv.org/abs/2612.46632"
   },
   {
    "source": 16,
-   "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+   "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46997"
+   "url": "https://arxiv.org/abs/2612.46990"
   },
   {
    "source": 16,
-   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47147"
+   "url": "https://arxiv.org/abs/2612.46915"
   },
   {
    "source": 16,
-   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45943"
-  },
-  {
-   "source": 16,
-   "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46308"
-  },
-  {
-   "source": 16,
-   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46746"
-  },
-  {
-   "source": 16,
-   "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44936"
+   "url": "https://arxiv.org/abs/2612.45578"
   },
   {
    "source": 16,
-   "title": "When Agents Can Rewrite Model Weights",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44245"
-  },
-  {
-   "source": 16,
-   "title": "Human-Centered Reinforcement Learning",
+   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
    "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.43363"
+   "url": "https://arxiv.org/abs/2606.31093"
+  },
+  {
+   "source": 16,
+   "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43639"
   },
   {
    "source": 7,
@@ -412,10 +418,28 @@
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
   },
   {
+   "source": 16,
+   "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42257"
+  },
+  {
    "source": 6,
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 16,
+   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41409"
+  },
+  {
+   "source": 16,
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39754"
   },
   {
    "source": 6,
@@ -776,6 +800,24 @@
    "title": "Kimi K2",
    "time": "2025-07-11T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k2"
+  },
+  {
+   "source": 12,
+   "title": "Kimi-Dev",
+   "time": "2025-06-17T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-dev"
+  },
+  {
+   "source": 12,
+   "title": "Kimina-Prover Preview",
+   "time": "2025-04-15T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimina-prover-preview"
+  },
+  {
+   "source": 12,
+   "title": "Muon is Scalable for LLM Training",
+   "time": "2025-02-23T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/moonlight"
   }
  ],
  "models": [
@@ -926,8 +968,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "context": 1048576,
-   "input": 0.3,
-   "output": 1.2,
+   "input": 0.15,
+   "output": 0.6,
    "created": 1797250980,
    "reasoning": true,
    "vision": true
@@ -1466,8 +1508,8 @@
   {
    "id": "minimax/minimax-m3.1-flash",
    "context": 1048576,
-   "input": 0.15,
-   "output": 0.6,
+   "input": 0.075,
+   "output": 0.3,
    "created": 1792379569,
    "reasoning": true,
    "vision": true
@@ -1527,8 +1569,32 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-30T08:42:08.032Z",
+ "modelTime": "2026-12-30T17:58:10.367Z",
  "changes": [
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "time": "2026-12-30T17:58:10.367Z",
+   "from": [
+    0.15,
+    0.6
+   ],
+   "to": [
+    0.075,
+    0.3
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "time": "2026-12-30T17:58:10.367Z",
+   "from": [
+    0.3,
+    1.2
+   ],
+   "to": [
+    0.15,
+    0.6
+   ]
+  },
   {
    "id": "deepseek/deepseek-v4-pro",
    "time": "2026-12-30T08:42:08.032Z",
@@ -1749,39 +1815,63 @@
  "history": [
   {
    "source": 9,
+   "title": "千问更新 · qwen-audio-4-asr-streaming",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-streaming-bj-2026-12-30"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-asr",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-bj-2026-12-30"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-tts",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-audio-4-tts"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-live",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-audio-4-live"
+  },
+  {
+   "source": 9,
    "title": "千问更新 · qwen-image-3.5",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-image-3-5"
   },
   {
    "source": 9,
+   "title": "千问更新 · qwen-audio-4-asr-streaming",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-streaming-sg-2026-12-30"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-asr",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-sg-2026-12-30"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-tts",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-audio-4-tts"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-live",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-audio-4-live"
+  },
+  {
+   "source": 9,
    "title": "千问更新 · qwen-image-3.5",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-image-3-5"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-2-2026-12-30-qwen-image-3-5"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-3-2026-12-30-qwen-image-3-5"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-4-2026-12-30-qwen-image-3-5"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-5-2026-12-30-qwen-image-3-5"
   },
   {
    "source": 8,
@@ -1797,63 +1887,45 @@
   },
   {
    "source": 16,
-   "title": "Discovering Efficient Formulas from Code World Models",
+   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47064"
+   "url": "https://arxiv.org/abs/2612.46239"
   },
   {
    "source": 16,
-   "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47029"
+   "url": "https://arxiv.org/abs/2612.46632"
   },
   {
    "source": 16,
-   "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+   "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46997"
+   "url": "https://arxiv.org/abs/2612.46990"
   },
   {
    "source": 16,
-   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47147"
+   "url": "https://arxiv.org/abs/2612.46915"
   },
   {
    "source": 16,
-   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45943"
-  },
-  {
-   "source": 16,
-   "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46308"
-  },
-  {
-   "source": 16,
-   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46746"
-  },
-  {
-   "source": 16,
-   "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44936"
+   "url": "https://arxiv.org/abs/2612.45578"
   },
   {
    "source": 16,
-   "title": "When Agents Can Rewrite Model Weights",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44245"
-  },
-  {
-   "source": 16,
-   "title": "Human-Centered Reinforcement Learning",
+   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
    "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.43363"
+   "url": "https://arxiv.org/abs/2606.31093"
+  },
+  {
+   "source": 16,
+   "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43639"
   },
   {
    "source": 7,
@@ -1862,10 +1934,28 @@
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
   },
   {
+   "source": 16,
+   "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42257"
+  },
+  {
    "source": 6,
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 16,
+   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41409"
+  },
+  {
+   "source": 16,
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39754"
   },
   {
    "source": 6,
@@ -2226,6 +2316,108 @@
    "title": "Kimi K2",
    "time": "2025-07-11T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k2"
+  },
+  {
+   "source": 12,
+   "title": "Kimi-Dev",
+   "time": "2025-06-17T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimi-dev"
+  },
+  {
+   "source": 12,
+   "title": "Kimina-Prover Preview",
+   "time": "2025-04-15T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/kimina-prover-preview"
+  },
+  {
+   "source": 12,
+   "title": "Muon is Scalable for LLM Training",
+   "time": "2025-02-23T00:00:00.000Z",
+   "url": "https://www.kimi.com/en/blog/moonlight"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-2-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-3-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-4-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-5-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 16,
+   "title": "Discovering Efficient Formulas from Code World Models",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47064"
+  },
+  {
+   "source": 16,
+   "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47029"
+  },
+  {
+   "source": 16,
+   "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46997"
+  },
+  {
+   "source": 16,
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47147"
+  },
+  {
+   "source": 16,
+   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45943"
+  },
+  {
+   "source": 16,
+   "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46308"
+  },
+  {
+   "source": 16,
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46746"
+  },
+  {
+   "source": 16,
+   "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44936"
+  },
+  {
+   "source": 16,
+   "title": "When Agents Can Rewrite Model Weights",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44245"
+  },
+  {
+   "source": 16,
+   "title": "Human-Centered Reinforcement Learning",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43363"
   },
   {
    "source": 16,
