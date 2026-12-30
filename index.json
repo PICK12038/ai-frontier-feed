@@ -1,12 +1,12 @@
 {
  "version": 1,
- "time": "2026-12-30T01:41:12.059Z",
+ "time": "2026-12-30T06:02:25.151Z",
  "signals": [
   {
    "user": "icedritual",
    "mark": "",
    "checked": 1798548079862,
-   "at": 1798594872059,
+   "at": 1798610545151,
    "rows": [
     {
      "user": "icedritual",
@@ -20,7 +20,7 @@
    "user": "testingcatalog",
    "mark": "business",
    "checked": 1798548079862,
-   "at": 1798594872059,
+   "at": 1798610545151,
    "rows": [
     {
      "user": "testingcatalog",
@@ -100,15 +100,21 @@
    "user": "btibor91",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798594872059,
+   "at": 1798610545151,
    "rows": []
   },
   {
    "user": "ArtificialAnlys",
    "mark": "business",
    "checked": 1798548079862,
-   "at": 1798594872059,
+   "at": 1798610545151,
    "rows": [
+    {
+     "user": "ArtificialAnlys",
+     "id": "2138152552936124831",
+     "time": "2026-12-30T05:57:48.000Z",
+     "title": "Alibaba's Qwen-Audio-4-TTS takes #1 in English on both Artificial Analysis Speech Arena leaderboards: Provider Voice and Controlled Voice F…"
+    },
     {
      "user": "ArtificialAnlys",
      "id": "2137710810671755584",
@@ -174,12 +180,6 @@
      "id": "2135525886468501630",
      "time": "2026-12-23T00:00:22.000Z",
      "title": "Between early October and early December, AMD MI355X’s throughput per MW on DeepSeek V4.1 Flash rose ~2.6x at 100 tokens/s per agent MI355…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2135507990325174478",
-     "time": "2026-12-22T22:49:15.000Z",
-     "title": "In collaboration with Handshake AI, we’re launching VIALS-AA v2, adding 50 private tasks for a 211-task life sciences evaluation @joinHands…"
     }
    ]
   },
@@ -187,7 +187,7 @@
    "user": "kimmonismus",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798594872059,
+   "at": 1798610545151,
    "rows": [
     {
      "user": "kimmonismus",
@@ -267,7 +267,7 @@
    "user": "sama",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798594872059,
+   "at": 1798610545151,
    "rows": [
     {
      "user": "sama",
@@ -311,45 +311,63 @@
   },
   {
    "source": 16,
-   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47147"
+  },
+  {
+   "source": 16,
+   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45943"
+  },
+  {
+   "source": 16,
+   "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46308"
+  },
+  {
+   "source": 16,
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46746"
+  },
+  {
+   "source": 16,
+   "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.32781"
+  },
+  {
+   "source": 16,
+   "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45073"
+   "url": "https://arxiv.org/abs/2612.44936"
   },
   {
    "source": 16,
-   "title": "Contextual Person Search with Extended Identity",
+   "title": "When Agents Can Rewrite Model Weights",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44197"
+   "url": "https://arxiv.org/abs/2612.44245"
   },
   {
    "source": 16,
-   "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44518"
+   "title": "Human-Centered Reinforcement Learning",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43363"
   },
   {
    "source": 16,
-   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
-   "time": "2026-12-26T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42892"
-  },
-  {
-   "source": 16,
-   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-   "time": "2026-12-26T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42984"
+   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43752"
   },
   {
    "source": 7,
    "title": "Search API 支持图片搜索",
    "time": "2026-12-25T00:00:00.000Z",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
-  },
-  {
-   "source": 16,
-   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41896"
   },
   {
    "source": 6,
@@ -359,9 +377,9 @@
   },
   {
    "source": 16,
-   "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41484"
+   "url": "https://arxiv.org/abs/2609.35806"
   },
   {
    "source": 6,
@@ -434,12 +452,6 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
-  },
-  {
-   "source": 16,
-   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
-   "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.37636"
   },
   {
    "source": 8,
@@ -592,12 +604,6 @@
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Use%20Reminders%2C%20Contacts%2C%20Home%20and%20Alarms%20on%20iPhone"
   },
   {
-   "source": 16,
-   "title": "Social Robots and Loneliness: A Meta-Analysis",
-   "time": "2026-12-17T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.31372"
-  },
-  {
    "source": 8,
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "time": "2026-12-16T20:00:00.000Z",
@@ -650,12 +656,6 @@
    "title": "DeepSeek-V4.1-Flash-1214 更新",
    "time": "2026-12-14T00:00:00.000Z",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0"
-  },
-  {
-   "source": 16,
-   "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
-   "time": "2026-12-13T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.21216"
   },
   {
    "source": 9,
@@ -920,8 +920,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "context": 1048576,
-   "input": 0.3,
-   "output": 1.2,
+   "input": 0.15,
+   "output": 0.6,
    "created": 1797250980,
    "reasoning": true,
    "vision": true
@@ -1521,8 +1521,20 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-30T01:41:12.059Z",
+ "modelTime": "2026-12-30T06:02:25.151Z",
  "changes": [
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "time": "2026-12-30T06:02:25.151Z",
+   "from": [
+    0.3,
+    1.2
+   ],
+   "to": [
+    0.15,
+    0.6
+   ]
+  },
   {
    "id": "minimax/minimax-m3.1-flash",
    "time": "2026-12-30T01:41:12.059Z",
@@ -1719,45 +1731,63 @@
   },
   {
    "source": 16,
-   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47147"
+  },
+  {
+   "source": 16,
+   "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45943"
+  },
+  {
+   "source": 16,
+   "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46308"
+  },
+  {
+   "source": 16,
+   "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46746"
+  },
+  {
+   "source": 16,
+   "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.32781"
+  },
+  {
+   "source": 16,
+   "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45073"
+   "url": "https://arxiv.org/abs/2612.44936"
   },
   {
    "source": 16,
-   "title": "Contextual Person Search with Extended Identity",
+   "title": "When Agents Can Rewrite Model Weights",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44197"
+   "url": "https://arxiv.org/abs/2612.44245"
   },
   {
    "source": 16,
-   "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44518"
+   "title": "Human-Centered Reinforcement Learning",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43363"
   },
   {
    "source": 16,
-   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
-   "time": "2026-12-26T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42892"
-  },
-  {
-   "source": 16,
-   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
-   "time": "2026-12-26T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42984"
+   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43752"
   },
   {
    "source": 7,
    "title": "Search API 支持图片搜索",
    "time": "2026-12-25T00:00:00.000Z",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
-  },
-  {
-   "source": 16,
-   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41896"
   },
   {
    "source": 6,
@@ -1767,9 +1797,9 @@
   },
   {
    "source": 16,
-   "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41484"
+   "url": "https://arxiv.org/abs/2609.35806"
   },
   {
    "source": 6,
@@ -1842,12 +1872,6 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
-  },
-  {
-   "source": 16,
-   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
-   "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.37636"
   },
   {
    "source": 8,
@@ -2000,12 +2024,6 @@
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Use%20Reminders%2C%20Contacts%2C%20Home%20and%20Alarms%20on%20iPhone"
   },
   {
-   "source": 16,
-   "title": "Social Robots and Loneliness: A Meta-Analysis",
-   "time": "2026-12-17T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.31372"
-  },
-  {
    "source": 8,
    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
    "time": "2026-12-16T20:00:00.000Z",
@@ -2058,12 +2076,6 @@
    "title": "DeepSeek-V4.1-Flash-1214 更新",
    "time": "2026-12-14T00:00:00.000Z",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0"
-  },
-  {
-   "source": 16,
-   "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
-   "time": "2026-12-13T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.21216"
   },
   {
    "source": 9,
@@ -2178,6 +2190,66 @@
    "title": "Kimi K2",
    "time": "2025-07-11T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k2"
+  },
+  {
+   "source": 16,
+   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45073"
+  },
+  {
+   "source": 16,
+   "title": "Contextual Person Search with Extended Identity",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44197"
+  },
+  {
+   "source": 16,
+   "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44518"
+  },
+  {
+   "source": 16,
+   "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42892"
+  },
+  {
+   "source": 16,
+   "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42984"
+  },
+  {
+   "source": 16,
+   "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41896"
+  },
+  {
+   "source": 16,
+   "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41484"
+  },
+  {
+   "source": 16,
+   "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.37636"
+  },
+  {
+   "source": 16,
+   "title": "Social Robots and Loneliness: A Meta-Analysis",
+   "time": "2026-12-17T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.31372"
+  },
+  {
+   "source": 16,
+   "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+   "time": "2026-12-13T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.21216"
   },
   {
    "source": 16,
