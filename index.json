@@ -1,12 +1,12 @@
 {
  "version": 1,
- "time": "2026-12-30T06:02:25.151Z",
+ "time": "2026-12-30T08:42:08.032Z",
  "signals": [
   {
    "user": "icedritual",
    "mark": "",
    "checked": 1798548079862,
-   "at": 1798610545151,
+   "at": 1798620128032,
    "rows": [
     {
      "user": "icedritual",
@@ -20,7 +20,7 @@
    "user": "testingcatalog",
    "mark": "business",
    "checked": 1798548079862,
-   "at": 1798610545151,
+   "at": 1798620128032,
    "rows": [
     {
      "user": "testingcatalog",
@@ -100,14 +100,14 @@
    "user": "btibor91",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798610545151,
+   "at": 1798620128032,
    "rows": []
   },
   {
    "user": "ArtificialAnlys",
    "mark": "business",
    "checked": 1798548079862,
-   "at": 1798610545151,
+   "at": 1798620128032,
    "rows": [
     {
      "user": "ArtificialAnlys",
@@ -187,8 +187,20 @@
    "user": "kimmonismus",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798610545151,
+   "at": 1798620128032,
    "rows": [
+    {
+     "user": "kimmonismus",
+     "id": "2138187152961703945",
+     "time": "2026-12-30T08:15:17.000Z",
+     "title": "There is now a new discussion about another (newly found) fingerprint software within Claude Code. I tested the latest version of Claude Des…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2138167564102664391",
+     "time": "2026-12-30T06:57:27.000Z",
+     "title": "Now we have our answer friends: last codex reset for a while 🥲 it was fun when it lasted."
+    },
     {
      "user": "kimmonismus",
      "id": "2138036812509589616",
@@ -248,18 +260,6 @@
      "id": "2137824871401099309",
      "time": "2026-12-29T08:15:42.000Z",
      "title": "The legend has spoken, *another* Codex reset is incoming. So I think my assumption is correct that we get resets until end of year. 6.3 Ast…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137820556330209368",
-     "time": "2026-12-29T07:58:34.000Z",
-     "title": "Anthropic also put their spyware on iOS and Android devices. Cant make this up. Anthropic also now admits the code could have accessed more…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137691312455643334",
-     "time": "2026-12-28T23:24:59.000Z",
-     "title": "Let’s goo!! Another codex reset incoming. And oh boy do I love the middlefinger to Anthropic. Thanks @thsottiaux and good night (this time …"
     }
    ]
   },
@@ -267,7 +267,7 @@
    "user": "sama",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798610545151,
+   "at": 1798620128032,
    "rows": [
     {
      "user": "sama",
@@ -298,6 +298,42 @@
  ],
  "stories": [
   {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-2-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-3-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-4-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-5-2026-12-30-qwen-image-3-5"
+  },
+  {
    "source": 8,
    "title": "60 of our biggest announcements in 2026",
    "time": "2026-12-29T15:00:00.000Z",
@@ -308,6 +344,24 @@
    "title": "The latest AI news we announced in December 2026",
    "time": "2026-12-29T15:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+  },
+  {
+   "source": 16,
+   "title": "Discovering Efficient Formulas from Code World Models",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47064"
+  },
+  {
+   "source": 16,
+   "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47029"
+  },
+  {
+   "source": 16,
+   "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46997"
   },
   {
    "source": 16,
@@ -335,12 +389,6 @@
   },
   {
    "source": 16,
-   "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.32781"
-  },
-  {
-   "source": 16,
    "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
    "time": "2026-12-28T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.44936"
@@ -358,12 +406,6 @@
    "url": "https://arxiv.org/abs/2612.43363"
   },
   {
-   "source": 16,
-   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
-   "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.43752"
-  },
-  {
    "source": 7,
    "title": "Search API 支持图片搜索",
    "time": "2026-12-25T00:00:00.000Z",
@@ -374,12 +416,6 @@
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
-   "source": 16,
-   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2609.35806"
   },
   {
    "source": 6,
@@ -658,36 +694,6 @@
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0"
   },
   {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-3.1-tts-flash",
-   "time": "2026-12-09T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#tts-flash-germany-cn-2026-12-09"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-3.1-understanding",
-   "time": "2026-12-08T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#understanding-cn-beijing-2026-12-08"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-3.1-understanding",
-   "time": "2026-12-08T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#understanding-ap-southeast-1-2026-12-08"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen3.7-text-embedding",
-   "time": "2026-12-08T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-08-sg-global"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen3.7-plus、qwen3.8-flash、qwen-image-3.0-pro",
-   "time": "2026-12-08T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-08-qwen-global"
-  },
-  {
    "source": 7,
    "title": "发布全家桶应用 API",
    "time": "2026-11-13T00:00:00.000Z",
@@ -920,8 +926,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "context": 1048576,
-   "input": 0.15,
-   "output": 0.6,
+   "input": 0.3,
+   "output": 1.2,
    "created": 1797250980,
    "reasoning": true,
    "vision": true
@@ -974,8 +980,8 @@
   {
    "id": "deepseek/deepseek-v4-pro",
    "context": 1048576,
-   "input": 0.89,
-   "output": 1.5069,
+   "input": 0.9,
+   "output": 1.7,
    "created": 1777000679,
    "reasoning": true,
    "vision": false
@@ -1521,8 +1527,32 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-30T06:02:25.151Z",
+ "modelTime": "2026-12-30T08:42:08.032Z",
  "changes": [
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "time": "2026-12-30T08:42:08.032Z",
+   "from": [
+    0.89,
+    1.5069
+   ],
+   "to": [
+    0.9,
+    1.7
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "time": "2026-12-30T08:42:08.032Z",
+   "from": [
+    0.15,
+    0.6
+   ],
+   "to": [
+    0.3,
+    1.2
+   ]
+  },
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "time": "2026-12-30T06:02:25.151Z",
@@ -1718,6 +1748,42 @@
  ],
  "history": [
   {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-2-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-3-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-4-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-5-2026-12-30-qwen-image-3-5"
+  },
+  {
    "source": 8,
    "title": "60 of our biggest announcements in 2026",
    "time": "2026-12-29T15:00:00.000Z",
@@ -1728,6 +1794,24 @@
    "title": "The latest AI news we announced in December 2026",
    "time": "2026-12-29T15:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+  },
+  {
+   "source": 16,
+   "title": "Discovering Efficient Formulas from Code World Models",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47064"
+  },
+  {
+   "source": 16,
+   "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47029"
+  },
+  {
+   "source": 16,
+   "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360^circ Video from Any View via Perspective-Only Adaptation",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46997"
   },
   {
    "source": 16,
@@ -1755,12 +1839,6 @@
   },
   {
    "source": 16,
-   "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.32781"
-  },
-  {
-   "source": 16,
    "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search",
    "time": "2026-12-28T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.44936"
@@ -1778,12 +1856,6 @@
    "url": "https://arxiv.org/abs/2612.43363"
   },
   {
-   "source": 16,
-   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
-   "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.43752"
-  },
-  {
    "source": 7,
    "title": "Search API 支持图片搜索",
    "time": "2026-12-25T00:00:00.000Z",
@@ -1794,12 +1866,6 @@
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
-   "source": 16,
-   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2609.35806"
   },
   {
    "source": 6,
@@ -2078,36 +2144,6 @@
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#deepseek-v41-flash-1214-%E6%9B%B4%E6%96%B0"
   },
   {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-3.1-tts-flash",
-   "time": "2026-12-09T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#tts-flash-germany-cn-2026-12-09"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-3.1-understanding",
-   "time": "2026-12-08T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#understanding-cn-beijing-2026-12-08"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-3.1-understanding",
-   "time": "2026-12-08T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#understanding-ap-southeast-1-2026-12-08"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen3.7-text-embedding",
-   "time": "2026-12-08T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-08-sg-global"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen3.7-plus、qwen3.8-flash、qwen-image-3.0-pro",
-   "time": "2026-12-08T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-08-qwen-global"
-  },
-  {
    "source": 7,
    "title": "发布全家桶应用 API",
    "time": "2026-11-13T00:00:00.000Z",
@@ -2190,6 +2226,54 @@
    "title": "Kimi K2",
    "time": "2025-07-11T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k2"
+  },
+  {
+   "source": 16,
+   "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.32781"
+  },
+  {
+   "source": 16,
+   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43752"
+  },
+  {
+   "source": 16,
+   "title": "From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2609.35806"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-3.1-tts-flash",
+   "time": "2026-12-09T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#tts-flash-germany-cn-2026-12-09"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-3.1-understanding",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#understanding-cn-beijing-2026-12-08"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-3.1-understanding",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#understanding-ap-southeast-1-2026-12-08"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-text-embedding",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-08-sg-global"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-plus、qwen3.8-flash、qwen-image-3.0-pro",
+   "time": "2026-12-08T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-08-qwen-global"
   },
   {
    "source": 16,
