@@ -1,12 +1,12 @@
 {
  "version": 1,
- "time": "2026-12-30T17:58:10.367Z",
+ "time": "2026-12-30T22:26:08.290Z",
  "signals": [
   {
    "user": "icedritual",
    "mark": "",
    "checked": 1798653490367,
-   "at": 1798653490367,
+   "at": 1798669568290,
    "rows": [
     {
      "user": "icedritual",
@@ -20,7 +20,7 @@
    "user": "testingcatalog",
    "mark": "business",
    "checked": 1798653490367,
-   "at": 1798653490367,
+   "at": 1798669568290,
    "rows": [
     {
      "user": "testingcatalog",
@@ -100,14 +100,14 @@
    "user": "btibor91",
    "mark": "blue",
    "checked": 1798653490367,
-   "at": 1798653490367,
+   "at": 1798669568290,
    "rows": []
   },
   {
    "user": "ArtificialAnlys",
    "mark": "business",
    "checked": 1798653490367,
-   "at": 1798653490367,
+   "at": 1798669568290,
    "rows": [
     {
      "user": "ArtificialAnlys",
@@ -187,8 +187,32 @@
    "user": "kimmonismus",
    "mark": "blue",
    "checked": 1798653490367,
-   "at": 1798653490367,
+   "at": 1798669568290,
    "rows": [
+    {
+     "user": "kimmonismus",
+     "id": "2138400848984027295",
+     "time": "2026-12-30T22:24:26.000Z",
+     "title": "Anthropic has recently made some massive mistakes. But one thing must be said: @addyosmani really takes it serious and hopefully try’s to tu…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2138383005869654109",
+     "time": "2026-12-30T21:13:32.000Z",
+     "title": "Oh nice Kimi k3.2 flash is just 335B parameters"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2138364062819918143",
+     "time": "2026-12-30T19:58:16.000Z",
+     "title": "I've now tested all the always-on agents: ChatGPT Dot, MetaMuse, GrokBot and whatever else they're called. So far I have to say clearly: for…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2138343034609643603",
+     "time": "2026-12-30T18:34:42.000Z",
+     "title": "Just had a look at their research blogpost and its a pretty interesting insight in how AI is already speeding up chip design as well. They…"
+    },
     {
      "user": "kimmonismus",
      "id": "2138331532326814144",
@@ -236,30 +260,6 @@
      "id": "2138036812509589616",
      "time": "2026-12-29T22:17:53.000Z",
      "title": "Metas Superintelligence AI lead Alexandr Wang just said during an event that AI is going to replace all human workers and that we need somet…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137987474219790634",
-     "time": "2026-12-29T19:01:50.000Z",
-     "title": "Another day in the singularity. Just today: - Google Geminis Hydrogen and Carbon Code / weights were stolen - someone just casually uploade…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137955806700097677",
-     "time": "2026-12-29T16:56:00.000Z",
-     "title": "The parallels between AI 2027 and what just happened at Google are quite remarkable. In their February 2027 scenario (we are again ahead of…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137955326963933664",
-     "time": "2026-12-29T16:54:05.000Z",
-     "title": "Google confirmed that an attacker stole code from Gemini 4 Carbon and Hydrogen, but notably, it did NOT explicitly rule out the theft of mod…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137939642603180334",
-     "time": "2026-12-29T15:51:46.000Z",
-     "title": "Reading Google's statement, it sounds to me like the model weights of Gemini 4 Hydrogen and Carbon may have been stolen as well. Interestin…"
     }
    ]
   },
@@ -267,7 +267,7 @@
    "user": "sama",
    "mark": "blue",
    "checked": 1798653490367,
-   "at": 1798653490367,
+   "at": 1798669568290,
    "rows": [
     {
      "user": "sama",
@@ -389,9 +389,9 @@
   },
   {
    "source": 16,
-   "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46915"
+   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45362"
   },
   {
    "source": 16,
@@ -1022,8 +1022,8 @@
   {
    "id": "deepseek/deepseek-v4-pro",
    "context": 1048576,
-   "input": 0.9,
-   "output": 1.7,
+   "input": 0.89908,
+   "output": 1.79816,
    "created": 1777000679,
    "reasoning": true,
    "vision": false
@@ -1569,8 +1569,20 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-30T17:58:10.367Z",
+ "modelTime": "2026-12-30T22:26:08.290Z",
  "changes": [
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "time": "2026-12-30T22:26:08.290Z",
+   "from": [
+    0.9,
+    1.7
+   ],
+   "to": [
+    0.89908,
+    1.79816
+   ]
+  },
   {
    "id": "minimax/minimax-m3.1-flash",
    "time": "2026-12-30T17:58:10.367Z",
@@ -1905,9 +1917,9 @@
   },
   {
    "source": 16,
-   "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46915"
+   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45362"
   },
   {
    "source": 16,
@@ -2334,6 +2346,12 @@
    "title": "Muon is Scalable for LLM Training",
    "time": "2025-02-23T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/moonlight"
+  },
+  {
+   "source": 16,
+   "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46915"
   },
   {
    "source": 9,
