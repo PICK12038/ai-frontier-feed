@@ -1,12 +1,12 @@
 {
  "version": 1,
- "time": "2026-12-29T20:48:44.810Z",
+ "time": "2026-12-30T01:41:12.059Z",
  "signals": [
   {
    "user": "icedritual",
    "mark": "",
    "checked": 1798548079862,
-   "at": 1798577324810,
+   "at": 1798594872059,
    "rows": [
     {
      "user": "icedritual",
@@ -20,8 +20,14 @@
    "user": "testingcatalog",
    "mark": "business",
    "checked": 1798548079862,
-   "at": 1798577324810,
+   "at": 1798594872059,
    "rows": [
+    {
+     "user": "testingcatalog",
+     "id": "2138021938383770050",
+     "time": "2026-12-29T21:18:47.000Z",
+     "title": "I had to fire 5% of my Grok Bot workforce today 🤖 Grok Bot seems to be getting a new safety filter today, which is causing a lot of refusal…"
+    },
     {
      "user": "testingcatalog",
      "id": "2138000431728955424",
@@ -87,12 +93,6 @@
      "id": "2137240276922155176",
      "time": "2026-12-27T17:32:44.000Z",
      "title": "GOOGLE 🔥: AI Studio is about to start getting deployments directly from external coding agents. &gt; The new workflow will let users deploy…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137206228300300321",
-     "time": "2026-12-27T15:17:26.000Z",
-     "title": "GOOGLE 🔥: DeepMind is rolling out cryptanalysis safeguards on Gemini Carbon and Neon to block attempts to break widely used encryption. Th…"
     }
    ]
   },
@@ -100,14 +100,14 @@
    "user": "btibor91",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798577324810,
+   "at": 1798594872059,
    "rows": []
   },
   {
    "user": "ArtificialAnlys",
    "mark": "business",
    "checked": 1798548079862,
-   "at": 1798577324810,
+   "at": 1798594872059,
    "rows": [
     {
      "user": "ArtificialAnlys",
@@ -187,8 +187,14 @@
    "user": "kimmonismus",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798577324810,
+   "at": 1798594872059,
    "rows": [
+    {
+     "user": "kimmonismus",
+     "id": "2138036812509589616",
+     "time": "2026-12-29T22:17:53.000Z",
+     "title": "Metas Superintelligence AI lead Alexandr Wang just said during an event that AI is going to replace all human workers and that we need somet…"
+    },
     {
      "user": "kimmonismus",
      "id": "2137987474219790634",
@@ -254,12 +260,6 @@
      "id": "2137691312455643334",
      "time": "2026-12-28T23:24:59.000Z",
      "title": "Let’s goo!! Another codex reset incoming. And oh boy do I love the middlefinger to Anthropic. Thanks @thsottiaux and good night (this time …"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2137684703721246740",
-     "time": "2026-12-28T22:58:44.000Z",
-     "title": "In Germany it’s almost midnight. Going to sleep now. Will probably miss Grok 4.8 release. Hopefully @thsottiaux gifts us another reset, burn…"
     }
    ]
   },
@@ -267,7 +267,7 @@
    "user": "sama",
    "mark": "blue",
    "checked": 1798548079862,
-   "at": 1798577324810,
+   "at": 1798594872059,
    "rows": [
     {
      "user": "sama",
@@ -311,6 +311,12 @@
   },
   {
    "source": 16,
+   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45073"
+  },
+  {
+   "source": 16,
    "title": "Contextual Person Search with Extended Identity",
    "time": "2026-12-28T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.44197"
@@ -320,12 +326,6 @@
    "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
    "time": "2026-12-28T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.44518"
-  },
-  {
-   "source": 16,
-   "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44265"
   },
   {
    "source": 16,
@@ -352,6 +352,30 @@
    "url": "https://arxiv.org/abs/2612.41896"
   },
   {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.358",
+   "time": "2026-12-24T03:55:01.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 16,
+   "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41484"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.357",
+   "time": "2026-12-23T03:05:04.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+  },
+  {
+   "source": 5,
+   "title": "Codex 更新 · rust-v0.180.0",
+   "time": "2026-12-23T01:47:07.000Z",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+  },
+  {
    "source": 5,
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
@@ -370,10 +394,22 @@
    "url": "https://openai.com/index/chatgpt-financial-services-updates"
   },
   {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.356",
+   "time": "2026-12-22T18:45:18.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+  },
+  {
    "source": 5,
    "title": "An update on OpenAI’s approach to safety cases",
    "time": "2026-12-22T12:00:00.000Z",
    "url": "https://openai.com/index/openai-safety-cases-update"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.355",
+   "time": "2026-12-22T05:55:45.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
   },
   {
    "source": 5,
@@ -490,12 +526,6 @@
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
   },
   {
-   "source": 16,
-   "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
-   "time": "2026-12-19T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.31986"
-  },
-  {
    "source": 8,
    "title": "Introducing Gemini Helium",
    "time": "2026-12-18T16:00:00.000Z",
@@ -530,6 +560,12 @@
    "title": "Support for Intel-based Macs ends January 15, 2027",
    "time": "2026-12-18T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Support%20for%20Intel%2Dbased%20Macs%20ends%20January%2015%2C%202027"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.1",
+   "time": "2026-12-17T20:49:21.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
   },
   {
    "source": 8,
@@ -572,6 +608,12 @@
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "time": "2026-12-16T16:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.0",
+   "time": "2026-12-15T21:16:30.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
   },
   {
    "source": 8,
@@ -878,8 +920,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "context": 1048576,
-   "input": 0.015,
-   "output": 0.06,
+   "input": 0.3,
+   "output": 1.2,
    "created": 1797250980,
    "reasoning": true,
    "vision": true
@@ -932,7 +974,7 @@
   {
    "id": "deepseek/deepseek-v4-pro",
    "context": 1048576,
-   "input": 0.87894,
+   "input": 0.89,
    "output": 1.5069,
    "created": 1777000679,
    "reasoning": true,
@@ -1382,8 +1424,8 @@
   {
    "id": "z-ai/glm-5.3",
    "context": 1048576,
-   "input": 0.45,
-   "output": 2,
+   "input": 0.0774,
+   "output": 1.554,
    "created": 1787086655,
    "reasoning": true,
    "vision": false
@@ -1391,8 +1433,8 @@
   {
    "id": "z-ai/glm-5.2",
    "context": 1048576,
-   "input": 0.62,
-   "output": 2.42,
+   "input": 0.065,
+   "output": 5.2,
    "created": 1781631930,
    "reasoning": true,
    "vision": false
@@ -1418,8 +1460,8 @@
   {
    "id": "minimax/minimax-m3.1-flash",
    "context": 1048576,
-   "input": 0.075,
-   "output": 0.3,
+   "input": 0.15,
+   "output": 0.6,
    "created": 1792379569,
    "reasoning": true,
    "vision": true
@@ -1479,8 +1521,68 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-29T20:48:44.810Z",
+ "modelTime": "2026-12-30T01:41:12.059Z",
  "changes": [
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "time": "2026-12-30T01:41:12.059Z",
+   "from": [
+    0.075,
+    0.3
+   ],
+   "to": [
+    0.15,
+    0.6
+   ]
+  },
+  {
+   "id": "z-ai/glm-5.2",
+   "time": "2026-12-30T01:41:12.059Z",
+   "from": [
+    0.62,
+    2.42
+   ],
+   "to": [
+    0.065,
+    5.2
+   ]
+  },
+  {
+   "id": "z-ai/glm-5.3",
+   "time": "2026-12-30T01:41:12.059Z",
+   "from": [
+    0.45,
+    2
+   ],
+   "to": [
+    0.0774,
+    1.554
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "time": "2026-12-30T01:41:12.059Z",
+   "from": [
+    0.87894,
+    1.5069
+   ],
+   "to": [
+    0.89,
+    1.5069
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "time": "2026-12-30T01:41:12.059Z",
+   "from": [
+    0.015,
+    0.06
+   ],
+   "to": [
+    0.3,
+    1.2
+   ]
+  },
   {
    "id": "minimax/minimax-m3.1-flash",
    "time": "2026-12-29T20:48:44.810Z",
@@ -1617,6 +1719,12 @@
   },
   {
    "source": 16,
+   "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45073"
+  },
+  {
+   "source": 16,
    "title": "Contextual Person Search with Extended Identity",
    "time": "2026-12-28T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.44197"
@@ -1626,12 +1734,6 @@
    "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
    "time": "2026-12-28T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.44518"
-  },
-  {
-   "source": 16,
-   "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44265"
   },
   {
    "source": 16,
@@ -1658,6 +1760,30 @@
    "url": "https://arxiv.org/abs/2612.41896"
   },
   {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.358",
+   "time": "2026-12-24T03:55:01.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 16,
+   "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41484"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.357",
+   "time": "2026-12-23T03:05:04.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+  },
+  {
+   "source": 5,
+   "title": "Codex 更新 · rust-v0.180.0",
+   "time": "2026-12-23T01:47:07.000Z",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+  },
+  {
    "source": 5,
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
@@ -1676,10 +1802,22 @@
    "url": "https://openai.com/index/chatgpt-financial-services-updates"
   },
   {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.356",
+   "time": "2026-12-22T18:45:18.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+  },
+  {
    "source": 5,
    "title": "An update on OpenAI’s approach to safety cases",
    "time": "2026-12-22T12:00:00.000Z",
    "url": "https://openai.com/index/openai-safety-cases-update"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.355",
+   "time": "2026-12-22T05:55:45.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
   },
   {
    "source": 5,
@@ -1796,12 +1934,6 @@
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
   },
   {
-   "source": 16,
-   "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
-   "time": "2026-12-19T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.31986"
-  },
-  {
    "source": 8,
    "title": "Introducing Gemini Helium",
    "time": "2026-12-18T16:00:00.000Z",
@@ -1836,6 +1968,12 @@
    "title": "Support for Intel-based Macs ends January 15, 2027",
    "time": "2026-12-18T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Support%20for%20Intel%2Dbased%20Macs%20ends%20January%2015%2C%202027"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.1",
+   "time": "2026-12-17T20:49:21.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
   },
   {
    "source": 8,
@@ -1878,6 +2016,12 @@
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "time": "2026-12-16T16:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.0",
+   "time": "2026-12-15T21:16:30.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
   },
   {
    "source": 8,
@@ -2037,6 +2181,18 @@
   },
   {
    "source": 16,
+   "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44265"
+  },
+  {
+   "source": 16,
+   "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+   "time": "2026-12-19T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.31986"
+  },
+  {
+   "source": 16,
    "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines",
    "time": "2026-12-28T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.45090"
@@ -2084,36 +2240,6 @@
    "url": "https://arxiv.org/abs/2612.44020"
   },
   {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.358",
-   "time": "2026-12-24T03:55:01.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.357",
-   "time": "2026-12-23T03:05:04.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
-  },
-  {
-   "source": 5,
-   "title": "Codex 更新 · rust-v0.180.0",
-   "time": "2026-12-23T01:47:07.000Z",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
-  },
-  {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.356",
-   "time": "2026-12-22T18:45:18.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
-  },
-  {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.355",
-   "time": "2026-12-22T05:55:45.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
-  },
-  {
    "source": 16,
    "title": "Decision Assistants",
    "time": "2026-12-22T00:00:00.000Z",
@@ -2124,18 +2250,6 @@
    "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation",
    "time": "2026-12-19T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.32309"
-  },
-  {
-   "source": 8,
-   "title": "Gemini CLI 更新 · v0.74.1",
-   "time": "2026-12-17T20:49:21.000Z",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
-  },
-  {
-   "source": 8,
-   "title": "Gemini CLI 更新 · v0.74.0",
-   "time": "2026-12-15T21:16:30.000Z",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
   },
   {
    "source": 8,
