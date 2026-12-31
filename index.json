@@ -1,12 +1,12 @@
 {
  "version": 1,
- "time": "2026-12-30T22:26:08.290Z",
+ "time": "2026-12-31T02:58:02.626Z",
  "signals": [
   {
    "user": "icedritual",
    "mark": "",
    "checked": 1798653490367,
-   "at": 1798669568290,
+   "at": 1798685882626,
    "rows": [
     {
      "user": "icedritual",
@@ -20,8 +20,14 @@
    "user": "testingcatalog",
    "mark": "business",
    "checked": 1798653490367,
-   "at": 1798669568290,
+   "at": 1798685882626,
    "rows": [
+    {
+     "user": "testingcatalog",
+     "id": "2138420297430597954",
+     "time": "2026-12-30T23:41:43.000Z",
+     "title": "ANTHROPIC 🔥: According to the latest post from Dario Amodei, security comes first for Anthropic in 2027. In recent months, some of its str…"
+    },
     {
      "user": "testingcatalog",
      "id": "2138221612109324676",
@@ -87,12 +93,6 @@
      "id": "2137547265153569203",
      "time": "2026-12-28T13:52:36.000Z",
      "title": "OPENAI 🔥: Advertising revenue is expected to cover the full cost of serving all free ChatGPT users in 2027, per Financial Times. ChatGPT a…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137469971995230265",
-     "time": "2026-12-28T08:45:28.000Z",
-     "title": "🗞 DAILY AI BRIEF — Dec 28 🟢 GOOGLE $293 (+1.21%): - Antigravity now lets all users deploy apps directly from remote agents hosted on Google…"
     }
    ]
   },
@@ -100,15 +100,21 @@
    "user": "btibor91",
    "mark": "blue",
    "checked": 1798653490367,
-   "at": 1798669568290,
+   "at": 1798685882626,
    "rows": []
   },
   {
    "user": "ArtificialAnlys",
    "mark": "business",
    "checked": 1798653490367,
-   "at": 1798669568290,
+   "at": 1798685882626,
    "rows": [
+    {
+     "user": "ArtificialAnlys",
+     "id": "2138440325429616781",
+     "time": "2026-12-31T01:01:18.000Z",
+     "title": "Almost every model on the Intelligence vs Time per Task frontier was released in the last month We plot the Artificial Analysis Intelligenc…"
+    },
     {
      "user": "ArtificialAnlys",
      "id": "2138200904146788804",
@@ -174,12 +180,6 @@
      "id": "2135801064142385334",
      "time": "2026-12-23T18:13:49.000Z",
      "title": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video Its lead is clearest in Image to Video…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2135548220906598708",
-     "time": "2026-12-23T01:29:07.000Z",
-     "title": "US open weights models have halved their gap to the frontier since May, from more than a year behind to ~6 months, but the best open weights…"
     }
    ]
   },
@@ -187,8 +187,14 @@
    "user": "kimmonismus",
    "mark": "blue",
    "checked": 1798653490367,
-   "at": 1798669568290,
+   "at": 1798685882626,
    "rows": [
+    {
+     "user": "kimmonismus",
+     "id": "2138406322781487180",
+     "time": "2026-12-30T22:46:11.000Z",
+     "title": "The US government has now identified specific cryptographic algorithms at risk following mathematical discoveries by frontier AI labs. DSA,…"
+    },
     {
      "user": "kimmonismus",
      "id": "2138400848984027295",
@@ -254,12 +260,6 @@
      "id": "2138167564102664391",
      "time": "2026-12-30T06:57:27.000Z",
      "title": "Now we have our answer friends: last codex reset for a while 🥲 it was fun when it lasted."
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138036812509589616",
-     "time": "2026-12-29T22:17:53.000Z",
-     "title": "Metas Superintelligence AI lead Alexandr Wang just said during an event that AI is going to replace all human workers and that we need somet…"
     }
    ]
   },
@@ -267,7 +267,7 @@
    "user": "sama",
    "mark": "blue",
    "checked": 1798653490367,
-   "at": 1798669568290,
+   "at": 1798685882626,
    "rows": [
     {
      "user": "sama",
@@ -286,12 +286,6 @@
      "id": "2135018874408239401",
      "time": "2026-12-21T14:25:41.000Z",
      "title": "A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific disc…"
-    },
-    {
-     "user": "sama",
-     "id": "2133338112294302061",
-     "time": "2026-12-16T23:06:56.000Z",
-     "title": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt."
     }
    ]
   }
@@ -371,21 +365,27 @@
   },
   {
    "source": 16,
+   "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47118"
+  },
+  {
+   "source": 16,
+   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47191"
+  },
+  {
+   "source": 16,
+   "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46914"
+  },
+  {
+   "source": 16,
    "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
    "time": "2026-12-29T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.46239"
-  },
-  {
-   "source": 16,
-   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46632"
-  },
-  {
-   "source": 16,
-   "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46990"
   },
   {
    "source": 16,
@@ -401,15 +401,15 @@
   },
   {
    "source": 16,
-   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
    "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2606.31093"
+   "url": "https://arxiv.org/abs/2612.43775"
   },
   {
    "source": 16,
-   "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
    "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.43639"
+   "url": "https://arxiv.org/abs/2606.31093"
   },
   {
    "source": 7,
@@ -419,27 +419,21 @@
   },
   {
    "source": 16,
-   "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+   "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
    "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42257"
+   "url": "https://arxiv.org/abs/2612.41775"
+  },
+  {
+   "source": 16,
+   "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41708"
   },
   {
    "source": 6,
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
-   "source": 16,
-   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41409"
-  },
-  {
-   "source": 16,
-   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.39754"
   },
   {
    "source": 6,
@@ -968,8 +962,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "context": 1048576,
-   "input": 0.15,
-   "output": 0.6,
+   "input": 0.3,
+   "output": 1.2,
    "created": 1797250980,
    "reasoning": true,
    "vision": true
@@ -1022,8 +1016,8 @@
   {
    "id": "deepseek/deepseek-v4-pro",
    "context": 1048576,
-   "input": 0.89908,
-   "output": 1.79816,
+   "input": 1.3,
+   "output": 2.6,
    "created": 1777000679,
    "reasoning": true,
    "vision": false
@@ -1508,8 +1502,8 @@
   {
    "id": "minimax/minimax-m3.1-flash",
    "context": 1048576,
-   "input": 0.075,
-   "output": 0.3,
+   "input": 0.15,
+   "output": 0.6,
    "created": 1792379569,
    "reasoning": true,
    "vision": true
@@ -1569,8 +1563,44 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-30T22:26:08.290Z",
+ "modelTime": "2026-12-31T02:58:02.626Z",
  "changes": [
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "time": "2026-12-31T02:58:02.626Z",
+   "from": [
+    0.075,
+    0.3
+   ],
+   "to": [
+    0.15,
+    0.6
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4-pro",
+   "time": "2026-12-31T02:58:02.626Z",
+   "from": [
+    0.89908,
+    1.79816
+   ],
+   "to": [
+    1.3,
+    2.6
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "time": "2026-12-31T02:58:02.626Z",
+   "from": [
+    0.15,
+    0.6
+   ],
+   "to": [
+    0.3,
+    1.2
+   ]
+  },
   {
    "id": "deepseek/deepseek-v4-pro",
    "time": "2026-12-30T22:26:08.290Z",
@@ -1899,21 +1929,27 @@
   },
   {
    "source": 16,
+   "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47118"
+  },
+  {
+   "source": 16,
+   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47191"
+  },
+  {
+   "source": 16,
+   "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46914"
+  },
+  {
+   "source": 16,
    "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
    "time": "2026-12-29T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.46239"
-  },
-  {
-   "source": 16,
-   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46632"
-  },
-  {
-   "source": 16,
-   "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46990"
   },
   {
    "source": 16,
@@ -1929,15 +1965,15 @@
   },
   {
    "source": 16,
-   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
    "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2606.31093"
+   "url": "https://arxiv.org/abs/2612.43775"
   },
   {
    "source": 16,
-   "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
    "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.43639"
+   "url": "https://arxiv.org/abs/2606.31093"
   },
   {
    "source": 7,
@@ -1947,27 +1983,21 @@
   },
   {
    "source": 16,
-   "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+   "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
    "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.42257"
+   "url": "https://arxiv.org/abs/2612.41775"
+  },
+  {
+   "source": 16,
+   "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41708"
   },
   {
    "source": 6,
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
-   "source": 16,
-   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41409"
-  },
-  {
-   "source": 16,
-   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
-   "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.39754"
   },
   {
    "source": 6,
@@ -2346,6 +2376,42 @@
    "title": "Muon is Scalable for LLM Training",
    "time": "2025-02-23T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/moonlight"
+  },
+  {
+   "source": 16,
+   "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46632"
+  },
+  {
+   "source": 16,
+   "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images?",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46990"
+  },
+  {
+   "source": 16,
+   "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43639"
+  },
+  {
+   "source": 16,
+   "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.42257"
+  },
+  {
+   "source": 16,
+   "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41409"
+  },
+  {
+   "source": 16,
+   "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39754"
   },
   {
    "source": 16,
