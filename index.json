@@ -1,6 +1,6 @@
 {
  "version": 1,
- "time": "2026-12-31T18:03:00.593Z",
+ "time": "2026-12-31T23:24:38.426Z",
  "signals": [
   {
    "user": "icedritual",
@@ -354,6 +354,18 @@
   },
   {
    "source": 16,
+   "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47693"
+  },
+  {
+   "source": 16,
+   "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49042"
+  },
+  {
+   "source": 16,
    "title": "Image Generation Is Not Pixel Reconstruction",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.49053"
@@ -381,12 +393,6 @@
    "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
    "time": "2026-12-29T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.46643"
-  },
-  {
-   "source": 16,
-   "title": "Weight-Space Programming as Compilation",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46094"
   },
   {
    "source": 16,
@@ -435,12 +441,6 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
-  },
-  {
-   "source": 16,
-   "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.39124"
   },
   {
    "source": 8,
@@ -981,8 +981,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash",
    "context": 1048576,
-   "input": 0.13,
-   "output": 0.59,
+   "input": 0.05,
+   "output": 0.24,
    "created": 1789021285,
    "reasoning": true,
    "vision": true
@@ -1564,8 +1564,20 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-31T18:03:00.593Z",
+ "modelTime": "2026-12-31T23:24:38.426Z",
  "changes": [
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "time": "2026-12-31T23:24:38.426Z",
+   "from": [
+    0.13,
+    0.59
+   ],
+   "to": [
+    0.05,
+    0.24
+   ]
+  },
   {
    "id": "minimax/minimax-m3.1-flash",
    "time": "2026-12-31T18:03:00.593Z",
@@ -1942,6 +1954,18 @@
   },
   {
    "source": 16,
+   "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47693"
+  },
+  {
+   "source": 16,
+   "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49042"
+  },
+  {
+   "source": 16,
    "title": "Image Generation Is Not Pixel Reconstruction",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.49053"
@@ -1969,12 +1993,6 @@
    "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
    "time": "2026-12-29T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.46643"
-  },
-  {
-   "source": 16,
-   "title": "Weight-Space Programming as Compilation",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46094"
   },
   {
    "source": 16,
@@ -2023,12 +2041,6 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
-  },
-  {
-   "source": 16,
-   "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
-   "time": "2026-12-23T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.39124"
   },
   {
    "source": 8,
@@ -2401,6 +2413,18 @@
    "title": "Muon is Scalable for LLM Training",
    "time": "2025-02-23T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/moonlight"
+  },
+  {
+   "source": 16,
+   "title": "Weight-Space Programming as Compilation",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46094"
+  },
+  {
+   "source": 16,
+   "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39124"
   },
   {
    "source": 16,
