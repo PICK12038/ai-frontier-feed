@@ -1,12 +1,12 @@
 {
  "version": 1,
- "time": "2026-12-31T02:58:02.626Z",
+ "time": "2026-12-31T10:29:15.809Z",
  "signals": [
   {
    "user": "icedritual",
    "mark": "",
    "checked": 1798653490367,
-   "at": 1798685882626,
+   "at": 1798712955809,
    "rows": [
     {
      "user": "icedritual",
@@ -20,8 +20,20 @@
    "user": "testingcatalog",
    "mark": "business",
    "checked": 1798653490367,
-   "at": 1798685882626,
+   "at": 1798712955809,
    "rows": [
+    {
+     "user": "testingcatalog",
+     "id": "2138566084261298636",
+     "time": "2026-12-31T09:21:01.000Z",
+     "title": "ICYMI 👀: SeedWorld 1.0 Preview from ByteDance has been announced! It is a world model that can be steered through code, text, or keyboard a…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2138543093175439613",
+     "time": "2026-12-31T07:49:40.000Z",
+     "title": "SPACEXSI 🔥: Grok 4.8 is now good enough to be called Grok 5! It will be in closed beta testing until it is good enough to be called Grok 5.1…"
+    },
     {
      "user": "testingcatalog",
      "id": "2138420297430597954",
@@ -33,6 +45,12 @@
      "id": "2138221612109324676",
      "time": "2026-12-30T10:32:13.000Z",
      "title": "SPACEXSI 🔥: Grok 4.8 has appeared in Grok Bot's code. The Grok Bot model list now includes Grok 4.8, sitting above Grok 4.7 and older vers…"
+    },
+    {
+     "user": "testingcatalog",
+     "id": "2138218721499889685",
+     "time": "2026-12-30T10:20:44.000Z",
+     "title": "🗞 DAILY AI BRIEF — Dec 30 🔴 ALIBABA $82 (−1.90%): - Alibaba released three Qwen-Audio-4 speech models on its Qwen API, including full-duple…"
     },
     {
      "user": "testingcatalog",
@@ -75,24 +93,6 @@
      "id": "2137656344710631616",
      "time": "2026-12-28T21:06:02.000Z",
      "title": "OPENAI 🥊 APPLE A federal judge ordered OpenAI to hand over documents in their trade-secret lawsuit. OpenAI, io Products, and hardware lea…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137626853649105145",
-     "time": "2026-12-28T19:08:51.000Z",
-     "title": "OPENAI 🔥: Codex Cloud now lets users create and test live iPhone and iPad apps! It works from an iPhone or computer with no Xcode needed. …"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137599319574216724",
-     "time": "2026-12-28T17:19:27.000Z",
-     "title": "MOONSHOT 🔥: Kimi K3.2 Flash is now live on the Kimi API with a 1M-token context window and native image and video input. API pricing is se…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137547265153569203",
-     "time": "2026-12-28T13:52:36.000Z",
-     "title": "OPENAI 🔥: Advertising revenue is expected to cover the full cost of serving all free ChatGPT users in 2027, per Financial Times. ChatGPT a…"
     }
    ]
   },
@@ -100,15 +100,33 @@
    "user": "btibor91",
    "mark": "blue",
    "checked": 1798653490367,
-   "at": 1798685882626,
+   "at": 1798712955809,
    "rows": []
   },
   {
    "user": "ArtificialAnlys",
    "mark": "business",
    "checked": 1798653490367,
-   "at": 1798685882626,
+   "at": 1798712955809,
    "rows": [
+    {
+     "user": "ArtificialAnlys",
+     "id": "2138558499407749511",
+     "time": "2026-12-31T08:50:53.000Z",
+     "title": "Alibaba's Qwen Audio 4 Live (alpha) ranks #5 on the Artificial Analysis Speech to Speech Index at 88.9, up from 84.7 for Qwen Audio 3.1 Real…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2138504748340740273",
+     "time": "2026-12-31T05:17:18.000Z",
+     "title": "Alibaba's Qwen-Audio-4-ASR ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.58% word error rate It transcribes pre-recor…"
+    },
+    {
+     "user": "ArtificialAnlys",
+     "id": "2138500453684142512",
+     "time": "2026-12-31T05:00:14.000Z",
+     "title": "Telegram's TinyASR makes a strong case for on-device Speech to Text: at ~60M parameters, it can beat a model ~13x its size, but remains well…"
+    },
     {
      "user": "ArtificialAnlys",
      "id": "2138440325429616781",
@@ -162,24 +180,6 @@
      "id": "2136134871932137658",
      "time": "2026-12-24T16:20:15.000Z",
      "title": "Claude Sonnet 5.6 and Claude Opus 5.6 rank #3 and #4 on AA-3D v2, our benchmark of models building interactive 3D scenes Claude Sonnet 5.6 …"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2135980859253825731",
-     "time": "2026-12-24T06:08:16.000Z",
-     "title": "Google's new Gemini Helium scores 50 on the Artificial Analysis Coding Agent Index, 2 points below Gemini 4 Hydrogen while reducing Cost and…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2135832027022971388",
-     "time": "2026-12-23T20:16:51.000Z",
-     "title": "Claude Opus 5.6 gains 14 points over Opus 5.5 to take #1 on the Artificial Analysis Healthcare & Medical Index at 70, with its hallucination…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2135801064142385334",
-     "time": "2026-12-23T18:13:49.000Z",
-     "title": "Kling 4.5 Preview is the new leading video model, taking #1 in both Text to Video and Image to Video Its lead is clearest in Image to Video…"
     }
    ]
   },
@@ -187,8 +187,20 @@
    "user": "kimmonismus",
    "mark": "blue",
    "checked": 1798653490367,
-   "at": 1798685882626,
+   "at": 1798712955809,
    "rows": [
+    {
+     "user": "kimmonismus",
+     "id": "2138568741742850068",
+     "time": "2026-12-31T09:31:35.000Z",
+     "title": "Dario's post makes me really angry. He says cybersecurity must become the AI industry's top priority, even if it slows down model developmen…"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2138556351047422061",
+     "time": "2026-12-31T08:42:21.000Z",
+     "title": "Omg, Tibo chose violence with this post. Yes, it's another Codex reset. And yes, we kind of saw that coming before the end of the year. Bu…"
+    },
     {
      "user": "kimmonismus",
      "id": "2138406322781487180",
@@ -248,18 +260,6 @@
      "id": "2138194087274512754",
      "time": "2026-12-30T08:42:50.000Z",
      "title": "I am out of words. What the frick is going on at @AnthropicAI ?! @VictorTaelin paid $100k to use claude for AI research and *after* that A…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138187152961703945",
-     "time": "2026-12-30T08:15:17.000Z",
-     "title": "There is now a new discussion about another (newly found) fingerprint software within Claude Code. I tested the latest version of Claude Des…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138167564102664391",
-     "time": "2026-12-30T06:57:27.000Z",
-     "title": "Now we have our answer friends: last codex reset for a while 🥲 it was fun when it lasted."
     }
    ]
   },
@@ -267,7 +267,7 @@
    "user": "sama",
    "mark": "blue",
    "checked": 1798653490367,
-   "at": 1798685882626,
+   "at": 1798712955809,
    "rows": [
     {
      "user": "sama",
@@ -293,6 +293,30 @@
  "stories": [
   {
    "source": 9,
+   "title": "千问更新 · qwen3.7-text-embedding",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-2-2026-12-31-qwen3-7-text-embedding"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-text-embedding",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-3-2026-12-31-qwen3-7-text-embedding"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-text-embedding",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-4-2026-12-31-qwen3-7-text-embedding"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-text-embedding",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-5-2026-12-31-qwen3-7-text-embedding"
+  },
+  {
+   "source": 9,
    "title": "千问更新 · qwen-audio-4-asr-streaming",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-streaming-bj-2026-12-30"
@@ -304,52 +328,22 @@
    "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-bj-2026-12-30"
   },
   {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-tts",
+   "source": 16,
+   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
    "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-audio-4-tts"
+   "url": "https://arxiv.org/abs/2612.47699"
   },
   {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-live",
+   "source": 16,
+   "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
    "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-audio-4-live"
+   "url": "https://arxiv.org/abs/2612.47762"
   },
   {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
+   "source": 16,
+   "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
    "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-image-3-5"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-asr-streaming",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-streaming-sg-2026-12-30"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-asr",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-sg-2026-12-30"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-tts",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-audio-4-tts"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-live",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-audio-4-live"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-image-3-5"
+   "url": "https://arxiv.org/abs/2612.47778"
   },
   {
    "source": 8,
@@ -365,69 +359,39 @@
   },
   {
    "source": 16,
-   "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+   "title": "Weight-Space Programming as Compilation",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47118"
+   "url": "https://arxiv.org/abs/2612.46094"
   },
   {
    "source": 16,
-   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47191"
+   "url": "https://arxiv.org/abs/2612.46057"
   },
   {
    "source": 16,
-   "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46914"
-  },
-  {
-   "source": 16,
-   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46239"
-  },
-  {
-   "source": 16,
-   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45362"
+   "url": "https://arxiv.org/abs/2612.45616"
   },
   {
    "source": 16,
-   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+   "title": "Paidex: Dense Interaction Caption is All You Need",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45578"
+   "url": "https://arxiv.org/abs/2612.44304"
   },
   {
    "source": 16,
-   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-   "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.43775"
-  },
-  {
-   "source": 16,
-   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-   "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2606.31093"
+   "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.02440"
   },
   {
    "source": 7,
    "title": "Search API 支持图片搜索",
    "time": "2026-12-25T00:00:00.000Z",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
-  },
-  {
-   "source": 16,
-   "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41775"
-  },
-  {
-   "source": 16,
-   "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41708"
   },
   {
    "source": 6,
@@ -452,6 +416,12 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 16,
+   "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39124"
   },
   {
    "source": 8,
@@ -506,6 +476,12 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  {
+   "source": 16,
+   "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.36549"
   },
   {
    "source": 8,
@@ -962,8 +938,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash-1214",
    "context": 1048576,
-   "input": 0.3,
-   "output": 1.2,
+   "input": 0.15,
+   "output": 0.6,
    "created": 1797250980,
    "reasoning": true,
    "vision": true
@@ -1106,8 +1082,8 @@
   {
    "id": "qwen/qwen4-35b-a3b",
    "context": 1048576,
-   "input": 0.06,
-   "output": 0.36,
+   "input": 0.02,
+   "output": 0.15,
    "created": 1796350868,
    "reasoning": true,
    "vision": true
@@ -1563,8 +1539,32 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-31T02:58:02.626Z",
+ "modelTime": "2026-12-31T10:29:15.809Z",
  "changes": [
+  {
+   "id": "qwen/qwen4-35b-a3b",
+   "time": "2026-12-31T10:29:15.809Z",
+   "from": [
+    0.06,
+    0.36
+   ],
+   "to": [
+    0.02,
+    0.15
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash-1214",
+   "time": "2026-12-31T10:29:15.809Z",
+   "from": [
+    0.3,
+    1.2
+   ],
+   "to": [
+    0.15,
+    0.6
+   ]
+  },
   {
    "id": "minimax/minimax-m3.1-flash",
    "time": "2026-12-31T02:58:02.626Z",
@@ -1857,6 +1857,30 @@
  "history": [
   {
    "source": 9,
+   "title": "千问更新 · qwen3.7-text-embedding",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-2-2026-12-31-qwen3-7-text-embedding"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-text-embedding",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-3-2026-12-31-qwen3-7-text-embedding"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-text-embedding",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-4-2026-12-31-qwen3-7-text-embedding"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen3.7-text-embedding",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-5-2026-12-31-qwen3-7-text-embedding"
+  },
+  {
+   "source": 9,
    "title": "千问更新 · qwen-audio-4-asr-streaming",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-streaming-bj-2026-12-30"
@@ -1868,52 +1892,22 @@
    "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-bj-2026-12-30"
   },
   {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-tts",
+   "source": 16,
+   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
    "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-audio-4-tts"
+   "url": "https://arxiv.org/abs/2612.47699"
   },
   {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-live",
+   "source": 16,
+   "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
    "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-audio-4-live"
+   "url": "https://arxiv.org/abs/2612.47762"
   },
   {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
+   "source": 16,
+   "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
    "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-image-3-5"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-asr-streaming",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-streaming-sg-2026-12-30"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-asr",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-sg-2026-12-30"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-tts",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-audio-4-tts"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-audio-4-live",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-audio-4-live"
-  },
-  {
-   "source": 9,
-   "title": "千问更新 · qwen-image-3.5",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-image-3-5"
+   "url": "https://arxiv.org/abs/2612.47778"
   },
   {
    "source": 8,
@@ -1929,69 +1923,39 @@
   },
   {
    "source": 16,
-   "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+   "title": "Weight-Space Programming as Compilation",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47118"
+   "url": "https://arxiv.org/abs/2612.46094"
   },
   {
    "source": 16,
-   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47191"
+   "url": "https://arxiv.org/abs/2612.46057"
   },
   {
    "source": 16,
-   "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46914"
-  },
-  {
-   "source": 16,
-   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46239"
-  },
-  {
-   "source": 16,
-   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45362"
+   "url": "https://arxiv.org/abs/2612.45616"
   },
   {
    "source": 16,
-   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+   "title": "Paidex: Dense Interaction Caption is All You Need",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45578"
+   "url": "https://arxiv.org/abs/2612.44304"
   },
   {
    "source": 16,
-   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-   "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.43775"
-  },
-  {
-   "source": 16,
-   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
-   "time": "2026-12-27T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2606.31093"
+   "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.02440"
   },
   {
    "source": 7,
    "title": "Search API 支持图片搜索",
    "time": "2026-12-25T00:00:00.000Z",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
-  },
-  {
-   "source": 16,
-   "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41775"
-  },
-  {
-   "source": 16,
-   "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
-   "time": "2026-12-25T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41708"
   },
   {
    "source": 6,
@@ -2016,6 +1980,12 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 16,
+   "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39124"
   },
   {
    "source": 8,
@@ -2070,6 +2040,12 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  {
+   "source": 16,
+   "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.36549"
   },
   {
    "source": 8,
@@ -2376,6 +2352,114 @@
    "title": "Muon is Scalable for LLM Training",
    "time": "2025-02-23T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/moonlight"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-tts",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-audio-4-tts"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-live",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-audio-4-live"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-0-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-asr-streaming",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-streaming-sg-2026-12-30"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-asr",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-sg-2026-12-30"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-tts",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-audio-4-tts"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-audio-4-live",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-audio-4-live"
+  },
+  {
+   "source": 9,
+   "title": "千问更新 · qwen-image-3.5",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-1-2026-12-30-qwen-image-3-5"
+  },
+  {
+   "source": 16,
+   "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47118"
+  },
+  {
+   "source": 16,
+   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47191"
+  },
+  {
+   "source": 16,
+   "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46914"
+  },
+  {
+   "source": 16,
+   "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46239"
+  },
+  {
+   "source": 16,
+   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45362"
+  },
+  {
+   "source": 16,
+   "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45578"
+  },
+  {
+   "source": 16,
+   "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.43775"
+  },
+  {
+   "source": 16,
+   "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models",
+   "time": "2026-12-27T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2606.31093"
+  },
+  {
+   "source": 16,
+   "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41775"
+  },
+  {
+   "source": 16,
+   "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41708"
   },
   {
    "source": 16,
