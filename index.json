@@ -1,12 +1,12 @@
 {
  "version": 1,
- "time": "2026-12-31T10:29:15.809Z",
+ "time": "2026-12-31T18:03:00.593Z",
  "signals": [
   {
    "user": "icedritual",
    "mark": "",
-   "checked": 1798653490367,
-   "at": 1798712955809,
+   "checked": 1798740180593,
+   "at": 1798740180593,
    "rows": [
     {
      "user": "icedritual",
@@ -19,9 +19,15 @@
   {
    "user": "testingcatalog",
    "mark": "business",
-   "checked": 1798653490367,
-   "at": 1798712955809,
+   "checked": 1798740180593,
+   "at": 1798740180593,
    "rows": [
+    {
+     "user": "testingcatalog",
+     "id": "2138644486389633378",
+     "time": "2026-12-31T14:32:34.000Z",
+     "title": "Most viral AI model launches on X in 2026! Who is winning? 👀 Created with Nano Banana 3, Grok 4.7, GPT-6.3 Astra and Claude Opus 5.6."
+    },
     {
      "user": "testingcatalog",
      "id": "2138566084261298636",
@@ -87,27 +93,46 @@
      "id": "2137664440602608034",
      "time": "2026-12-28T21:38:13.000Z",
      "title": "GOOGLE 🔥: Gemini quota on Antigravity has been reset for all users once again! Testing time! 👀"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137656344710631616",
-     "time": "2026-12-28T21:06:02.000Z",
-     "title": "OPENAI 🥊 APPLE A federal judge ordered OpenAI to hand over documents in their trade-secret lawsuit. OpenAI, io Products, and hardware lea…"
     }
    ]
   },
   {
    "user": "btibor91",
    "mark": "blue",
-   "checked": 1798653490367,
-   "at": 1798712955809,
-   "rows": []
+   "checked": 1798740180593,
+   "at": 1798740180593,
+   "rows": [
+    {
+     "user": "btibor91",
+     "id": "2138696197787574655",
+     "time": "2026-12-31T17:58:03.000Z",
+     "title": "Claude Changelog for 2026 - a month-by-month overview of key changes January - Claude Code on Team Standard - Claude for Healthcare - Clau…"
+    },
+    {
+     "user": "btibor91",
+     "id": "2138682114199695800",
+     "time": "2026-12-31T17:02:05.000Z",
+     "title": "Here is the ChatGPT Changelog for 2026 - a month-by-month overview of key changes January - Age prediction rollout - Atlas tab groups - Ch…"
+    },
+    {
+     "user": "btibor91",
+     "id": "2138672751485550768",
+     "time": "2026-12-31T16:24:53.000Z",
+     "title": "OpenAI's Researcher API gives eligible researchers access to public web URLs returned by ChatGPT search for independent research under Artic…"
+    },
+    {
+     "user": "btibor91",
+     "id": "2138672596661215343",
+     "time": "2026-12-31T16:24:16.000Z",
+     "title": "OpenAI's Ads Library is a searchable public repository of ads served across the European Economic Area and Brazil, with filters to find info…"
+    }
+   ]
   },
   {
    "user": "ArtificialAnlys",
    "mark": "business",
-   "checked": 1798653490367,
-   "at": 1798712955809,
+   "checked": 1798740180593,
+   "at": 1798740180593,
    "rows": [
     {
      "user": "ArtificialAnlys",
@@ -186,9 +211,27 @@
   {
    "user": "kimmonismus",
    "mark": "blue",
-   "checked": 1798653490367,
-   "at": 1798712955809,
+   "checked": 1798740180593,
+   "at": 1798740180593,
    "rows": [
+    {
+     "user": "kimmonismus",
+     "id": "2138650385099190685",
+     "time": "2026-12-31T14:56:00.000Z",
+     "title": "Insane. This is done with GPT-6.3 Astra. Now imagine GPT-Ada 2027."
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2138649851508211795",
+     "time": "2026-12-31T14:53:53.000Z",
+     "title": "Happy new years codex reset"
+    },
+    {
+     "user": "kimmonismus",
+     "id": "2138591005092024606",
+     "time": "2026-12-31T11:00:03.000Z",
+     "title": "I independently investigated Claude Desktop on my own Mac and can confirm several of David’s findings. I found 14 successful requests to Si…"
+    },
     {
      "user": "kimmonismus",
      "id": "2138568741742850068",
@@ -242,32 +285,14 @@
      "id": "2138305950477881835",
      "time": "2026-12-30T16:07:21.000Z",
      "title": "Holy sh*t Anthropic reportedly cut off SpaceX and Tesla from accessing its AI models last month. According to the NYT, SpaceX secretly used…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138295050572317104",
-     "time": "2026-12-30T15:24:02.000Z",
-     "title": "I asked 6.3 Astra to imagine what the world might look like in 2027 if we take both the optimistic predictions from people at the frontier A…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138241867539988566",
-     "time": "2026-12-30T11:52:42.000Z",
-     "title": "Microsoft AI CEO Mustafa Suleyman believes AI is on track to be far smarter and more capable than any human by the end of 2027. He just pub…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138194087274512754",
-     "time": "2026-12-30T08:42:50.000Z",
-     "title": "I am out of words. What the frick is going on at @AnthropicAI ?! @VictorTaelin paid $100k to use claude for AI research and *after* that A…"
     }
    ]
   },
   {
    "user": "sama",
    "mark": "blue",
-   "checked": 1798653490367,
-   "at": 1798712955809,
+   "checked": 1798740180593,
+   "at": 1798740180593,
    "rows": [
     {
      "user": "sama",
@@ -329,21 +354,15 @@
   },
   {
    "source": 16,
+   "title": "Image Generation Is Not Pixel Reconstruction",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49053"
+  },
+  {
+   "source": 16,
    "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.47699"
-  },
-  {
-   "source": 16,
-   "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47762"
-  },
-  {
-   "source": 16,
-   "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47778"
   },
   {
    "source": 8,
@@ -359,27 +378,21 @@
   },
   {
    "source": 16,
+   "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46643"
+  },
+  {
+   "source": 16,
    "title": "Weight-Space Programming as Compilation",
    "time": "2026-12-29T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.46094"
   },
   {
    "source": 16,
-   "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46057"
-  },
-  {
-   "source": 16,
-   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+   "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45616"
-  },
-  {
-   "source": 16,
-   "title": "Paidex: Dense Interaction Caption is All You Need",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44304"
+   "url": "https://arxiv.org/abs/2612.44631"
   },
   {
    "source": 16,
@@ -398,6 +411,12 @@
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 16,
+   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41457"
   },
   {
    "source": 6,
@@ -476,12 +495,6 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
-  },
-  {
-   "source": 16,
-   "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
-   "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.36549"
   },
   {
    "source": 8,
@@ -568,6 +581,12 @@
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
   },
   {
+   "source": 16,
+   "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35352"
+  },
+  {
    "source": 8,
    "title": "Introducing Gemini Helium",
    "time": "2026-12-18T16:00:00.000Z",
@@ -632,6 +651,12 @@
    "title": "Use Reminders, Contacts, Home and Alarms on iPhone",
    "time": "2026-12-17T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Use%20Reminders%2C%20Contacts%2C%20Home%20and%20Alarms%20on%20iPhone"
+  },
+  {
+   "source": 16,
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "time": "2026-12-17T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.29415"
   },
   {
    "source": 8,
@@ -956,8 +981,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash",
    "context": 1048576,
-   "input": 0.05,
-   "output": 0.24,
+   "input": 0.13,
+   "output": 0.59,
    "created": 1789021285,
    "reasoning": true,
    "vision": true
@@ -1478,8 +1503,8 @@
   {
    "id": "minimax/minimax-m3.1-flash",
    "context": 1048576,
-   "input": 0.15,
-   "output": 0.6,
+   "input": 0.075,
+   "output": 0.3,
    "created": 1792379569,
    "reasoning": true,
    "vision": true
@@ -1539,8 +1564,32 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-31T10:29:15.809Z",
+ "modelTime": "2026-12-31T18:03:00.593Z",
  "changes": [
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "time": "2026-12-31T18:03:00.593Z",
+   "from": [
+    0.15,
+    0.6
+   ],
+   "to": [
+    0.075,
+    0.3
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "time": "2026-12-31T18:03:00.593Z",
+   "from": [
+    0.05,
+    0.24
+   ],
+   "to": [
+    0.13,
+    0.59
+   ]
+  },
   {
    "id": "qwen/qwen4-35b-a3b",
    "time": "2026-12-31T10:29:15.809Z",
@@ -1893,21 +1942,15 @@
   },
   {
    "source": 16,
+   "title": "Image Generation Is Not Pixel Reconstruction",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49053"
+  },
+  {
+   "source": 16,
    "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.47699"
-  },
-  {
-   "source": 16,
-   "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47762"
-  },
-  {
-   "source": 16,
-   "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47778"
   },
   {
    "source": 8,
@@ -1923,27 +1966,21 @@
   },
   {
    "source": 16,
+   "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46643"
+  },
+  {
+   "source": 16,
    "title": "Weight-Space Programming as Compilation",
    "time": "2026-12-29T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.46094"
   },
   {
    "source": 16,
-   "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46057"
-  },
-  {
-   "source": 16,
-   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+   "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
    "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.45616"
-  },
-  {
-   "source": 16,
-   "title": "Paidex: Dense Interaction Caption is All You Need",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44304"
+   "url": "https://arxiv.org/abs/2612.44631"
   },
   {
    "source": 16,
@@ -1962,6 +1999,12 @@
    "title": "Claude Code 更新 · v2.1.358",
    "time": "2026-12-24T03:55:01.000Z",
    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 16,
+   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41457"
   },
   {
    "source": 6,
@@ -2040,12 +2083,6 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
-  },
-  {
-   "source": 16,
-   "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
-   "time": "2026-12-22T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.36549"
   },
   {
    "source": 8,
@@ -2132,6 +2169,12 @@
    "url": "https://claude.com/changelog/academy-enrollments-in-the-admin-api"
   },
   {
+   "source": 16,
+   "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35352"
+  },
+  {
    "source": 8,
    "title": "Introducing Gemini Helium",
    "time": "2026-12-18T16:00:00.000Z",
@@ -2196,6 +2239,12 @@
    "title": "Use Reminders, Contacts, Home and Alarms on iPhone",
    "time": "2026-12-17T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Use%20Reminders%2C%20Contacts%2C%20Home%20and%20Alarms%20on%20iPhone"
+  },
+  {
+   "source": 16,
+   "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+   "time": "2026-12-17T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.29415"
   },
   {
    "source": 8,
@@ -2352,6 +2401,42 @@
    "title": "Muon is Scalable for LLM Training",
    "time": "2025-02-23T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/moonlight"
+  },
+  {
+   "source": 16,
+   "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47762"
+  },
+  {
+   "source": 16,
+   "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47778"
+  },
+  {
+   "source": 16,
+   "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46057"
+  },
+  {
+   "source": 16,
+   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45616"
+  },
+  {
+   "source": 16,
+   "title": "Paidex: Dense Interaction Caption is All You Need",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44304"
+  },
+  {
+   "source": 16,
+   "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.36549"
   },
   {
    "source": 9,
