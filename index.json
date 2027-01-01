@@ -1,6 +1,6 @@
 {
  "version": 1,
- "time": "2026-12-31T23:24:38.426Z",
+ "time": "2027-01-01T03:57:01.727Z",
  "signals": [
   {
    "user": "icedritual",
@@ -354,6 +354,18 @@
   },
   {
    "source": 16,
+   "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48314"
+  },
+  {
+   "source": 16,
+   "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48191"
+  },
+  {
+   "source": 16,
    "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.47693"
@@ -363,18 +375,6 @@
    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.49042"
-  },
-  {
-   "source": 16,
-   "title": "Image Generation Is Not Pixel Reconstruction",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.49053"
-  },
-  {
-   "source": 16,
-   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47699"
   },
   {
    "source": 8,
@@ -390,21 +390,15 @@
   },
   {
    "source": 16,
-   "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46643"
+   "url": "https://arxiv.org/abs/2612.44359"
   },
   {
    "source": 16,
-   "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44631"
-  },
-  {
-   "source": 16,
-   "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-   "time": "2026-12-26T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2611.02440"
+   "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45789"
   },
   {
    "source": 7,
@@ -420,9 +414,9 @@
   },
   {
    "source": 16,
-   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+   "title": "In Search of Lost Consistency in Dataset Distillation",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41457"
+   "url": "https://arxiv.org/abs/2612.43762"
   },
   {
    "source": 6,
@@ -495,6 +489,12 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  {
+   "source": 16,
+   "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.36047"
   },
   {
    "source": 8,
@@ -582,9 +582,9 @@
   },
   {
    "source": 16,
-   "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+   "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
    "time": "2026-12-21T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.35352"
+   "url": "https://arxiv.org/abs/2612.33914"
   },
   {
    "source": 8,
@@ -981,8 +981,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash",
    "context": 1048576,
-   "input": 0.05,
-   "output": 0.24,
+   "input": 0.13,
+   "output": 0.59,
    "created": 1789021285,
    "reasoning": true,
    "vision": true
@@ -1341,8 +1341,8 @@
   {
    "id": "meta-llama/llama-3.1-8b-instruct",
    "context": 131072,
-   "input": 0.02,
-   "output": 0.04,
+   "input": 0.05,
+   "output": 0.08,
    "created": 1721692800,
    "reasoning": false,
    "vision": false
@@ -1503,8 +1503,8 @@
   {
    "id": "minimax/minimax-m3.1-flash",
    "context": 1048576,
-   "input": 0.075,
-   "output": 0.3,
+   "input": 0.15,
+   "output": 0.6,
    "created": 1792379569,
    "reasoning": true,
    "vision": true
@@ -1564,8 +1564,44 @@
    "vision": true
   }
  ],
- "modelTime": "2026-12-31T23:24:38.426Z",
+ "modelTime": "2027-01-01T03:57:01.727Z",
  "changes": [
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "time": "2027-01-01T03:57:01.727Z",
+   "from": [
+    0.075,
+    0.3
+   ],
+   "to": [
+    0.15,
+    0.6
+   ]
+  },
+  {
+   "id": "meta-llama/llama-3.1-8b-instruct",
+   "time": "2027-01-01T03:57:01.727Z",
+   "from": [
+    0.02,
+    0.04
+   ],
+   "to": [
+    0.05,
+    0.08
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "time": "2027-01-01T03:57:01.727Z",
+   "from": [
+    0.05,
+    0.24
+   ],
+   "to": [
+    0.13,
+    0.59
+   ]
+  },
   {
    "id": "deepseek/deepseek-v4.1-flash",
    "time": "2026-12-31T23:24:38.426Z",
@@ -1954,6 +1990,18 @@
   },
   {
    "source": 16,
+   "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48314"
+  },
+  {
+   "source": 16,
+   "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48191"
+  },
+  {
+   "source": 16,
    "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.47693"
@@ -1963,18 +2011,6 @@
    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.49042"
-  },
-  {
-   "source": 16,
-   "title": "Image Generation Is Not Pixel Reconstruction",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.49053"
-  },
-  {
-   "source": 16,
-   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47699"
   },
   {
    "source": 8,
@@ -1990,21 +2026,15 @@
   },
   {
    "source": 16,
-   "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
    "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.46643"
+   "url": "https://arxiv.org/abs/2612.44359"
   },
   {
    "source": 16,
-   "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
-   "time": "2026-12-28T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44631"
-  },
-  {
-   "source": 16,
-   "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
-   "time": "2026-12-26T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2611.02440"
+   "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.45789"
   },
   {
    "source": 7,
@@ -2020,9 +2050,9 @@
   },
   {
    "source": 16,
-   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+   "title": "In Search of Lost Consistency in Dataset Distillation",
    "time": "2026-12-24T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.41457"
+   "url": "https://arxiv.org/abs/2612.43762"
   },
   {
    "source": 6,
@@ -2095,6 +2125,12 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  {
+   "source": 16,
+   "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.36047"
   },
   {
    "source": 8,
@@ -2182,9 +2218,9 @@
   },
   {
    "source": 16,
-   "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+   "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
    "time": "2026-12-21T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.35352"
+   "url": "https://arxiv.org/abs/2612.33914"
   },
   {
    "source": 8,
@@ -2413,6 +2449,48 @@
    "title": "Muon is Scalable for LLM Training",
    "time": "2025-02-23T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/moonlight"
+  },
+  {
+   "source": 16,
+   "title": "Image Generation Is Not Pixel Reconstruction",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49053"
+  },
+  {
+   "source": 16,
+   "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47699"
+  },
+  {
+   "source": 16,
+   "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.46643"
+  },
+  {
+   "source": 16,
+   "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP",
+   "time": "2026-12-28T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44631"
+  },
+  {
+   "source": 16,
+   "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+   "time": "2026-12-26T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2611.02440"
+  },
+  {
+   "source": 16,
+   "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+   "time": "2026-12-24T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41457"
+  },
+  {
+   "source": 16,
+   "title": "RoboVIF: Do Robots Follow What They Are Shown?",
+   "time": "2026-12-21T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.35352"
   },
   {
    "source": 16,
