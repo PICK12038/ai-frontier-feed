@@ -1,318 +1,48 @@
 {
  "version": 1,
- "time": "2027-01-01T12:28:20.087Z",
+ "time": "2027-01-01T20:19:56.454Z",
  "signals": [
   {
    "user": "icedritual",
    "mark": "",
-   "checked": 1798740180593,
-   "at": 1798740180593,
-   "rows": [
-    {
-     "user": "icedritual",
-     "id": "2137498132665491769",
-     "time": "2026-12-28T10:37:22.000Z",
-     "title": "the new grok model releasing tomorrow is going to be a pleasant year end surprise. AA score 60 :)"
-    }
-   ]
+   "checked": 0,
+   "at": 0,
+   "rows": []
   },
   {
    "user": "testingcatalog",
-   "mark": "business",
-   "checked": 1798740180593,
-   "at": 1798740180593,
-   "rows": [
-    {
-     "user": "testingcatalog",
-     "id": "2138644486389633378",
-     "time": "2026-12-31T14:32:34.000Z",
-     "title": "Most viral AI model launches on X in 2026! Who is winning? 👀 Created with Nano Banana 3, Grok 4.7, GPT-6.3 Astra and Claude Opus 5.6."
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2138566084261298636",
-     "time": "2026-12-31T09:21:01.000Z",
-     "title": "ICYMI 👀: SeedWorld 1.0 Preview from ByteDance has been announced! It is a world model that can be steered through code, text, or keyboard a…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2138543093175439613",
-     "time": "2026-12-31T07:49:40.000Z",
-     "title": "SPACEXSI 🔥: Grok 4.8 is now good enough to be called Grok 5! It will be in closed beta testing until it is good enough to be called Grok 5.1…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2138420297430597954",
-     "time": "2026-12-30T23:41:43.000Z",
-     "title": "ANTHROPIC 🔥: According to the latest post from Dario Amodei, security comes first for Anthropic in 2027. In recent months, some of its str…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2138221612109324676",
-     "time": "2026-12-30T10:32:13.000Z",
-     "title": "SPACEXSI 🔥: Grok 4.8 has appeared in Grok Bot's code. The Grok Bot model list now includes Grok 4.8, sitting above Grok 4.7 and older vers…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2138218721499889685",
-     "time": "2026-12-30T10:20:44.000Z",
-     "title": "🗞 DAILY AI BRIEF — Dec 30 🔴 ALIBABA $82 (−1.90%): - Alibaba released three Qwen-Audio-4 speech models on its Qwen API, including full-duple…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2138205318295240729",
-     "time": "2026-12-30T09:27:28.000Z",
-     "title": "ALIBABA 🔥: Qwen-Image-3.5 is out for image generation and editing. It scores 1,481 on Arena's single-image editing board, above Nano Banan…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2138021938383770050",
-     "time": "2026-12-29T21:18:47.000Z",
-     "title": "I had to fire 5% of my Grok Bot workforce today 🤖 Grok Bot seems to be getting a new safety filter today, which is causing a lot of refusal…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2138000431728955424",
-     "time": "2026-12-29T19:53:19.000Z",
-     "title": "TELEGRAM 🔥: TinyASR is now the top trending model on Hugging Face. It transcribes speech offline in 75 languages, and each language pack i…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137829921372176516",
-     "time": "2026-12-29T08:35:46.000Z",
-     "title": "🗞 DAILY AI BRIEF — Dec 29 ⚫ OPENAI: - Codex Cloud now lets users build and preview iPhone and iPad apps without setting up Xcode. - OpenAI …"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137819739028419047",
-     "time": "2026-12-29T07:55:19.000Z",
-     "title": "Imagine if it’s already 2027 and you still don’t have Grok 4.8. I feel like I should have better wishes but my Grok Bot assistant disagree…"
-    },
-    {
-     "user": "testingcatalog",
-     "id": "2137664440602608034",
-     "time": "2026-12-28T21:38:13.000Z",
-     "title": "GOOGLE 🔥: Gemini quota on Antigravity has been reset for all users once again! Testing time! 👀"
-    }
-   ]
+   "mark": "",
+   "checked": 0,
+   "at": 0,
+   "rows": []
   },
   {
    "user": "btibor91",
-   "mark": "blue",
-   "checked": 1798740180593,
-   "at": 1798740180593,
-   "rows": [
-    {
-     "user": "btibor91",
-     "id": "2138696197787574655",
-     "time": "2026-12-31T17:58:03.000Z",
-     "title": "Claude Changelog for 2026 - a month-by-month overview of key changes January - Claude Code on Team Standard - Claude for Healthcare - Clau…"
-    },
-    {
-     "user": "btibor91",
-     "id": "2138682114199695800",
-     "time": "2026-12-31T17:02:05.000Z",
-     "title": "Here is the ChatGPT Changelog for 2026 - a month-by-month overview of key changes January - Age prediction rollout - Atlas tab groups - Ch…"
-    },
-    {
-     "user": "btibor91",
-     "id": "2138672751485550768",
-     "time": "2026-12-31T16:24:53.000Z",
-     "title": "OpenAI's Researcher API gives eligible researchers access to public web URLs returned by ChatGPT search for independent research under Artic…"
-    },
-    {
-     "user": "btibor91",
-     "id": "2138672596661215343",
-     "time": "2026-12-31T16:24:16.000Z",
-     "title": "OpenAI's Ads Library is a searchable public repository of ads served across the European Economic Area and Brazil, with filters to find info…"
-    }
-   ]
+   "mark": "",
+   "checked": 0,
+   "at": 0,
+   "rows": []
   },
   {
    "user": "ArtificialAnlys",
-   "mark": "business",
-   "checked": 1798740180593,
-   "at": 1798740180593,
-   "rows": [
-    {
-     "user": "ArtificialAnlys",
-     "id": "2138558499407749511",
-     "time": "2026-12-31T08:50:53.000Z",
-     "title": "Alibaba's Qwen Audio 4 Live (alpha) ranks #5 on the Artificial Analysis Speech to Speech Index at 88.9, up from 84.7 for Qwen Audio 3.1 Real…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2138504748340740273",
-     "time": "2026-12-31T05:17:18.000Z",
-     "title": "Alibaba's Qwen-Audio-4-ASR ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.58% word error rate It transcribes pre-recor…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2138500453684142512",
-     "time": "2026-12-31T05:00:14.000Z",
-     "title": "Telegram's TinyASR makes a strong case for on-device Speech to Text: at ~60M parameters, it can beat a model ~13x its size, but remains well…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2138440325429616781",
-     "time": "2026-12-31T01:01:18.000Z",
-     "title": "Almost every model on the Intelligence vs Time per Task frontier was released in the last month We plot the Artificial Analysis Intelligenc…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2138200904146788804",
-     "time": "2026-12-30T09:09:56.000Z",
-     "title": "Alibaba’s Qwen-Image-3.5 launches at #5 in Image Editing on the Artificial Analysis leaderboards, behind only models from Microsoft AI and O…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2138152552936124831",
-     "time": "2026-12-30T05:57:48.000Z",
-     "title": "Alibaba's Qwen-Audio-4-TTS takes #1 in English on both Artificial Analysis Speech Arena leaderboards: Provider Voice and Controlled Voice F…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2137710810671755584",
-     "time": "2026-12-29T00:42:28.000Z",
-     "title": "MOSS AI's MOSS-TTS-2.0-Pro-Preview ranks #1 in Mandarin among models with a public API in the US on the Artificial Analysis Controlled Voice…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2137444847242117145",
-     "time": "2026-12-28T07:05:38.000Z",
-     "title": "What an agent costs depends on more than the model's token pricing. Tokedex measures what drives that cost for your workloads, so you can ma…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2137424155503218836",
-     "time": "2026-12-28T05:43:24.000Z",
-     "title": "Cohere Transcribe 2 ranks #2 among open weights Speech to Text models, and is on the open weights Pareto frontier of accuracy vs. model size…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2136265640675881372",
-     "time": "2026-12-25T00:59:53.000Z",
-     "title": "Alibaba's Qwen Audio 3.1 Realtime Flash scores 84.7 on the Artificial Analysis Speech to Speech Index, at less than half the cost of any hig…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2136162065693966674",
-     "time": "2026-12-24T18:08:19.000Z",
-     "title": "Announcing DeepRSI v1.1 on Artificial Analysis: Hillclimb’s leading private benchmark for evaluating agents on active, real-world ML researc…"
-    },
-    {
-     "user": "ArtificialAnlys",
-     "id": "2136134871932137658",
-     "time": "2026-12-24T16:20:15.000Z",
-     "title": "Claude Sonnet 5.6 and Claude Opus 5.6 rank #3 and #4 on AA-3D v2, our benchmark of models building interactive 3D scenes Claude Sonnet 5.6 …"
-    }
-   ]
+   "mark": "",
+   "checked": 0,
+   "at": 0,
+   "rows": []
   },
   {
    "user": "kimmonismus",
-   "mark": "blue",
-   "checked": 1798740180593,
-   "at": 1798740180593,
-   "rows": [
-    {
-     "user": "kimmonismus",
-     "id": "2138650385099190685",
-     "time": "2026-12-31T14:56:00.000Z",
-     "title": "Insane. This is done with GPT-6.3 Astra. Now imagine GPT-Ada 2027."
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138649851508211795",
-     "time": "2026-12-31T14:53:53.000Z",
-     "title": "Happy new years codex reset"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138591005092024606",
-     "time": "2026-12-31T11:00:03.000Z",
-     "title": "I independently investigated Claude Desktop on my own Mac and can confirm several of David’s findings. I found 14 successful requests to Si…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138568741742850068",
-     "time": "2026-12-31T09:31:35.000Z",
-     "title": "Dario's post makes me really angry. He says cybersecurity must become the AI industry's top priority, even if it slows down model developmen…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138556351047422061",
-     "time": "2026-12-31T08:42:21.000Z",
-     "title": "Omg, Tibo chose violence with this post. Yes, it's another Codex reset. And yes, we kind of saw that coming before the end of the year. Bu…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138406322781487180",
-     "time": "2026-12-30T22:46:11.000Z",
-     "title": "The US government has now identified specific cryptographic algorithms at risk following mathematical discoveries by frontier AI labs. DSA,…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138400848984027295",
-     "time": "2026-12-30T22:24:26.000Z",
-     "title": "Anthropic has recently made some massive mistakes. But one thing must be said: @addyosmani really takes it serious and hopefully try’s to tu…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138383005869654109",
-     "time": "2026-12-30T21:13:32.000Z",
-     "title": "Oh nice Kimi k3.2 flash is just 335B parameters"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138364062819918143",
-     "time": "2026-12-30T19:58:16.000Z",
-     "title": "I've now tested all the always-on agents: ChatGPT Dot, MetaMuse, GrokBot and whatever else they're called. So far I have to say clearly: for…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138343034609643603",
-     "time": "2026-12-30T18:34:42.000Z",
-     "title": "Just had a look at their research blogpost and its a pretty interesting insight in how AI is already speeding up chip design as well. They…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138331532326814144",
-     "time": "2026-12-30T17:49:00.000Z",
-     "title": "I asked Opus 5.6 to imagine what the world might look in 2027 if the predictions from people at the frontier AI labs are taken seriously. T…"
-    },
-    {
-     "user": "kimmonismus",
-     "id": "2138305950477881835",
-     "time": "2026-12-30T16:07:21.000Z",
-     "title": "Holy sh*t Anthropic reportedly cut off SpaceX and Tesla from accessing its AI models last month. According to the NYT, SpaceX secretly used…"
-    }
-   ]
+   "mark": "",
+   "checked": 0,
+   "at": 0,
+   "rows": []
   },
   {
    "user": "sama",
-   "mark": "blue",
-   "checked": 1798740180593,
-   "at": 1798740180593,
-   "rows": [
-    {
-     "user": "sama",
-     "id": "2135841878721589325",
-     "time": "2026-12-23T20:56:00.000Z",
-     "title": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires th…"
-    },
-    {
-     "user": "sama",
-     "id": "2135179055028662577",
-     "time": "2026-12-22T01:02:11.000Z",
-     "title": "AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:"
-    },
-    {
-     "user": "sama",
-     "id": "2135018874408239401",
-     "time": "2026-12-21T14:25:41.000Z",
-     "title": "A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help with scientific disc…"
-    }
-   ]
+   "mark": "",
+   "checked": 0,
+   "at": 0,
+   "rows": []
   }
  ],
  "stories": [
@@ -339,6 +69,12 @@
    "title": "千问更新 · qwen3.7-text-embedding",
    "time": "2026-12-31T00:00:00.000Z",
    "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#region-5-2026-12-31-qwen3-7-text-embedding"
+  },
+  {
+   "source": 16,
+   "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.51060"
   },
   {
    "source": 16,
@@ -372,6 +108,18 @@
   },
   {
    "source": 16,
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48539"
+  },
+  {
+   "source": 16,
+   "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49350"
+  },
+  {
+   "source": 16,
    "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.49429"
@@ -387,18 +135,6 @@
    "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2609.37656"
-  },
-  {
-   "source": 16,
-   "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47935"
-  },
-  {
-   "source": 16,
-   "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.49296"
   },
   {
    "source": 8,
@@ -417,12 +153,6 @@
    "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
    "time": "2026-12-29T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.47348"
-  },
-  {
-   "source": 16,
-   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44359"
   },
   {
    "source": 7,
@@ -1206,8 +936,8 @@
   {
    "id": "moonshotai/kimi-k2.7-code",
    "context": 262144,
-   "input": 0.63,
-   "output": 3.5,
+   "input": 0.8892,
+   "output": 4.3,
    "created": 1781266361,
    "reasoning": true,
    "vision": true
@@ -1350,8 +1080,8 @@
   {
    "id": "mistralai/mistral-5-flash",
    "context": 1048576,
-   "input": 0.084,
-   "output": 0.24,
+   "input": 0.168,
+   "output": 0.48,
    "created": 1797522689,
    "reasoning": true,
    "vision": true
@@ -1359,8 +1089,8 @@
   {
    "id": "mistralai/mistral-5-nano",
    "context": 1048576,
-   "input": 0.042,
-   "output": 0.12,
+   "input": 0.084,
+   "output": 0.24,
    "created": 1797522689,
    "reasoning": true,
    "vision": true
@@ -1503,8 +1233,8 @@
   {
    "id": "minimax/minimax-m3.1-flash",
    "context": 1048576,
-   "input": 0.15,
-   "output": 0.6,
+   "input": 0.075,
+   "output": 0.3,
    "created": 1792379569,
    "reasoning": true,
    "vision": true
@@ -1564,8 +1294,56 @@
    "vision": true
   }
  ],
- "modelTime": "2027-01-01T12:28:20.087Z",
+ "modelTime": "2027-01-01T20:19:56.454Z",
  "changes": [
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "time": "2027-01-01T20:19:56.454Z",
+   "from": [
+    0.15,
+    0.6
+   ],
+   "to": [
+    0.075,
+    0.3
+   ]
+  },
+  {
+   "id": "mistralai/mistral-5-nano",
+   "time": "2027-01-01T20:19:56.454Z",
+   "from": [
+    0.042,
+    0.12
+   ],
+   "to": [
+    0.084,
+    0.24
+   ]
+  },
+  {
+   "id": "mistralai/mistral-5-flash",
+   "time": "2027-01-01T20:19:56.454Z",
+   "from": [
+    0.084,
+    0.24
+   ],
+   "to": [
+    0.168,
+    0.48
+   ]
+  },
+  {
+   "id": "moonshotai/kimi-k2.7-code",
+   "time": "2027-01-01T20:19:56.454Z",
+   "from": [
+    0.63,
+    3.5
+   ],
+   "to": [
+    0.8892,
+    4.3
+   ]
+  },
   {
    "id": "meta-llama/llama-3.1-8b-instruct",
    "time": "2027-01-01T12:28:20.087Z",
@@ -1990,6 +1768,12 @@
   },
   {
    "source": 16,
+   "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.51060"
+  },
+  {
+   "source": 16,
    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
    "time": "2026-12-31T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.51119"
@@ -2020,6 +1804,18 @@
   },
   {
    "source": 16,
+   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48539"
+  },
+  {
+   "source": 16,
+   "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49350"
+  },
+  {
+   "source": 16,
    "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.49429"
@@ -2035,18 +1831,6 @@
    "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2609.37656"
-  },
-  {
-   "source": 16,
-   "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47935"
-  },
-  {
-   "source": 16,
-   "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.49296"
   },
   {
    "source": 8,
@@ -2065,12 +1849,6 @@
    "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
    "time": "2026-12-29T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.47348"
-  },
-  {
-   "source": 16,
-   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.44359"
   },
   {
    "source": 7,
@@ -2461,6 +2239,24 @@
    "title": "Muon is Scalable for LLM Training",
    "time": "2025-02-23T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/moonlight"
+  },
+  {
+   "source": 16,
+   "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47935"
+  },
+  {
+   "source": 16,
+   "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49296"
+  },
+  {
+   "source": 16,
+   "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.44359"
   },
   {
    "source": 16,
