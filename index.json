@@ -1,6 +1,6 @@
 {
  "version": 1,
- "time": "2027-01-02T01:17:49.394Z",
+ "time": "2027-01-02T07:48:33.983Z",
  "signals": [
   {
    "user": "icedritual",
@@ -81,12 +81,6 @@
    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
    "time": "2026-12-31T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.51060"
-  },
-  {
-   "source": 16,
-   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
-   "time": "2026-12-31T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.51119"
   },
   {
    "source": 9,
@@ -237,6 +231,12 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  {
+   "source": 16,
+   "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.36489"
   },
   {
    "source": 8,
@@ -711,8 +711,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash",
    "context": 1048576,
-   "input": 0.05,
-   "output": 0.24,
+   "input": 0.13,
+   "output": 0.59,
    "created": 1789021285,
    "reasoning": true,
    "vision": true
@@ -1294,8 +1294,20 @@
    "vision": true
   }
  ],
- "modelTime": "2027-01-02T01:17:49.394Z",
+ "modelTime": "2027-01-02T07:48:33.983Z",
  "changes": [
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "time": "2027-01-02T07:48:33.983Z",
+   "from": [
+    0.05,
+    0.24
+   ],
+   "to": [
+    0.13,
+    0.59
+   ]
+  },
   {
    "id": "minimax/minimax-m3.1-flash",
    "time": "2027-01-02T01:17:49.394Z",
@@ -1839,12 +1851,6 @@
    "url": "https://arxiv.org/abs/2612.51060"
   },
   {
-   "source": 16,
-   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
-   "time": "2026-12-31T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.51119"
-  },
-  {
    "source": 9,
    "title": "千问更新 · qwen-audio-4-asr-streaming",
    "time": "2026-12-30T00:00:00.000Z",
@@ -1993,6 +1999,12 @@
    "title": "Kimi K3.2 Flash",
    "time": "2026-12-22T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+  },
+  {
+   "source": 16,
+   "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+   "time": "2026-12-22T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.36489"
   },
   {
    "source": 8,
@@ -2299,6 +2311,12 @@
    "title": "Muon is Scalable for LLM Training",
    "time": "2025-02-23T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/moonlight"
+  },
+  {
+   "source": 16,
+   "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.51119"
   },
   {
    "source": 16,
