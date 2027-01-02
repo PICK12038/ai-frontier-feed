@@ -1,6 +1,6 @@
 {
  "version": 1,
- "time": "2027-01-02T07:48:33.983Z",
+ "time": "2027-01-02T14:52:05.582Z",
  "signals": [
   {
    "user": "icedritual",
@@ -149,24 +149,6 @@
    "url": "https://arxiv.org/abs/2612.41929"
   },
   {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.358",
-   "time": "2026-12-24T03:55:01.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.357",
-   "time": "2026-12-23T03:05:04.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
-  },
-  {
-   "source": 5,
-   "title": "Codex 更新 · rust-v0.180.0",
-   "time": "2026-12-23T01:47:07.000Z",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
-  },
-  {
    "source": 5,
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
@@ -191,22 +173,10 @@
    "url": "https://openai.com/index/chatgpt-financial-services-updates"
   },
   {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.356",
-   "time": "2026-12-22T18:45:18.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
-  },
-  {
    "source": 5,
    "title": "An update on OpenAI’s approach to safety cases",
    "time": "2026-12-22T12:00:00.000Z",
    "url": "https://openai.com/index/openai-safety-cases-update"
-  },
-  {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.355",
-   "time": "2026-12-22T05:55:45.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
   },
   {
    "source": 5,
@@ -360,12 +330,6 @@
   },
   {
    "source": 8,
-   "title": "Gemini CLI 更新 · v0.74.1",
-   "time": "2026-12-17T20:49:21.000Z",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
-  },
-  {
-   "source": 8,
    "title": "A new fund to help scientists validate AI-generated ideas",
    "time": "2026-12-17T17:00:00.000Z",
    "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
@@ -399,12 +363,6 @@
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "time": "2026-12-16T16:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-  },
-  {
-   "source": 8,
-   "title": "Gemini CLI 更新 · v0.74.0",
-   "time": "2026-12-15T21:16:30.000Z",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
   },
   {
    "source": 8,
@@ -711,8 +669,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash",
    "context": 1048576,
-   "input": 0.13,
-   "output": 0.59,
+   "input": 0.05,
+   "output": 0.24,
    "created": 1789021285,
    "reasoning": true,
    "vision": true
@@ -1294,8 +1252,20 @@
    "vision": true
   }
  ],
- "modelTime": "2027-01-02T07:48:33.983Z",
+ "modelTime": "2027-01-02T14:52:05.582Z",
  "changes": [
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "time": "2027-01-02T14:52:05.582Z",
+   "from": [
+    0.13,
+    0.59
+   ],
+   "to": [
+    0.05,
+    0.24
+   ]
+  },
   {
    "id": "deepseek/deepseek-v4.1-flash",
    "time": "2027-01-02T07:48:33.983Z",
@@ -1917,24 +1887,6 @@
    "url": "https://arxiv.org/abs/2612.41929"
   },
   {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.358",
-   "time": "2026-12-24T03:55:01.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
-  },
-  {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.357",
-   "time": "2026-12-23T03:05:04.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
-  },
-  {
-   "source": 5,
-   "title": "Codex 更新 · rust-v0.180.0",
-   "time": "2026-12-23T01:47:07.000Z",
-   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
-  },
-  {
    "source": 5,
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
@@ -1959,22 +1911,10 @@
    "url": "https://openai.com/index/chatgpt-financial-services-updates"
   },
   {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.356",
-   "time": "2026-12-22T18:45:18.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
-  },
-  {
    "source": 5,
    "title": "An update on OpenAI’s approach to safety cases",
    "time": "2026-12-22T12:00:00.000Z",
    "url": "https://openai.com/index/openai-safety-cases-update"
-  },
-  {
-   "source": 6,
-   "title": "Claude Code 更新 · v2.1.355",
-   "time": "2026-12-22T05:55:45.000Z",
-   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
   },
   {
    "source": 5,
@@ -2128,12 +2068,6 @@
   },
   {
    "source": 8,
-   "title": "Gemini CLI 更新 · v0.74.1",
-   "time": "2026-12-17T20:49:21.000Z",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
-  },
-  {
-   "source": 8,
    "title": "A new fund to help scientists validate AI-generated ideas",
    "time": "2026-12-17T17:00:00.000Z",
    "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/"
@@ -2167,12 +2101,6 @@
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "time": "2026-12-16T16:00:00.000Z",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-  },
-  {
-   "source": 8,
-   "title": "Gemini CLI 更新 · v0.74.0",
-   "time": "2026-12-15T21:16:30.000Z",
-   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
   },
   {
    "source": 8,
@@ -2311,6 +2239,48 @@
    "title": "Muon is Scalable for LLM Training",
    "time": "2025-02-23T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/moonlight"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.358",
+   "time": "2026-12-24T03:55:01.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.357",
+   "time": "2026-12-23T03:05:04.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357"
+  },
+  {
+   "source": 5,
+   "title": "Codex 更新 · rust-v0.180.0",
+   "time": "2026-12-23T01:47:07.000Z",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.356",
+   "time": "2026-12-22T18:45:18.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356"
+  },
+  {
+   "source": 6,
+   "title": "Claude Code 更新 · v2.1.355",
+   "time": "2026-12-22T05:55:45.000Z",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.1",
+   "time": "2026-12-17T20:49:21.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1"
+  },
+  {
+   "source": 8,
+   "title": "Gemini CLI 更新 · v0.74.0",
+   "time": "2026-12-15T21:16:30.000Z",
+   "url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0"
   },
   {
    "source": 16,
