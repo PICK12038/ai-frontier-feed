@@ -1,6 +1,6 @@
 {
  "version": 1,
- "time": "2027-01-01T20:19:56.454Z",
+ "time": "2027-01-02T01:17:49.394Z",
  "signals": [
   {
    "user": "icedritual",
@@ -72,6 +72,12 @@
   },
   {
    "source": 16,
+   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49973"
+  },
+  {
+   "source": 16,
    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
    "time": "2026-12-31T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.51060"
@@ -81,18 +87,6 @@
    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
    "time": "2026-12-31T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.51119"
-  },
-  {
-   "source": 16,
-   "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
-   "time": "2026-12-31T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.50249"
-  },
-  {
-   "source": 16,
-   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-   "time": "2026-12-31T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.51192"
   },
   {
    "source": 9,
@@ -105,6 +99,18 @@
    "title": "千问更新 · qwen-audio-4-asr",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-bj-2026-12-30"
+  },
+  {
+   "source": 16,
+   "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49288"
+  },
+  {
+   "source": 16,
+   "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48018"
   },
   {
    "source": 16,
@@ -125,18 +131,6 @@
    "url": "https://arxiv.org/abs/2612.49429"
   },
   {
-   "source": 16,
-   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47860"
-  },
-  {
-   "source": 16,
-   "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2609.37656"
-  },
-  {
    "source": 8,
    "title": "60 of our biggest announcements in 2026",
    "time": "2026-12-29T15:00:00.000Z",
@@ -149,16 +143,16 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
   },
   {
-   "source": 16,
-   "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47348"
-  },
-  {
    "source": 7,
    "title": "Search API 支持图片搜索",
    "time": "2026-12-25T00:00:00.000Z",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
+  },
+  {
+   "source": 16,
+   "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41929"
   },
   {
    "source": 6,
@@ -183,6 +177,12 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 16,
+   "title": "MetaEnv: Learning to Build an Agent-Native World",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39189"
   },
   {
    "source": 8,
@@ -711,8 +711,8 @@
   {
    "id": "deepseek/deepseek-v4.1-flash",
    "context": 1048576,
-   "input": 0.13,
-   "output": 0.59,
+   "input": 0.05,
+   "output": 0.24,
    "created": 1789021285,
    "reasoning": true,
    "vision": true
@@ -936,8 +936,8 @@
   {
    "id": "moonshotai/kimi-k2.7-code",
    "context": 262144,
-   "input": 0.8892,
-   "output": 4.3,
+   "input": 0.63,
+   "output": 3.5,
    "created": 1781266361,
    "reasoning": true,
    "vision": true
@@ -1071,8 +1071,8 @@
   {
    "id": "meta-llama/llama-3.1-8b-instruct",
    "context": 131072,
-   "input": 0.02,
-   "output": 0.04,
+   "input": 0.05,
+   "output": 0.08,
    "created": 1721692800,
    "reasoning": false,
    "vision": false
@@ -1215,8 +1215,8 @@
   {
    "id": "z-ai/glm-5.1",
    "context": 204800,
-   "input": 1.95,
-   "output": 6.2,
+   "input": 1.19,
+   "output": 3.74,
    "created": 1775578025,
    "reasoning": true,
    "vision": false
@@ -1233,8 +1233,8 @@
   {
    "id": "minimax/minimax-m3.1-flash",
    "context": 1048576,
-   "input": 0.075,
-   "output": 0.3,
+   "input": 0.15,
+   "output": 0.6,
    "created": 1792379569,
    "reasoning": true,
    "vision": true
@@ -1294,8 +1294,68 @@
    "vision": true
   }
  ],
- "modelTime": "2027-01-01T20:19:56.454Z",
+ "modelTime": "2027-01-02T01:17:49.394Z",
  "changes": [
+  {
+   "id": "minimax/minimax-m3.1-flash",
+   "time": "2027-01-02T01:17:49.394Z",
+   "from": [
+    0.075,
+    0.3
+   ],
+   "to": [
+    0.15,
+    0.6
+   ]
+  },
+  {
+   "id": "z-ai/glm-5.1",
+   "time": "2027-01-02T01:17:49.394Z",
+   "from": [
+    1.95,
+    6.2
+   ],
+   "to": [
+    1.19,
+    3.74
+   ]
+  },
+  {
+   "id": "meta-llama/llama-3.1-8b-instruct",
+   "time": "2027-01-02T01:17:49.394Z",
+   "from": [
+    0.02,
+    0.04
+   ],
+   "to": [
+    0.05,
+    0.08
+   ]
+  },
+  {
+   "id": "moonshotai/kimi-k2.7-code",
+   "time": "2027-01-02T01:17:49.394Z",
+   "from": [
+    0.8892,
+    4.3
+   ],
+   "to": [
+    0.63,
+    3.5
+   ]
+  },
+  {
+   "id": "deepseek/deepseek-v4.1-flash",
+   "time": "2027-01-02T01:17:49.394Z",
+   "from": [
+    0.13,
+    0.59
+   ],
+   "to": [
+    0.05,
+    0.24
+   ]
+  },
   {
    "id": "minimax/minimax-m3.1-flash",
    "time": "2027-01-01T20:19:56.454Z",
@@ -1768,6 +1828,12 @@
   },
   {
    "source": 16,
+   "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49973"
+  },
+  {
+   "source": 16,
    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
    "time": "2026-12-31T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.51060"
@@ -1777,18 +1843,6 @@
    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
    "time": "2026-12-31T00:00:00.000Z",
    "url": "https://arxiv.org/abs/2612.51119"
-  },
-  {
-   "source": 16,
-   "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
-   "time": "2026-12-31T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.50249"
-  },
-  {
-   "source": 16,
-   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
-   "time": "2026-12-31T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.51192"
   },
   {
    "source": 9,
@@ -1801,6 +1855,18 @@
    "title": "千问更新 · qwen-audio-4-asr",
    "time": "2026-12-30T00:00:00.000Z",
    "url": "https://help.aliyun.com/zh/model-studio/newly-released-models#asr4-bj-2026-12-30"
+  },
+  {
+   "source": 16,
+   "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.49288"
+  },
+  {
+   "source": 16,
+   "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.48018"
   },
   {
    "source": 16,
@@ -1821,18 +1887,6 @@
    "url": "https://arxiv.org/abs/2612.49429"
   },
   {
-   "source": 16,
-   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47860"
-  },
-  {
-   "source": 16,
-   "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
-   "time": "2026-12-30T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2609.37656"
-  },
-  {
    "source": 8,
    "title": "60 of our biggest announcements in 2026",
    "time": "2026-12-29T15:00:00.000Z",
@@ -1845,16 +1899,16 @@
    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
   },
   {
-   "source": 16,
-   "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
-   "time": "2026-12-29T00:00:00.000Z",
-   "url": "https://arxiv.org/abs/2612.47348"
-  },
-  {
    "source": 7,
    "title": "Search API 支持图片搜索",
    "time": "2026-12-25T00:00:00.000Z",
    "url": "https://api-docs.deepseek.com/zh-cn/updates/#search-api-%E6%94%AF%E6%8C%81%E5%9B%BE%E7%89%87%E6%90%9C%E7%B4%A2"
+  },
+  {
+   "source": 16,
+   "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+   "time": "2026-12-25T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.41929"
   },
   {
    "source": 6,
@@ -1879,6 +1933,12 @@
    "title": "Add sound to your projects in ChatGPT and Codex",
    "time": "2026-12-23T00:00:00.000Z",
    "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#:~:text=Add%20sound%20to%20your%20projects%20in%20ChatGPT%20and%20Codex"
+  },
+  {
+   "source": 16,
+   "title": "MetaEnv: Learning to Build an Agent-Native World",
+   "time": "2026-12-23T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.39189"
   },
   {
    "source": 8,
@@ -2239,6 +2299,36 @@
    "title": "Muon is Scalable for LLM Training",
    "time": "2025-02-23T00:00:00.000Z",
    "url": "https://www.kimi.com/en/blog/moonlight"
+  },
+  {
+   "source": 16,
+   "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.50249"
+  },
+  {
+   "source": 16,
+   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+   "time": "2026-12-31T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.51192"
+  },
+  {
+   "source": 16,
+   "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47860"
+  },
+  {
+   "source": 16,
+   "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+   "time": "2026-12-30T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2609.37656"
+  },
+  {
+   "source": 16,
+   "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+   "time": "2026-12-29T00:00:00.000Z",
+   "url": "https://arxiv.org/abs/2612.47348"
   },
   {
    "source": 16,
